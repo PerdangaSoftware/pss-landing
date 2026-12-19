@@ -109,32 +109,24 @@ body {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   text-decoration: none;
-  color: var(--ink);
-  transition: opacity 0.16s ease;
-}
-
-.brand:hover {
-  opacity: 0.88;
+  border-radius: 10px;
 }
 
 .brand-mark {
   display: block;
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   flex: none;
   filter: drop-shadow(0 2px 10px rgba(0, 12, 34, 0.55));
+  transition: transform 0.18s ease, opacity 0.18s ease;
 }
 
-.brand-name {
-  font-family: "Michroma", var(--font-sans);
-  font-size: 1.15rem;
-  font-weight: 400;
-  letter-spacing: 0.14em;
-  line-height: 1;
-  color: var(--ink);
-  transform: translateY(-0.5px);
+.brand:hover .brand-mark {
+  opacity: 0.92;
+  @media (prefers-reduced-motion: no-preference) {
+    transform: scale(1.04);
+  }
 }
 
 .site-nav {
