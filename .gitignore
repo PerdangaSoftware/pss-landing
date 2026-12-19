@@ -1,0 +1,10 @@
+rules.md
+backup/
+.taste-skill/
+scratch/
+build/
+dist/
+node_modules/
+venv/
+.DS_Store
+Thumbs.db

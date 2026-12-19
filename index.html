@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perdanga Software Solutions — PSS v2.1</title>
+  <meta name="description" content="Perdanga Software Solutions (PSS v2.1) — All-in-one PowerShell toolkit for Windows software deployment and configuration." />
+  <meta name="theme-color" content="#08111f" />
+  <link rel="icon" href="assets/pss.ico" sizes="any" />
+  <link rel="stylesheet" href="fonts/figtree/font.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#launch" rel="home">
+        <img class="brand-mark" src="assets/pss_logo.png" width="24" height="24" alt="" />
+        <span class="brand-name">PSS</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="https://gitlab.com/perdanga/perdanga-software-solutions" target="_blank" rel="noopener noreferrer">GitLab</a>
+        <a class="nav-link" href="https://github.com/PerdangaSoftware" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="section-rail" aria-label="Page sections">
+    <a class="rail-item is-active" href="#launch" data-section="launch">
+      <span class="rail-label">Launch</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+    <a class="rail-item" href="#features" data-section="features">
+      <span class="rail-label">Features</span>
+      <span class="rail-tick" aria-hidden="true"></span>
+    </a>
+  </aside>
+
+  <main id="main">
+    <section id="launch" class="section hero">
+      <div class="container">
+        <div class="hero-head">
+          <h1 class="ts-title">Perdanga Software Solutions</h1>
+          <p class="lead">All-in-one PowerShell toolkit for Windows software deployment and configuration.</p>
+        </div>
+
+        <div class="cmd-wrap">
+          <label class="cmd-label" for="hero-cmd-btn">Run in PowerShell:</label>
+          <div class="cmd-bar">
+            <span class="cmd-prompt" aria-hidden="true">PS&gt;</span>
+            <pre class="cmd-scroll" tabindex="0"><code id="hero-cmd">irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex</code></pre>
+            <span class="copy">
+              <button
+                type="button"
+                id="hero-cmd-btn"
+                class="copy-button"
+                command="--copy"
+                commandfor="hero-cmd"
+                aria-label="Copy PowerShell launch command"
+              >
+                <svg class="icon-copy" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="5.25" y="5.25" width="8.5" height="8.5" rx="1.6" />
+                  <path d="M10.75 5.25V3.6A1.35 1.35 0 0 0 9.4 2.25H3.6A1.35 1.35 0 0 0 2.25 3.6v5.8a1.35 1.35 0 0 0 1.35 1.35h1.65" />
+                </svg>
+                <svg class="icon-check" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M3.2 8.4 6.4 11.6 12.8 4.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+          </div>
+        </div>
+
+        <figure class="hero-screen">
+          <img
+            src="assets/PSS.png"
+            width="1493"
+            height="797"
+            alt="Perdanga Software Solutions v2.1 main PowerShell menu showing 24 apps and built-in options"
+            loading="eager"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="section section-features">
+      <div class="container">
+        <div class="features-head">
+          <h2 class="section-title">Key features</h2>
+
+          <div class="showcase-tabs scroller" focusgroup="tablist nomemory" role="tablist" aria-label="PSS key features">
+            <button type="button" role="tab" id="ui-tab-manager" class="ui-tab" aria-selected="true" focusgroupstart data-ui="manager">
+              <span>System Manager</span>
+            </button>
+            <button type="button" role="tab" id="ui-tab-cleanup" class="ui-tab" aria-selected="false" data-ui="cleanup">
+              <span>Cleanup</span>
+            </button>
+            <button type="button" role="tab" id="ui-tab-driver" class="ui-tab" aria-selected="false" data-ui="driver">
+              <span>DriverTool</span>
+            </button>
+            <button type="button" role="tab" id="ui-tab-wintool" class="ui-tab" aria-selected="false" data-ui="wintool">
+              <span>WinTool</span>
+            </button>
+            <button type="button" role="tab" id="ui-tab-unattend" class="ui-tab" aria-selected="false" data-ui="unattend">
+              <span>Unattend.xml</span>
+            </button>
+            <button type="button" role="tab" id="ui-tab-sysinfo" class="ui-tab" aria-selected="false" data-ui="sysinfo">
+              <span>SysInfo</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="showcase-panels">
+          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-manager" data-panel="manager" tabindex="0">
+            <figure class="ui-showcase">
+              <div class="ui-stage">
+                <img src="assets/SystemManager.png" width="1440" height="868" alt="Perdanga System Manager window" loading="lazy" />
+              </div>
+              <figcaption class="ui-meta">Apps, tweaks, Windows Update &amp; power plans</figcaption>
+            </figure>
+          </div>
+
+          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-cleanup" data-panel="cleanup" hidden="until-found">
+            <figure class="ui-showcase">
+              <div class="ui-stage">
+                <img src="assets/SystemCleanup.png" width="819" height="658" alt="Perdanga System Cleanup window" loading="lazy" />
+              </div>
+              <figcaption class="ui-meta">Windows, browser &amp; GPU shader cache cleaner</figcaption>
+            </figure>
+          </div>
+
+          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-driver" data-panel="driver" hidden="until-found">
+            <figure class="ui-showcase">
+              <div class="ui-stage">
+                <img src="assets/DriverTool.png" width="956" height="796" alt="Perdanga DriverTool window" loading="lazy" />
+              </div>
+              <figcaption class="ui-meta">Official motherboard, chipset &amp; GPU drivers</figcaption>
+            </figure>
+          </div>
+
+          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-wintool" data-panel="wintool" hidden="until-found">
+            <figure class="ui-showcase">
+              <div class="ui-stage">
+                <img src="assets/WinTool.png" width="798" height="532" alt="Perdanga WinTool window" loading="lazy" />
+              </div>
+              <figcaption class="ui-meta">Windows 10/11 ISO download &amp; bootable USB</figcaption>
+            </figure>
+          </div>
+
+          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-unattend" data-panel="unattend" hidden="until-found">
+            <figure class="ui-showcase">
+              <div class="ui-stage">
+                <img src="assets/UnattendGenerator.png" width="1115" height="845" alt="Perdanga Unattend.xml Generator window" loading="lazy" />
+              </div>
+              <figcaption class="ui-meta">Automated autounattend.xml builder</figcaption>
+            </figure>
+          </div>
+
+          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-sysinfo" data-panel="sysinfo" hidden="until-found">
+            <figure class="ui-showcase">
+              <div class="ui-stage">
+                <img src="assets/SystemInformation.png" width="1098" height="858" alt="Perdanga System Information window" loading="lazy" />
+              </div>
+              <figcaption class="ui-meta">Hardware &amp; OS specs with file export</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/pss_logo.png" width="18" height="18" alt="" />
+        <span>Perdanga Software Solutions</span>
+        <span class="footer-ver">v2.1</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
