@@ -214,11 +214,38 @@
       setActive(current);
     }
 
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
     sections.forEach((entry) => {
-      entry.item.addEventListener('click', () => {
+      entry.item.addEventListener('click', (event) => {
+        if (entry.id === 'launch') {
+          event.preventDefault();
+          window.scrollTo({
+            top: 0,
+            behavior: reducedMotion.matches ? 'auto' : 'smooth',
+          });
+          if (history.replaceState) {
+            history.replaceState(null, '', '#launch');
+          }
+        }
         setActive(entry.id);
       });
     });
+
+    const brandLink = document.querySelector('.brand[href="#launch"]');
+    if (brandLink) {
+      brandLink.addEventListener('click', (event) => {
+        event.preventDefault();
+        window.scrollTo({
+          top: 0,
+          behavior: reducedMotion.matches ? 'auto' : 'smooth',
+        });
+        if (history.replaceState) {
+          history.replaceState(null, '', '#launch');
+        }
+        setActive('launch');
+      });
+    }
 
     let ticking = false;
     const onScroll = () => {
