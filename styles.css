@@ -109,18 +109,20 @@ body {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   text-decoration: none;
   color: var(--ink);
 }
 
 .brand-mark {
   display: block;
-  border-radius: 5px;
+  width: 38px;
+  height: 38px;
+  filter: drop-shadow(0 2px 8px rgba(0, 12, 34, 0.55));
 }
 
 .brand-name {
-  font-size: 1rem;
+  font-size: 1.08rem;
   font-weight: 600;
 }
 
@@ -599,8 +601,10 @@ p {
   color: var(--ink-muted);
 }
 
-.footer-brand img {
-  border-radius: 4px;
+.footer-mark {
+  display: block;
+  width: 26px;
+  height: 26px;
 }
 
 .footer-ver {
