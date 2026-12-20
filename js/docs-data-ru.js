@@ -293,9 +293,9 @@ window.PSS_DOCS_RU = {
             'Команда soft открывает Invoke-PerdangaSoftMenu — подменю с проверкой последних релизов GitHub для фирменных утилит PerdangaSoftware.'
           ],
           bullets: [
-            '[1] Perdanga VSP (Install-PerdangaVSP / Uninstall-PerdangaVSP) — PerdangaSoftware/Perdanga-VSP.',
-            '[2] Perdanga11 (Install-Perdanga11 / Uninstall-Perdanga11) — PerdangaSoftware/Perdanga11.',
-            '[3] Nova-Perdanga (Install-NovaPerdanga / Uninstall-NovaPerdanga) — PerdangaSoftware/Nova-Perdanga.',
+            '[1] Perdanga VSP (Install-PerdangaVSP / Uninstall-PerdangaVSP) — [PerdangaSoftware/Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP).',
+            '[2] Perdanga11 (Install-Perdanga11 / Uninstall-Perdanga11) — [PerdangaSoftware/Perdanga11](https://github.com/PerdangaSoftware/Perdanga11).',
+            '[3] Nova-Perdanga (Install-NovaPerdanga / Uninstall-NovaPerdanga) — [PerdangaSoftware/Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).',
             'Быстрые вызовы: soft 1, soft all или soft del 2.'
           ]
         },
@@ -487,7 +487,7 @@ window.PSS_DOCS_RU = {
               ['ASUS', 'Запрашивает официальный API поддержки ASUS (pdapi) и подбирает архивы Windows 11/10 для Chipset, LAN, Audio, Wi-Fi, Bluetooth и BIOS.', 'dlcdnets.asus.com'],
               ['MSI', 'Использует официальный API MSI, XML-каталог Live Update (по коду MS-xxxx) и проверенные архивы CDN MSI.', 'download.msi.com'],
               ['Gigabyte', 'Разбирает официальные страницы поддержки Gigabyte для BIOS (формат Fxx) и Windows-драйверов.', 'download.gigabyte.com'],
-              ['Colorful и Biostar', 'Нормализует название модели платы и формирует прямую ссылку на официальную страницу поддержки.', 'en.colorful.cn / biostar.com.tw']
+              ['Colorful и Biostar', 'Нормализует название модели платы и формирует прямую ссылку на официальную страницу поддержки.', '[en.colorful.cn](https://en.colorful.cn) / [biostar.com.tw](https://www.biostar.com.tw)']
             ]
           }
         },
@@ -876,8 +876,8 @@ window.PSS_DOCS_RU = {
             'Invoke-SpotXActivation запрашивает подтверждение, скачивает официальный run.ps1 проекта SpotX (с резервным зеркалом GitHub Pages), запускает его с параметром -new_theme и перехватывает блокировку антивирусом с пояснением.'
           ],
           bullets: [
-            'Основной URL: raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1',
-            'Резервный URL: spotx-official.github.io/SpotX/run.ps1',
+            'Основной URL: [raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1](https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1)',
+            'Резервный URL: [spotx-official.github.io/SpotX/run.ps1](https://spotx-official.github.io/SpotX/run.ps1)',
             'При блокировке Защитником Windows (PUA/HackTool) выводит понятную инструкцию по временному отключению защиты.'
           ]
         },

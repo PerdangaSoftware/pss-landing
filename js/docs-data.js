@@ -268,9 +268,9 @@ window.PSS_DOCS = {
             'Type soft to open Invoke-PerdangaSoftMenu, which queries the latest GitHub releases for PerdangaSoftware desktop tools and installs or uninstalls them directly.'
           ],
           bullets: [
-            '[1] Perdanga VSP (Install-PerdangaVSP / Uninstall-PerdangaVSP) — PerdangaSoftware/Perdanga-VSP.',
-            '[2] Perdanga11 (Install-Perdanga11 / Uninstall-Perdanga11) — PerdangaSoftware/Perdanga11.',
-            '[3] Nova-Perdanga (Install-NovaPerdanga / Uninstall-NovaPerdanga) — PerdangaSoftware/Nova-Perdanga.',
+            '[1] Perdanga VSP (Install-PerdangaVSP / Uninstall-PerdangaVSP) — [PerdangaSoftware/Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP).',
+            '[2] Perdanga11 (Install-Perdanga11 / Uninstall-Perdanga11) — [PerdangaSoftware/Perdanga11](https://github.com/PerdangaSoftware/Perdanga11).',
+            '[3] Nova-Perdanga (Install-NovaPerdanga / Uninstall-NovaPerdanga) — [PerdangaSoftware/Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).',
             'Direct shortcuts: soft 1, soft all, or soft del 2.'
           ]
         },
@@ -462,7 +462,7 @@ window.PSS_DOCS = {
               ['ASUS', 'Queries ASUS official product support API (pdapi) and selects matching Windows 11/10 Chipset, LAN, Audio, Wi-Fi, Bluetooth, and BIOS archives.', 'dlcdnets.asus.com'],
               ['MSI', 'Queries MSI product support API + Live Update XML catalog (for MS-xxxx IDs) and verified MSI CDN driver archives.', 'download.msi.com'],
               ['Gigabyte', 'Parses official Gigabyte support endpoints for BIOS (Fxx format) and Windows driver packages.', 'download.gigabyte.com'],
-              ['Colorful & Biostar', 'Normalizes board model and links directly to the exact official vendor support page.', 'en.colorful.cn / biostar.com.tw']
+              ['Colorful & Biostar', 'Normalizes board model and links directly to the exact official vendor support page.', '[en.colorful.cn](https://en.colorful.cn) / [biostar.com.tw](https://www.biostar.com.tw)']
             ]
           }
         },
@@ -851,8 +851,8 @@ window.PSS_DOCS = {
             'Invoke-SpotXActivation prompts for explicit confirmation, fetches the official SpotX run.ps1 (with GitHub Pages fallback), executes it with -new_theme, and detects antivirus blocks with clear guidance.'
           ],
           bullets: [
-            'Primary URL: raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1',
-            'Fallback URL: spotx-official.github.io/SpotX/run.ps1',
+            'Primary URL: [raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1](https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1)',
+            'Fallback URL: [spotx-official.github.io/SpotX/run.ps1](https://spotx-official.github.io/SpotX/run.ps1)',
             'Automatically catches Windows Defender PUA/HackTool script blocks and explains how to resolve them.'
           ]
         },

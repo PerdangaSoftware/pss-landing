@@ -603,6 +603,14 @@ td code {
 
 .docs-tabpanel {
   grid-area: 1 / 1;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.docs-tabpanel[hidden] {
+  pointer-events: none;
+  z-index: 0;
 }
 
 .docs-tabpanel-inner {
