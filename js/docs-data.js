@@ -616,7 +616,7 @@ window.PSS_DOCS = {
           id: 'wt-download',
           label: 'ISO Download',
           bullets: [
-            'Supports Windows 11 (26H2 / 24H2) and Windows 10 (22H2) in both English (en-us) and Russian (ru-ru).',
+            'Supports Windows 11 (26H2 / 26H1 / 25H2) and Windows 10 (22H2) in both English (en-us) and Russian (ru-ru).',
             'Uses asynchronous WebClient.DownloadFileAsync with live byte/percentage progress reporting and instant Stop cancellation.',
             'Automatically removes incomplete partial .iso files if a download is cancelled.'
           ]
@@ -925,7 +925,7 @@ window.PSS_DOCS = {
               ['find <query>', '—', 'Search Winget or Chocolatey repositories and install any package by ID.'],
               ['exp [nums]', 'export', 'Export installed or selected catalog applications to a portable JSON file.'],
               ['imp [path|url]', 'import', 'Import and batch-install applications from a local or remote JSON file.'],
-              ['soft [1|2|3|all|del]', 'p-soft, psoft', 'Open Perdanga Software menu (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
+              ['soft', '—', 'Open Perdanga Software menu (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
               ['sfc / repair', 'r', 'Run 2-step DISM RestoreHealth + SFC /scannow integrity repair.'],
               ['log', '—', 'Open the active session install_log_*.txt file in Notepad.'],
               ['page <n>', 'Left / Right arrows', 'Navigate between menu pages and toggle between Programs and Essential Tweaks mode.'],

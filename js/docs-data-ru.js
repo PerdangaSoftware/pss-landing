@@ -641,7 +641,7 @@ window.PSS_DOCS_RU = {
           id: 'wt-download',
           label: 'Загрузка ISO',
           bullets: [
-            'Поддерживаются Windows 11 (26H2 / 24H2) и Windows 10 (22H2) на английском (en-us) и русском (ru-ru) языках.',
+            'Поддерживаются Windows 11 (26H2 / 26H1 / 25H2) и Windows 10 (22H2) на английском (en-us) и русском (ru-ru) языках.',
             'Асинхронная загрузка через WebClient.DownloadFileAsync с прогресс-баром в реальном времени и мгновенной отменой кнопкой Stop.',
             'При отмене загрузки недокачанный .iso файл автоматически удаляется.'
           ]
@@ -950,7 +950,7 @@ window.PSS_DOCS_RU = {
               ['find <query>', '—', 'Поиск в Winget или Chocolatey и установка любого пакета по ID.'],
               ['exp [nums]', 'export', 'Экспорт установленных или выбранных программ в переносимый JSON-файл.'],
               ['imp [path|url]', 'import', 'Импорт и пакетная установка программ из локального JSON или по URL.'],
-              ['soft [1|2|3|all|del]', 'p-soft, psoft', 'Меню фирменного софта Perdanga (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
+              ['soft', '—', 'Меню фирменного софта Perdanga (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
               ['sfc / repair', 'r', 'Двухэтапное восстановление DISM RestoreHealth + SFC /scannow.'],
               ['log', '—', 'Открытие активного журнала install_log_*.txt в Блокноте.'],
               ['page <n>', 'Стрелки Влево / Вправо', 'Перелистывание страниц и переключение между Programs и Essential Tweaks.'],
