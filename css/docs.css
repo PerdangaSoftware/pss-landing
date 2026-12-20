@@ -1496,7 +1496,7 @@ td code {
     gap: 10px;
   }
 
-  .docs-top-nav .nav-link:not([href="../index.html"]) {
+  .docs-top-nav .nav-link:not([href="../"]) {
     display: none;
   }
 

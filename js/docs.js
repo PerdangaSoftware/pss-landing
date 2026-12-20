@@ -1093,6 +1093,14 @@
     });
   }
 
+  if (window.location.protocol !== 'file:' && /\/index\.html$/.test(window.location.pathname) && history.replaceState) {
+    history.replaceState(
+      null,
+      '',
+      window.location.pathname.replace(/\/index\.html$/, '/') + window.location.search + window.location.hash
+    );
+  }
+
   applyStaticUi();
   renderSearchMatches('');
   syncRoute();
