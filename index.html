@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://perdangasoftware.github.io/pss-landing/assets/PSS.png" />
   <link rel="icon" href="assets/pss.ico" sizes="any" />
   <link rel="stylesheet" href="fonts/figtree/font.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,22 +32,12 @@
       </a>
 
       <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="docs/index.html">Documentation</a>
         <a class="nav-link" href="https://gitlab.com/perdanga/perdanga-software-solutions" target="_blank" rel="noopener noreferrer">GitLab</a>
         <a class="nav-link" href="https://github.com/PerdangaSoftware" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
   </header>
-
-  <aside class="section-rail" aria-label="Page sections">
-    <a class="rail-item is-active" href="#launch" data-section="launch">
-      <span class="rail-label">Launch</span>
-      <span class="rail-tick" aria-hidden="true"></span>
-    </a>
-    <a class="rail-item" href="#features" data-section="features">
-      <span class="rail-label">Features</span>
-      <span class="rail-tick" aria-hidden="true"></span>
-    </a>
-  </aside>
 
   <main id="main">
     <section id="launch" class="section hero">
@@ -95,91 +85,6 @@
         </figure>
       </div>
     </section>
-
-    <section id="features" class="section section-features">
-      <div class="container">
-        <div class="features-head">
-          <h2 class="section-title">Key features</h2>
-
-          <div class="showcase-tabs scroller" focusgroup="tablist nomemory" role="tablist" aria-label="PSS key features">
-            <button type="button" role="tab" id="ui-tab-manager" class="ui-tab" aria-selected="true" focusgroupstart data-ui="manager">
-              <span>System Manager</span>
-            </button>
-            <button type="button" role="tab" id="ui-tab-cleanup" class="ui-tab" aria-selected="false" data-ui="cleanup">
-              <span>Cleanup</span>
-            </button>
-            <button type="button" role="tab" id="ui-tab-driver" class="ui-tab" aria-selected="false" data-ui="driver">
-              <span>DriverTool</span>
-            </button>
-            <button type="button" role="tab" id="ui-tab-wintool" class="ui-tab" aria-selected="false" data-ui="wintool">
-              <span>WinTool</span>
-            </button>
-            <button type="button" role="tab" id="ui-tab-unattend" class="ui-tab" aria-selected="false" data-ui="unattend">
-              <span>Unattend.xml</span>
-            </button>
-            <button type="button" role="tab" id="ui-tab-sysinfo" class="ui-tab" aria-selected="false" data-ui="sysinfo">
-              <span>SysInfo</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="showcase-panels">
-          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-manager" data-panel="manager" tabindex="0">
-            <figure class="ui-showcase">
-              <div class="ui-stage">
-                <img src="assets/SystemManager.png" width="1440" height="868" alt="Perdanga System Manager window" loading="lazy" />
-              </div>
-              <figcaption class="ui-meta">Apps, tweaks, Windows Update &amp; power plans</figcaption>
-            </figure>
-          </div>
-
-          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-cleanup" data-panel="cleanup" hidden="until-found">
-            <figure class="ui-showcase">
-              <div class="ui-stage">
-                <img src="assets/SystemCleanup.png" width="819" height="658" alt="Perdanga System Cleanup window" loading="lazy" />
-              </div>
-              <figcaption class="ui-meta">Windows, browser &amp; GPU shader cache cleaner</figcaption>
-            </figure>
-          </div>
-
-          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-driver" data-panel="driver" hidden="until-found">
-            <figure class="ui-showcase">
-              <div class="ui-stage">
-                <img src="assets/DriverTool.png" width="956" height="796" alt="Perdanga DriverTool window" loading="lazy" />
-              </div>
-              <figcaption class="ui-meta">Official motherboard, chipset &amp; GPU drivers</figcaption>
-            </figure>
-          </div>
-
-          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-wintool" data-panel="wintool" hidden="until-found">
-            <figure class="ui-showcase">
-              <div class="ui-stage">
-                <img src="assets/WinTool.png" width="798" height="532" alt="Perdanga WinTool window" loading="lazy" />
-              </div>
-              <figcaption class="ui-meta">Windows 10/11 ISO download &amp; bootable USB</figcaption>
-            </figure>
-          </div>
-
-          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-unattend" data-panel="unattend" hidden="until-found">
-            <figure class="ui-showcase">
-              <div class="ui-stage">
-                <img src="assets/UnattendGenerator.png" width="1115" height="845" alt="Perdanga Unattend.xml Generator window" loading="lazy" />
-              </div>
-              <figcaption class="ui-meta">Automated autounattend.xml builder</figcaption>
-            </figure>
-          </div>
-
-          <div class="ui-panel" role="tabpanel" aria-labelledby="ui-tab-sysinfo" data-panel="sysinfo" hidden="until-found">
-            <figure class="ui-showcase">
-              <div class="ui-stage">
-                <img src="assets/SystemInformation.png" width="1098" height="858" alt="Perdanga System Information window" loading="lazy" />
-              </div>
-              <figcaption class="ui-meta">Hardware &amp; OS specs with file export</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
@@ -192,6 +97,6 @@
     </div>
   </footer>
 
-  <script defer src="app.js"></script>
+  <script defer src="js/app.js"></script>
 </body>
 </html>
