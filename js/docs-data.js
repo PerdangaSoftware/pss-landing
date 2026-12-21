@@ -45,39 +45,39 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'Overview',
       title: 'Perdanga Software Solutions',
-      lead: 'All-in-one PowerShell toolkit for Windows software deployment, system configuration, driver management, cleanup, ISO creation, and diagnostics.',
+      lead: 'An all-in-one Windows setup toolkit: install apps, tweak Windows, download official drivers, clean junk files, create bootable Windows USBs, and check hardware specs from one place.',
       intro: [
-        'Perdanga Software Solutions (PSS v2.1) combines a fast console menu and seven native WPF desktop utilities in a single PowerShell script.',
-        'Launch PSS directly from an elevated or standard PowerShell prompt via irm | iex, or run it locally through RunPSS.bat. Every action logs to a timestamped install_log_*.txt file and supports interactive confirmation before modifying the system.'
+        'Perdanga Software Solutions (PSS v2.1) puts everything you normally need after installing Windows into a single PowerShell script with a simple keyboard menu and seven built-in desktop windows.',
+        'Start it with one command in PowerShell — nothing to install beforehand. PSS asks for confirmation before making changes and keeps a full log of every action.'
       ],
       screenshot: {
         src: '../assets/PSS.png',
         width: 1493,
         height: 797,
-        alt: 'Perdanga Software Solutions v2.1 main console interface',
-        caption: 'Main console menu displaying the 24 curated applications, live installation indicators, and quick module shortcuts.'
+        alt: 'Perdanga Software Solutions v2.1 main console menu',
+        caption: 'Main PSS menu: 24 popular programs with green dots for installed apps, plus single-letter shortcuts to all built-in tools.'
       },
       tabs: [
         {
           id: 'overview-modules',
-          label: 'Core Modules',
+          label: 'Built-in Tools',
           paragraphs: [
-            'PSS combines a keyboard-first terminal launcher with native dark-themed WPF tools that share a unified visual style and bilingual EN / RU interface toggle.'
+            'From the main menu, type numbers to install apps or press one letter to open any built-in desktop tool. Every window supports switching between English and Russian.'
           ],
           table: {
-            caption: 'Built-in PSS v2.1 modules and shortcuts',
-            headers: ['Key', 'Module', 'Entry Function', 'Primary Role'],
+            caption: 'Built-in PSS v2.1 tools and shortcuts',
+            headers: ['Key', 'Tool', 'What it does'],
             rows: [
-              ['1-24', 'Applications Installer', 'Install-Programs', 'Batch install, update, uninstall, and JSON export/import via Winget or Chocolatey.'],
-              ['Left/Right', 'Essential Tweaks Mode', 'Invoke-PssTweaks', 'Switch main menu to 10 reversible tweaks (including Brave Debloat) + 3 quick actions.'],
-              ['P', 'System Manager', 'Invoke-PerdangaSystemManager', 'WPF hub with 236 apps, 69 WinUtil-synced tweaks, Windows Update, Power Plans, Maintenance & Tools.'],
-              ['D', 'DriverTool', 'Invoke-PerdangaDriverTool', 'Official motherboard (ASUS, MSI, ASRock, Gigabyte, Colorful, Biostar) & GPU driver downloader.'],
-              ['S', 'System Cleanup', 'Invoke-PerdangaSystemCleanup', 'Multi-threaded cache cleaner for Windows, 7 browsers, developer toolchains, and app caches.'],
-              ['M', 'WinTool', 'Invoke-PerdangaWinTool', 'Windows 10/11 ISO downloader and bootable USB flasher with fast file copy engine.'],
-              ['F', 'Unattend.xml Generator', 'Create-UnattendXml', '5-tab builder for automated Windows installation autounattend.xml files.'],
-              ['Z', 'Zapret Manager', 'Invoke-PerdangaZapretManager', 'DPI bypass service control, strategy benchmark, IPSet filtering, and diagnostics.'],
-              ['I', 'System Information', 'Show-SystemInfo', 'Hardware & OS inspector with TXT, JSON, and CSV export.'],
-              ['W / X / N / R', 'Activations & Repair', 'Invoke-WindowsActivation / Invoke-SystemRepair', 'MAS activation, SpotX Spotify patcher, Windows Update, and DISM + SFC repair.']
+              ['1-24', 'Applications Installer', 'Install, update, uninstall, or save/restore your favorite Windows apps in one batch.'],
+              ['Left / Right', 'Essential Tweaks', 'Switch the main menu to 10 safe Windows tweaks (including Brave Debloat) and 3 quick cleanup actions.'],
+              ['P', 'System Manager', 'Visual control center with 236 apps, 69 Windows tweaks, Windows Update profiles, maintenance tools, and power plans.'],
+              ['D', 'DriverTool', 'Detects your motherboard, BIOS, and GPU, checks for newer versions, and downloads drivers from official manufacturer sites.'],
+              ['S', 'System Cleanup', 'Scans and safely removes Windows temp files, update leftovers, browser caches, and GPU shader caches.'],
+              ['M', 'WinTool', 'Downloads Windows 11/10 ISO images and turns a USB flash drive into a bootable Windows installer.'],
+              ['F', 'Unattend.xml Generator', 'Creates an autounattend.xml file to automate fresh Windows installations (skip OOBE, local account, remove bloatware).'],
+              ['Z', 'Zapret Manager', 'Easy graphical manager for Zapret DPI bypass (Discord / YouTube) with strategy benchmark and diagnostics.'],
+              ['I', 'System Information', 'Displays full PC specs (CPU, GPU, RAM, motherboard, BIOS, disks, network) and exports them to TXT, JSON, or CSV.'],
+              ['W / X / N / R', 'Activations & Repair', 'Windows activation (MAS), Spotify patching (SpotX), Windows Update, and system file repair (DISM + SFC).']
             ]
           }
         },
@@ -85,32 +85,31 @@ window.PSS_DOCS = {
           id: 'overview-integrations',
           label: 'Integrations & Ecosystem',
           paragraphs: [
-            'PSS integrates established open-source projects alongside custom Perdanga desktop utilities accessible via the soft command.'
+            'PSS connects with trusted open-source projects and includes direct access to Perdanga companion apps via the soft command.'
           ],
           bullets: [
-            'Microsoft Activation Scripts ([massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)) — invoked via option [W].',
-            'SpotX ([SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX)) — automated Spotify client patcher with -new_theme via option [X].',
-            'WinUtil Tweaks & Apps Catalog ([christitustech/winutil](https://github.com/christitustech/winutil)) — embedded GZip-compressed JSON inside System Manager.',
-            'Zapret DPI Bypass ([flowseal/zapret-discord-youtube](https://github.com/flowseal/zapret-discord-youtube)) — managed through Zapret Manager [Z].',
-            'Perdanga Software Suite (soft command) — direct GitHub release installers for [Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP), [Perdanga11](https://github.com/PerdangaSoftware/Perdanga11), and [Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).'
+            'Microsoft Activation Scripts ([massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)) — press [W] to open Windows & Office activation.',
+            'SpotX ([SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX)) — press [X] to patch the desktop Spotify client.',
+            'WinUtil Tweaks & Apps Catalog ([christitustech/winutil](https://github.com/christitustech/winutil)) — powers the 236 apps and 69 tweaks inside System Manager.',
+            'Zapret DPI Bypass ([flowseal/zapret-discord-youtube](https://github.com/flowseal/zapret-discord-youtube)) — managed visually inside Zapret Manager [Z].',
+            'Perdanga Software Suite (type soft) — one-click installers for [Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP), [Perdanga11](https://github.com/PerdangaSoftware/Perdanga11), and [Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).'
           ]
         },
         {
           id: 'overview-requirements',
           label: 'System Requirements',
           bullets: [
-            'Operating System: Windows 10 (1903+) or Windows 11 (x64).',
-            'PowerShell: Windows PowerShell 5.1 (built-in) or PowerShell 7+.',
-            'Privileges: Administrator rights (auto-elevates via UAC on launch).',
-            'Network: TLS 1.2 enabled for remote launch, package managers, and driver lookups.',
-            'Desktop Session: .NET PresentationFramework (WPF) for GUI modules; headless sessions automatically fall back to console mode.'
+            'Windows 10 (1903 or newer) or Windows 11 (64-bit).',
+            'Built-in Windows PowerShell 5.1 or PowerShell 7+.',
+            'Administrator rights (PSS requests elevation automatically when launched).',
+            'Active internet connection to download apps, drivers, and ISO images.'
           ]
         }
       ],
       codeHeading: 'Quick Launch',
       codeBlocks: [
         {
-          title: 'One-Line Remote Launch',
+          title: 'Run PSS in One Line',
           lang: 'powershell',
           source: 'PowerShell',
           code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
@@ -123,65 +122,58 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'Getting Started',
       title: 'Getting Started',
-      lead: 'Launch PSS remotely with a single command or run it locally from a cloned repository with RunPSS.bat.',
+      lead: 'How to launch PSS in seconds — either directly over the internet or from a downloaded copy on your PC.',
       intro: [
-        'PSS automatically detects how it was invoked. When piped into Invoke-Expression (irm | iex), the bootstrap cradle downloads the script bytes to %TEMP%\\PSS.ps1, prepends a UTF-8 BOM so Windows PowerShell 5.1 renders box-drawing and Unicode glyphs cleanly, and spawns an elevated PowerShell window.',
-        'When launched locally from disk, PSS checks its elevation token and re-launches with -Verb RunAs if Administrator privileges are missing.'
+        'You do not need to install anything first. Open PowerShell, paste one line, press Enter, and accept the Windows Administrator prompt — PSS opens in a ready-to-use window.'
       ],
       tabs: [
         {
           id: 'gs-remote',
-          label: 'Remote Launch (irm | iex)',
+          label: 'Online Launch (Recommended)',
           bullets: [
-            'Press Win + X and open Terminal or Windows PowerShell.',
-            'Paste the launch command below and press Enter.',
-            'Accept the Windows UAC prompt when PSS elevates to Administrator.',
-            'Wait for the animated console menu to initialize Winget / Chocolatey status and scan installed software.'
+            '1. Press Win + X on your keyboard and click Terminal or Windows PowerShell.',
+            '2. Copy the command below, paste it into the window, and press Enter.',
+            '3. Click Yes when Windows asks for Administrator permission.',
+            '4. Wait a few seconds while PSS checks which apps are already installed on your PC.'
           ],
           codeBlocks: [
             {
-              title: 'Run PSS Directly from GitLab',
+              title: 'Paste this into PowerShell and press Enter',
               lang: 'powershell',
-              source: 'PowerShell 5.1 / 7+',
+              source: 'PowerShell',
               code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
             }
           ],
           callout: {
             type: 'tip',
-            title: 'Why PSS.ps1 is stored without a UTF-8 BOM in Git',
-            text: 'Windows PowerShell 5.1 Invoke-Expression treats a leading UTF-8 BOM byte sequence as part of the first token, breaking <# block comments. PSS.ps1 stays BOM-free in GitLab and injects the BOM only when writing %TEMP%\\PSS.ps1 for -File execution.'
+            title: 'Why a second window opens',
+            text: 'PSS automatically opens an elevated Administrator PowerShell window with proper UTF-8 font encoding so all menus, borders, and Russian labels look clean.'
           }
         },
         {
           id: 'gs-local',
-          label: 'Local Launch (RunPSS.bat)',
+          label: 'Offline / Local Folder Launch',
           paragraphs: [
-            'If you clone the repository locally, run RunPSS.bat as Administrator. It verifies Administrator elevation via net session, checks that PowerShell 5+ is in PATH, ensures %TEMP%\\PSS.ps1 has a UTF-8 BOM for -File execution, and launches PSS with -NoProfile -ExecutionPolicy Bypass.'
+            'If you downloaded the repository to your PC, keep PSS.ps1 and RunPSS.bat in the same folder, then right-click RunPSS.bat and choose Run as administrator.'
           ],
           codeBlocks: [
             {
-              title: 'Clone Repository and Launch Locally',
+              title: 'Download with Git and launch locally',
               lang: 'powershell',
-              source: 'Command Prompt / PowerShell',
-              code: 'git clone https://gitlab.com/perdanga/perdanga-software-solutions.git\ncd perdanga-software-solutions\n.\\RunPSS.bat'
-            },
-            {
-              title: 'RunPSS.bat Elevation and BOM Handling',
-              lang: 'powershell',
-              source: 'RunPSS.bat:L46',
-              code: 'powershell -NoProfile -ExecutionPolicy Bypass -Command "\n  $src = \'%~dp0PSS.ps1\'\n  $dst = Join-Path $env:TEMP \'PSS.ps1\'\n  $b = [IO.File]::ReadAllBytes($src)\n  if ($b.Length -ge 3 -and $b[0] -eq 0xEF -and $b[1] -eq 0xBB -and $b[2] -eq 0xBF) {\n    $target = $src\n  } else {\n    $bom = [byte[]]@(0xEF,0xBB,0xBF)\n    $all = New-Object byte[] ($b.Length + 3)\n    [Array]::Copy($bom,0,$all,0,3)\n    [Array]::Copy($b,0,$all,3,$b.Length)\n    [IO.File]::WriteAllBytes($dst,$all)\n    $target = $dst\n  }\n  Start-Process powershell -ArgumentList @(\'-NoProfile\',\'-ExecutionPolicy\',\'Bypass\',\'-File\',\"`\"$target`\"\") -Verb RunAs\n"'
+              source: 'Terminal / PowerShell',
+              code: 'git clone https://gitlab.com/perdanga/perdanga-software-solutions.git   # Download repository\ncd perdanga-software-solutions                                          # Open folder\n.\\RunPSS.bat                                                            # Start PSS as Administrator'
             }
           ]
         },
         {
           id: 'gs-navigation',
-          label: 'Menu Navigation & Modes',
+          label: 'How to Use the Menu',
           bullets: [
-            'Enter space- or comma-separated numbers (e.g. 1 3 5 or 1-4) to select programs and confirm installation.',
-            'Press Left Arrow / Right Arrow in the empty prompt to switch between Programs mode ([PSS]:) and Essential Tweaks mode ([PSS/Tweaks]:).',
-            'Type any option letter (P, D, S, M, F, Z, I, W, X, N, R, V, G, E) to open its corresponding tool or action.',
-            'Type help or ? at any time to open the 2-page interactive command guide.',
-            'Type log to open the active session log file (install_log_YYYYMMDD_HHMMSS.txt) in Notepad.'
+            'Install apps: type their numbers separated by spaces (for example 1 3 5) and press Enter.',
+            'Switch between Apps and Essential Tweaks: make sure the prompt is empty and press Left Arrow or Right Arrow.',
+            'Open any built-in tool: type its letter (for example P for System Manager, D for DriverTool, S for Cleanup) and press Enter.',
+            'Open built-in help: type help or ? at any time.',
+            'Open the session log: type log to inspect everything PSS did in Notepad.'
           ]
         }
       ]
@@ -192,35 +184,35 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'Applications',
       title: 'Applications',
-      lead: 'Install, update, uninstall, search, export, and import applications from one console interface backed by Winget and Chocolatey.',
+      lead: 'Install, update, remove, search, or back up your favorite Windows apps without clicking through separate installers.',
       intro: [
-        'The main console menu lists 24 curated Windows applications sorted alphabetically, with real-time installed detection via Update-InstalledProgramMap and live selection preview as you type numbers.',
-        'Press V to switch the active package manager between Winget (default when available) and Chocolatey (auto-installed via Install-Chocolatey when needed). For an extended catalog of 236 categorized apps, open Perdanga System Manager [P].'
+        'The main PSS screen shows 24 popular programs with a green dot next to anything already installed on your PC. As you type numbers or commands, PSS shows a live preview underneath the prompt so you always see what will run before pressing Enter.',
+        'By default PSS uses Winget. Press V if you prefer Chocolatey (PSS will offer to install Chocolatey automatically if needed). Need even more software? Press P to open System Manager with 236 categorized apps.'
       ],
       screenshot: {
         src: '../assets/PSS.png',
         width: 1493,
         height: 797,
         alt: 'PSS Applications catalog in console',
-        caption: 'Curated 24-app console catalog with green installed indicators, package manager switcher [V], and real-time input preview.'
+        caption: 'Main console menu: green dots mark already installed programs; type numbers or commands at the [PSS]: prompt.'
       },
       tabs: [
         {
           id: 'apps-install',
-          label: 'Install & Upgrade',
+          label: 'Install & Update',
           bullets: [
-            'Type individual numbers (1 5 12), ranges (1-6), or all to batch-install applications.',
-            'Live input preview highlights matching app names directly below the prompt before you press Enter.',
-            'Run up <numbers> or up all to check installed vs latest versions via Get-ProgramVersionDetails and upgrade outdated packages.',
-            'Special installers handle non-standard packages automatically: Install-NvidiaApp, Register-ImageGlassAssociations, and Register-OCCTShortcut.',
-            'Run find <query> to search Winget or Chocolatey repositories and install any arbitrary package ID not in the built-in 24-app list.'
+            'Install several apps at once: type their numbers separated by spaces (1 3 5 12) or as a range (1-5), then press Enter and confirm with Y.',
+            'Install everything in the list: type all and press Enter.',
+            'Update installed apps: type up all to check and update every installed app from the list, or up 3 7 to update only specific ones.',
+            'Install any app not in the 24-app list: type find followed by the app name (for example find notepad++) to search Winget / Chocolatey directly.',
+            'Special apps like NVIDIA App, ImageGlass, and OCCT are configured automatically (file associations and shortcuts included).'
           ],
           codeBlocks: [
             {
-              title: 'Common Application Console Commands',
+              title: 'Type these at the [PSS]: prompt',
               lang: 'powershell',
-              source: 'PSS Prompt [PSS]:',
-              code: '1 3 5 12\n1-5 18\nup all\nup 3 7\nfind notepad++'
+              source: 'Examples',
+              code: '1 3 5 12         # Install apps #1 (7-Zip), #3 (Brave), #5 (Discord), and #12 (Nvidia App)\n1-5 18           # Install apps #1 through #5 plus #18 (Steam)\nup all           # Check and update all installed apps from the list\nup 3 7           # Update only apps #3 and #7\nfind notepad++   # Search Winget / Chocolatey and install any other program'
             }
           ]
         },
@@ -228,36 +220,36 @@ window.PSS_DOCS = {
           id: 'apps-uninstall',
           label: 'Uninstall',
           bullets: [
-            'Use del <numbers>, rm <numbers>, or uninstall <numbers> to remove selected applications.',
-            'Supports single items (del 3), ranges (del 1-4), and bulk removal (del all) with an explicit confirmation box.',
-            'Dedicated cleanup hooks run automatically for special apps: Uninstall-NvidiaApp, Unregister-ImageGlassAssociations, and Unregister-OCCTShortcut.'
+            'Type del (or rm / uninstall) followed by the app numbers you want to remove.',
+            'PSS shows a confirmation box listing the chosen programs before uninstalling anything.',
+            'Shortcuts and extra associations created by PSS are cleaned up automatically.'
           ],
           codeBlocks: [
             {
-              title: 'Uninstall Commands',
+              title: 'Uninstall examples at the [PSS]: prompt',
               lang: 'powershell',
-              source: 'PSS Prompt [PSS]:',
-              code: 'del 4 8\nrm 1-3\nuninstall 12'
+              source: 'Examples',
+              code: 'del 4 8          # Uninstall apps #4 and #8\ndel 1-3          # Uninstall apps #1, #2, and #3\nuninstall 12     # Uninstall app #12 (Nvidia App)'
             }
           ]
         },
         {
           id: 'apps-export',
-          label: 'Export & Import JSON',
+          label: 'Save & Restore App List (JSON)',
           paragraphs: [
-            'Save a portable JSON profile of your installed or selected applications to replicate the exact same software stack on a fresh Windows installation.'
+            'Moving to a new PC or reinstalling Windows? Save your list of installed programs to a JSON file, then restore the entire set in one command later.'
           ],
           bullets: [
-            'exp — Detects currently installed PSS apps and prompts to export them to a JSON file, or specify numbers directly (exp 1 3 5).',
-            'imp <path-or-url> — Loads a local JSON file or remote HTTPS URL via Import-ProgramSelection, shows matched packages, and installs them in one batch.',
-            'Supports both PSS native JSON format and WinUtil-compatible application lists.'
+            'Type exp to automatically detect your installed PSS apps and save them to a JSON file.',
+            'Type exp 1 3 7 18 to export only specific app numbers.',
+            'Type imp followed by a local file path or web URL to install all apps listed in that JSON file.'
           ],
           codeBlocks: [
             {
-              title: 'Export and Import Profiles',
+              title: 'Export and import examples at the [PSS]: prompt',
               lang: 'powershell',
-              source: 'PSS Prompt [PSS]:',
-              code: 'exp\nexp 1 3 7 18\nimp C:\\Users\\Admin\\Desktop\\pss_apps.json\nimp https://example.com/my-setup.json'
+              source: 'Examples',
+              code: 'exp                                         # Save currently installed apps to JSON\nexp 1 3 7 18                                # Save only apps #1, #3, #7, and #18\nimp C:\\Users\\Admin\\Desktop\\pss_apps.json    # Install apps from a local JSON file\nimp https://example.com/my-setup.json       # Install apps from an online JSON link'
             }
           ]
         },
@@ -265,20 +257,27 @@ window.PSS_DOCS = {
           id: 'apps-soft',
           label: 'Perdanga Software (soft)',
           paragraphs: [
-            'Type soft to open Invoke-PerdangaSoftMenu, which queries the latest GitHub releases for PerdangaSoftware desktop tools and installs or uninstalls them directly.'
+            'Type soft at the main menu to open the menu for Perdanga companion apps. PSS automatically checks GitHub for the latest version of each app.'
           ],
           bullets: [
-            '[1] Perdanga VSP (Install-PerdangaVSP / Uninstall-PerdangaVSP) — [PerdangaSoftware/Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP).',
-            '[2] Perdanga11 (Install-Perdanga11 / Uninstall-Perdanga11) — [PerdangaSoftware/Perdanga11](https://github.com/PerdangaSoftware/Perdanga11).',
-            '[3] Nova-Perdanga (Install-NovaPerdanga / Uninstall-NovaPerdanga) — [PerdangaSoftware/Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).',
-            'Direct shortcuts: soft 1, soft all, or soft del 2.'
+            '[1] Perdanga VSP — [PerdangaSoftware/Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP).',
+            '[2] Perdanga11 — [PerdangaSoftware/Perdanga11](https://github.com/PerdangaSoftware/Perdanga11).',
+            '[3] Nova-Perdanga — [PerdangaSoftware/Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).'
+          ],
+          codeBlocks: [
+            {
+              title: 'Perdanga Software commands',
+              lang: 'powershell',
+              source: 'Examples',
+              code: 'soft             # Open interactive Perdanga Software menu\nsoft 1           # Install Perdanga VSP directly\nsoft all         # Install all 3 Perdanga apps\nsoft del 2       # Uninstall Perdanga11'
+            }
           ]
         },
         {
           id: 'apps-catalog',
-          label: 'Built-in 24 Apps Catalog',
+          label: 'Built-in 24 Apps List',
           table: {
-            caption: '24 curated applications built into PSS.ps1 ($programs)',
+            caption: '24 curated applications built into PSS',
             headers: ['#', 'Application', 'Winget ID', 'Chocolatey ID'],
             rows: [
               ['1', '7-Zip', '7zip.7zip', '7zip.install'],
@@ -308,14 +307,6 @@ window.PSS_DOCS = {
             ]
           }
         }
-      ],
-      codeBlocks: [
-        {
-          title: 'Live Installed Detection Pattern',
-          lang: 'powershell',
-          source: 'PSS.ps1:L16868-L16913 (Update-InstalledProgramMap)',
-          code: 'function Update-InstalledProgramMap {\n    $script:installedProgramMap = @{}\n    $regPaths = @(\n        "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",\n        "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",\n        "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*"\n    )\n    $allNames = (Get-ItemProperty $regPaths -ErrorAction SilentlyContinue).DisplayName\n    foreach ($k in $rules.Keys) {\n        $script:installedProgramMap[$k] = [bool](& $rules[$k])\n    }\n}'
-        }
       ]
     },
 
@@ -324,28 +315,27 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'System Manager',
       title: 'Perdanga System Manager',
-      lead: 'Full dark-mode WPF desktop hub combining 236 applications, 69 WinUtil-synced system tweaks with live active-state highlighting, Windows Update policies, Maintenance actions, Quick Tools, Power Plans, and System Info.',
+      lead: 'A visual control center for Windows: install from 236 apps, apply or undo 69 system tweaks, manage Windows Updates, run one-click repairs, and switch power plans.',
       intro: [
-        'Launch System Manager by pressing P from the main menu (Invoke-PerdangaSystemManager). All heavy operations run asynchronously in a dedicated background runspace via Start-BackgroundTask so the UI stays responsive while streaming live output to the bottom console panel.',
-        'System Manager embeds compressed JSON definitions for 236 applications across 10 categories and 69 tweaks synced directly with WinUtil, complete with bilingual English / Russian UI translation.'
+        'Press P in the main menu to open System Manager. Everything runs in the background so the window stays responsive while showing live progress at the bottom. Use the top-right RU / ENG button to switch the window language anytime.'
       ],
       screenshot: {
         src: '../assets/SystemManager.png',
         width: 1440,
         height: 868,
-        alt: 'Perdanga System Manager WPF interface',
-        caption: 'Perdanga System Manager with 7 navigation tabs, live search, background task execution, and console log output.'
+        alt: 'Perdanga System Manager window',
+        caption: 'Perdanga System Manager: 7 tabs on the left, live search, and a bottom log showing every action.'
       },
       tabs: [
         {
           id: 'sm-installs',
-          label: 'Installs (236 Apps)',
+          label: 'Install Apps (236)',
           paragraphs: [
-            'Browse and batch-manage 236 applications grouped into 10 categories with live installed badges, search filtering, and Winget/Chocolatey execution.'
+            'Check the boxes next to any apps you want, then click Install Selected, Uninstall Selected, or Upgrade All. Already installed apps are marked automatically.'
           ],
           table: {
-            caption: 'Embedded System Manager application categories (236 total)',
-            headers: ['Category', 'Count', 'Example Applications'],
+            caption: 'Application categories inside System Manager (236 total)',
+            headers: ['Category', 'Count', 'Popular Apps Included'],
             rows: [
               ['Browsers', '15', 'Brave, Chrome, Chromium, Edge, Firefox, LibreWolf, Floorp, Vivaldi, Zen'],
               ['Communications', '18', 'Discord, Element, Proton Mail, Signal, Telegram, Thunderbird, Vesktop'],
@@ -364,68 +354,59 @@ window.PSS_DOCS = {
           id: 'sm-tweaks',
           label: 'System Tweaks (69)',
           bullets: [
-            'Grouped into Essential Tweaks, Advanced Tweaks - CAUTION, and Customize Preferences.',
-            'Scan-AppliedTweaks inspects registry keys, services, ACLs, and system state on startup and highlights already-active tweaks with an Active badge.',
-            'Dedicated Create Restore Point button sits separately in the toolbar so creating a restore point is never mixed into the tweak queue.',
-            'Supports both Apply Selected and Undo Selected, restoring original registry values, service startup types, and Store Search ACLs.',
-            'See the complete 69-entry matrix in Code Reference -> Tweaks Reference.'
+            'Organized into three clear groups: Essential Tweaks (safe for most PCs), Advanced Tweaks - CAUTION (for experienced users), and Customize Preferences (visual & UI toggles).',
+            'Active Highlight: System Manager automatically checks your PC and highlights tweaks that are already turned on with an Active badge.',
+            'Dedicated Create Restore Point button sits in the toolbar so you can make a safety backup before applying changes.',
+            'Undo anytime: check any tweaks and click Undo Selected to restore the original Windows defaults.',
+            'Need exact registry/service details? See Code Reference → Tweaks Reference.'
           ]
         },
         {
           id: 'sm-wu',
           label: 'Windows Update',
           bullets: [
-            'Recommended Security Profile — Defers feature upgrades by 365 days while delivering critical security & antivirus patches after 4 days, blocking driver overwrites, auto-restarts, and P2P Delivery Optimization.',
-            'Windows Default — Restores factory Windows Update registry policies, automatic services, and scheduled tasks.',
-            'Pause / Disable Updates — Enables NoAutoUpdate policies, stops update services, and disables background update triggers for benchmark or offline systems.',
-            'Status checker (WU_CheckStatus) reads live Windows Update policy keys whenever the tab is selected.'
+            'Recommended Security Profile — Delays big Windows feature upgrades by 365 days for stability while keeping critical security and Defender patches (4-day delay), blocking forced driver overwrites, surprise restarts, and P2P bandwidth sharing.',
+            'Windows Default — Resets Windows Update back to factory settings.',
+            'Pause / Disable Updates — Turns off automatic background updates for dedicated benchmark or offline PCs.'
           ],
           screenshot: {
             src: '../assets/SystemManagerWU.png',
             width: 1438,
             height: 687,
             alt: 'Perdanga System Manager Windows Update profiles',
-            caption: 'Windows Update tab showing Recommended Security Profile, Windows Default, and Pause / Disable Updates cards.'
+            caption: 'Windows Update tab with one-click Recommended Security, Windows Default, and Pause / Disable profiles.'
           }
         },
         {
           id: 'sm-maint',
           label: 'Maintenance (16)',
           table: {
-            caption: 'One-click system maintenance cards',
-            headers: ['Action', 'Task Tag', 'Behavior'],
+            caption: 'One-click maintenance actions in System Manager',
+            headers: ['Action', 'What it does'],
             rows: [
-              ['Enable CompactOS', 'Maint_CompactOS', 'Compresses OS binaries with compact /CompactOS:always to recover 2-4 GB.'],
-              ['Reset Windows Store', 'Maint_ResetStore', 'Runs wsreset and clears broken Microsoft Store cache state.'],
-              ['Force Time Sync', 'Maint_TimeSync', 'Resyncs system clock with NTP server via w32tm /resync.'],
-              ['DNS: Google / Cloudflare / DHCP', 'SetDNS:*', 'Configures IPv4 + IPv6 DNS servers (8.8.8.8, 1.1.1.1, or automatic DHCP).'],
-              ['Update Repair', 'Maint_ResetUpdates', 'Stops update services, clears SoftwareDistribution/catroot2, and restarts them.'],
-              ['Deep Cleanup', 'Maint_Cleanup', 'Runs DISM StartComponentCleanup to trim WinSxS component store.'],
-              ['Network Reset', 'Maint_Network', 'Flushes DNS cache and resets TCP/IP stack and Winsock catalog.'],
-              ['Rebuild Icon / Font Cache', 'Maint_IconCache / Maint_RebuildFontCache', 'Clears corrupted shell icon or system font caches and restarts Explorer.'],
-              ['Reinstall Package Mgr', 'Maint_ReinstallPackageManager', 'Repairs or reinstalls Winget / Chocolatey package manager.'],
-              ['Remove OneDrive', 'Maint_RemoveOneDrive', 'Safely removes OneDrive while protecting user files via ACL guard.'],
-              ['Export Drivers', 'Maint_ExportDrivers', 'Backs up all third-party drivers to C:\\DriversBackup using Export-WindowsDriver.'],
-              ['Clear Event Logs', 'Maint_ClearEventLogs', 'Clears Windows Event Viewer logs via wevtutil.'],
-              ['Enable SSH Server', 'Maint_EnableSSH', 'Installs and starts the built-in Windows OpenSSH Server capability.']
+              ['Enable CompactOS', 'Compresses Windows system files safely to free 2-4 GB of disk space.'],
+              ['Reset Windows Store', 'Clears broken Microsoft Store cache to fix download or update errors.'],
+              ['Force Time Sync', 'Syncs your PC clock with an internet time server right away.'],
+              ['DNS: Google / Cloudflare / DHCP', 'Switches your network DNS to Google (8.8.8.8), Cloudflare (1.1.1.1), or automatic DHCP.'],
+              ['Update Repair', 'Resets stuck Windows Update services and clears corrupted update folders.'],
+              ['Deep Cleanup', 'Trims old Windows update backups inside the WinSxS folder.'],
+              ['Network Reset', 'Flushes DNS cache and resets TCP/IP and Winsock to fix network glitches.'],
+              ['Rebuild Icon / Font Cache', 'Fixes broken desktop icons or corrupted system fonts and restarts Explorer.'],
+              ['Reinstall Package Mgr', 'Repairs or reinstalls Winget / Chocolatey if app installs fail.'],
+              ['Remove OneDrive', 'Uninstalls Microsoft OneDrive while keeping your personal files safe.'],
+              ['Export Drivers', 'Saves a backup copy of all installed third-party drivers to C:\\DriversBackup.'],
+              ['Clear Event Logs', 'Clears old Windows Event Viewer logs.'],
+              ['Enable SSH Server', 'Installs and turns on the built-in Windows OpenSSH Server.']
             ]
           }
         },
         {
           id: 'sm-tools-power',
-          label: 'Tools & Power Plans',
+          label: 'Quick Tools & Power Plans',
           bullets: [
-            'Quick Tools (11 shortcuts): Control Panel, Network Connections (ncpa.cpl), Power Options (powercfg.cpl), Sound Settings (mmsys.cpl), System Properties (sysdm.cpl), User Accounts (netplwiz), Registry Editor, Services (services.msc), God Mode, Task Manager, and Restart Explorer.',
-            'Power Plans (Update-PowerCards): Lists every powercrg GUID with an Active indicator, lets you switch plans in one click, add the hidden Ultimate Performance GUID (e9a42b02-d5df-448d-aa00-03f14749eb61), or restore factory power defaults.'
+            'Quick Tools (11 shortcuts): open Control Panel, Network Adapters, Power Options, Sound Settings, System Properties, User Accounts, Registry Editor, Services, God Mode, Task Manager, or Restart Explorer in one click.',
+            'Power Plans: see every Windows power plan with the active one highlighted, switch plans in one click, unlock the hidden Ultimate Performance plan for desktop PCs, or restore default plans.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Active Tweak State Detection',
-          lang: 'powershell',
-          source: 'PSS.ps1:L2359-L2405 (Scan-AppliedTweaks)',
-          code: 'function Scan-AppliedTweaks {\n    $applied = [System.Collections.Generic.HashSet[string]]::new()\n    foreach ($prop in $sync.TweaksConfig.PSObject.Properties) {\n        $tKey = $prop.Name\n        $entry = $prop.Value\n        if ($entry.Type -eq "Button" -or $entry.Type -eq "Combobox" -or $tKey -eq "WPFTweaksRestorePoint") { continue }\n        $allMatched = $true\n        if ($entry.registry) {\n            foreach ($r in $entry.registry) {\n                $val = (Get-ItemProperty -Path $r.Path -Name $r.Name -ErrorAction SilentlyContinue).($r.Name)\n                if ("$val" -ne "$($r.Value)") { $allMatched = $false; break }\n            }\n        }\n        if ($allMatched) { [void]$applied.Add($tKey) }\n    }\n    return $applied\n}'
         }
       ]
     },
@@ -435,82 +416,56 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'DriverTool',
       title: 'Perdanga DriverTool',
-      lead: 'Detect motherboard, CPU, BIOS, and GPU hardware automatically, compare installed vs official vendor versions, download archives directly from official CDNs, and auto-extract into organized component folders.',
+      lead: 'Finds your motherboard, BIOS, and graphics card automatically, checks if newer drivers exist, downloads archives from official sites, and unpacks them into neat folders.',
       intro: [
-        'Press D in the main menu to launch Invoke-PerdangaDriverTool. It scans WMI/CIM and PnP device tables via Detect-Hardware and Scan-InstalledDrivers, resolves official vendor download URLs through Get-PssMotherboardDrivers and Get-PssGpuDriver, and displays side-by-side INSTALLED and LATEST version columns with color-coded (Latest) and (Update) status.',
-        'Downloads are saved under Desktop\\Drivers(<Model>)\\<Component>\\ (Chipset, LAN, Audio, Wi-Fi, Bluetooth, GPU, BIOS) and ZIP archives are extracted automatically into their respective subfolders so you can immediately run Install Selected or flash BIOS.'
+        'Press D in the main menu to open DriverTool. It reads your PC hardware, compares your currently installed versions against the latest official vendor releases, and marks each component green (Latest) or orange (Update).',
+        'Check the components you need and click Download Selected — archives are saved and automatically unpacked into Desktop\\Drivers(<Board Model>)\\Chipset\\, LAN\\, Audio\\, GPU\\, and BIOS\\. Then click Install Selected to launch the installers.'
       ],
       screenshot: {
         src: '../assets/DriverTool.png',
         width: 956,
         height: 796,
-        alt: 'Perdanga DriverTool WPF interface',
-        caption: 'DriverTool displaying detected motherboard, BIOS, GPU, installed vs latest version comparison, and direct vendor CDN links.'
+        alt: 'Perdanga DriverTool window',
+        caption: 'DriverTool showing detected motherboard, BIOS, GPU, side-by-side Installed vs Latest versions, and official download links.'
       },
       tabs: [
         {
           id: 'dt-motherboards',
-          label: 'Motherboard Vendors',
+          label: 'Supported Motherboards',
           paragraphs: [
-            'DriverTool enforces strict per-vendor domains so each motherboard only downloads from its official manufacturer CDN or support portal.'
+            'Each motherboard downloads strictly from its own official manufacturer server — never from random driver packs.'
           ],
           table: {
-            caption: 'Supported motherboard vendors and resolution strategy',
-            headers: ['Vendor', 'Resolution Strategy', 'Official Download Domain'],
+            caption: 'Supported motherboard brands',
+            headers: ['Brand', 'How DriverTool finds drivers', 'Official Source'],
             rows: [
-              ['ASRock', 'Parses official index.asp#Download & BIOS pages; falls back to polite batched HEAD probes on official ASRock CDN (Chipset, Realtek/Intel LAN, Audio, BIOS) when WAF challenges HTML.', 'download.asrock.com'],
-              ['ASUS', 'Queries ASUS official product support API (pdapi) and selects matching Windows 11/10 Chipset, LAN, Audio, Wi-Fi, Bluetooth, and BIOS archives.', 'dlcdnets.asus.com'],
-              ['MSI', 'Queries MSI product support API + Live Update XML catalog (for MS-xxxx IDs) and verified MSI CDN driver archives.', 'download.msi.com'],
-              ['Gigabyte', 'Parses official Gigabyte support endpoints for BIOS (Fxx format) and Windows driver packages.', 'download.gigabyte.com'],
-              ['Colorful & Biostar', 'Normalizes board model and links directly to the exact official vendor support page.', '[en.colorful.cn](https://en.colorful.cn) / [biostar.com.tw](https://www.biostar.com.tw)']
+              ['ASRock', 'Reads the official ASRock download page and checks official ASRock CDN archives for Chipset, LAN, Audio, and BIOS.', 'download.asrock.com'],
+              ['ASUS', 'Queries the official ASUS support database for matching Windows 11/10 Chipset, LAN, Audio, Wi-Fi, Bluetooth, and BIOS archives.', 'dlcdnets.asus.com'],
+              ['MSI', 'Checks the official MSI support database, MSI Live Update BIOS catalog, and verified MSI CDN archives.', 'download.msi.com'],
+              ['Gigabyte', 'Reads official Gigabyte support listings for BIOS (F-series) and Windows driver packages.', 'download.gigabyte.com'],
+              ['Colorful & Biostar', 'Detects the exact board model and opens the matching official manufacturer support page.', '[en.colorful.cn](https://en.colorful.cn) / [biostar.com.tw](https://www.biostar.com.tw)']
             ]
           }
         },
         {
           id: 'dt-gpu',
-          label: 'GPU Drivers',
+          label: 'Graphics Cards (GPU)',
           bullets: [
-            'NVIDIA (Get-PssGpuDriver): Reads PCI Device ID and laptop/desktop form factor (Win32_SystemEnclosure), resolves official WHQL Game Ready driver from us.download.nvidia.com, and converts Windows WDDM driver strings (e.g. 32.0.15.6147 -> 561.47) via Convert-NvidiaWddmVersion.',
-            'AMD Radeon: Resolves latest Adrenalin Edition installer directly from drivers.amd.com.',
-            'Intel Arc / UHD: Resolves official Windows graphics installer from downloadmirror.intel.com.'
-          ]
-        },
-        {
-          id: 'dt-versions',
-          label: 'Version Comparison',
-          paragraphs: [
-            'Compare-PssVersions handles vendor-specific version formats that break naive numeric sorting:'
-          ],
-          bullets: [
-            'MSI Alphanumeric BIOS: Parses E7E51AMS.1A0 / v1.A2 into branch + base-36 major/minor scores via Convert-MsiBiosKey.',
-            'Gigabyte F-Series BIOS: Compares F10 vs F10a properly so final release F10 ranks higher than beta F10a.',
-            'Realtek LAN Normalization: Matches Windows INF version 10.80.50.407 against Realtek archive format 10.080.0525.2026 by major release series (10.80 == 10.080).',
-            'Standard Multi-Segment Versions: Compares Chipset (8.09.10.2141), GPU (621.47), and ASRock BIOS (4.43 vs 4.70) numerically segment by segment.'
+            'NVIDIA GeForce: automatically detects desktop vs laptop GPUs, shows your clean driver version (for example 621.47), and downloads the official WHQL Game Ready installer from NVIDIA.',
+            'AMD Radeon: downloads the latest official Adrenalin Edition installer directly from AMD.',
+            'Intel Arc / UHD: downloads the latest official Windows graphics driver directly from Intel.'
           ]
         },
         {
           id: 'dt-extract',
-          label: 'Download, Auto-Extract & Install',
+          label: 'How to Download & Install',
           bullets: [
-            'Downloads go into Desktop\\Drivers(<Model>)\\<Component>\\ (e.g. Chipset\\, LAN\\, Audio\\, Wi-Fi\\, Bluetooth\\, GPU\\, BIOS\\).',
-            'Every downloaded .zip archive is automatically extracted into its component folder using .NET ZipFile (with Expand-Archive fallback).',
-            'Click Install Selected to auto-detect the primary installer via Find-PackageInstaller (prioritizing AsrSetup.exe, Setup.exe, Chipset/Adrenalin/GeForce installers, or .inf fallback via pnputil /add-driver).',
-            'BIOS firmware is downloaded and extracted safely without auto-executing, ready to copy to a FAT32 USB drive for BIOS Flashback / Instant Flash.'
+            '1. Click Scan System (or wait a few seconds after opening) to detect your hardware and check latest versions.',
+            '2. Keep checkmarks on the drivers you want to update (green = already up to date, orange = newer version available).',
+            '3. Click Download Selected — PSS saves each file into its own folder on your Desktop and extracts ZIP archives automatically.',
+            '4. Click Install Selected to run the driver installers one by one.',
+            '5. BIOS files are never flashed automatically for safety — copy the extracted BIOS file to a FAT32 USB flash drive and update via your motherboard BIOS menu.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Vendor-Aware Version Comparison',
-          lang: 'powershell',
-          source: 'PSS.ps1:L8890-L8961 (Compare-PssVersions)',
-          code: 'if ($s1 -match \'(?i)^F(\\d+)([a-z])?$\' -and $s2 -match \'(?i)^F(\\d+)([a-z])?$\') {\n    $g1 = [regex]::Match($s1, \'(?i)^F(\\d+)([a-z])?$\')\n    $g2 = [regex]::Match($s2, \'(?i)^F(\\d+)([a-z])?$\')\n    $n1 = [int]$g1.Groups[1].Value; $n2 = [int]$g2.Groups[1].Value\n    if ($n1 -ne $n2) { return [Math]::Sign($n1 - $n2) }\n    $b1 = if ($g1.Groups[2].Success) { [int][char]$g1.Groups[2].Value.ToLower() } else { 999 }\n    $b2 = if ($g2.Groups[2].Success) { [int][char]$g2.Groups[2].Value.ToLower() } else { 999 }\n    return [Math]::Sign($b1 - $b2)\n}\n\nif ($c1 -match \'^10\\.(\\d{1,3})\\.\\d+\\.\\d+$\' -and $c1 -notmatch \'\\.20\\d{2}$\' -and $c2 -match \'^10\\.0?(\\d{1,3})\\.\\d{4}\\.20\\d{2}$\') {\n    $rm1 = [int]([regex]::Match($c1, \'^10\\.(\\d{1,3})\\.\').Groups[1].Value)\n    $rm2 = [int]([regex]::Match($c2, \'^10\\.0?(\\d{1,3})\\.\').Groups[1].Value)\n    return [Math]::Sign($rm1 - $rm2)\n}'
-        },
-        {
-          title: 'Priority-Ordered Installer Detection',
-          lang: 'powershell',
-          source: 'PSS.ps1:L11290-L11311 (Find-PackageInstaller)',
-          code: 'function Find-PackageInstaller($extractPath) {\n    $files = Get-ChildItem -Path $extractPath -Recurse -File -ErrorAction SilentlyContinue\n    $executables = $files | Where-Object {\n        $_.Extension -match "\\.(exe|bat|cmd)$" -and $_.Name -notmatch "(unins|remove|uninstall)"\n    }\n    if ($executables.Count -eq 0) { return $null }\n    return $executables | Sort-Object {\n        if ($_.Name -match "^AsrSetup\\.exe$") { 0 }\n        elseif ($_.Name -match "^Setup\\.exe$") { 1 }\n        elseif ($_.Name -match ".*(Chipset|Adrenalin|GeForce).*Software.*\\.exe$|.*(desktop|notebook)-win.*\\.exe$") { 2 }\n        elseif ($_.Name -match "^Install.*\\.exe$") { 4 }\n        elseif ($_.Name -match ".*Setup.*\\.exe$") { 5 }\n        else { 10 }\n    } | Select-Object -First 1\n}'
         }
       ]
     },
@@ -520,76 +475,55 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'System Cleanup',
       title: 'Perdanga System Cleanup',
-      lead: 'Deep, category-grouped cache and junk scanner built on an async background runspace with safe deletion and live size calculation.',
+      lead: 'Frees up disk space safely by scanning Windows temp files, browser caches, GPU shader caches, and developer caches — without touching your personal files or passwords.',
       intro: [
-        'Press S in the main menu to open Invoke-PerdangaSystemCleanup. It scans System Items, Web Browsers, Developer Caches, and Application Caches (including GPU shader caches, LocalLow, and ProgramData leftovers) in parallel without freezing the WPF TreeView.',
-        'Check or uncheck individual targets or whole categories, inspect exact reclaimed megabytes/gigabytes before deleting, and stop active scans safely at any moment via Stop-CleanupRunspace.'
+        'Press S in the main menu to open System Cleanup. It scans your PC in the background, calculates the exact size of every folder, and lets you pick which categories to clean before deleting anything.'
       ],
       screenshot: {
         src: '../assets/SystemCleanup.png',
         width: 819,
         height: 658,
         alt: 'Perdanga System Cleanup window',
-        caption: 'Hierarchical TreeView displaying category subtotals, individual cache targets, and total reclaimable disk space.'
+        caption: 'System Cleanup showing categories, exact reclaimable sizes, and checkboxes for every target.'
       },
       tabs: [
         {
           id: 'sc-system',
-          label: 'System Items',
+          label: 'Windows & System',
           bullets: [
-            'Windows Temporary Files (%TEMP%, Windows\\Temp, ProgramData\\Temp, LocalLow\\Temp, SquirrelTemp, ServiceProfiles Temp).',
-            'Windows Update Cache (SoftwareDistribution\\Download, DataStore\\Logs, WindowsUpdate logs).',
-            'Delivery Optimization Cache (P2P update cache & logs).',
-            'Windows Log Files, Diagnostics & ETL logs (WDI, SleepStudy, USOShared, ElevatedDiagnostics).',
-            'System Memory & Crash Dumps (Minidump, CrashDumps, LiveKernelReports, MEMORY.DMP).',
-            'Windows Prefetch, Thumbnail Cache (thumbcache_*.db), Icon Cache (iconcache_*.db), Font Cache.',
-            'Microsoft Store & Package Managers (WinGet, Chocolatey, Scoop caches).',
-            'Windows Error Reporting (WER), Windows Search Temp, Windows Defender Scan History, DNS Cache, and Recycle Bin.'
+            'Windows Temporary Files (user and system Temp folders).',
+            'Windows Update & Delivery Optimization download caches.',
+            'Windows logs, crash dumps (Minidump, MEMORY.DMP), and Error Reporting archives.',
+            'Prefetch, Thumbnail cache, Icon cache, and Font cache.',
+            'Microsoft Store, WinGet, Chocolatey, and Scoop download caches.',
+            'DNS cache and Recycle Bin.'
           ]
         },
         {
           id: 'sc-browsers',
           label: 'Web Browsers (7)',
           bullets: [
-            'Google Chrome Cache (Cache, Code Cache, GPUCache, DawnCache, GrShaderCache across profiles).',
-            'Microsoft Edge Cache.',
-            'Mozilla Firefox & Forks Cache (cache2, startupCache, shader-cache).',
-            'Brave Browser Cache.',
-            'Opera & Opera GX Cache.',
-            'Vivaldi Browser Cache.',
-            'Yandex & Arc Browser Cache.'
+            'Cleans cache and GPU shader files only — your passwords, cookies, bookmarks, logins, and history stay untouched.',
+            'Supports Google Chrome, Microsoft Edge, Mozilla Firefox (and forks), Brave, Opera / Opera GX, Vivaldi, Yandex, and Arc.'
           ]
         },
         {
           id: 'sc-dev',
           label: 'Developer Caches',
           bullets: [
-            'npm Package Cache (%APPDATA%\\npm-cache, .npm\\_cacache, _logs).',
-            'Pip, uv, Poetry, Ruff, Pre-commit & Python caches.',
-            'NuGet Package Cache (v3-cache, http-cache, plugins-cache, NuGetScratch).',
-            'Yarn, pnpm & Bun caches.',
-            'Gradle, Cargo, Go build & Composer caches.',
-            'Electron, electron-builder, node-gyp & TypeScript caches.',
-            'JetBrains IDE & Visual Studio ComponentModel/Shadow caches, plus %USERPROFILE%\\.cache.'
+            'JavaScript & Node: npm, Yarn, pnpm, Bun, Electron, node-gyp, TypeScript.',
+            'Python & .NET: pip, uv, Poetry, Ruff, NuGet.',
+            'Other toolchains & IDEs: Gradle, Cargo, Go, Composer, JetBrains IDEs, Visual Studio caches, and user .cache.'
           ]
         },
         {
           id: 'sc-apps',
-          label: 'Application & GPU Caches',
+          label: 'Apps & GPU Shaders',
           bullets: [
-            'NVIDIA DXCache, GLCache, ComputeCache & DirectX Shader Cache.',
-            'AMD DxCache, GLcache & DxcCache.',
-            'Discord, Telegram, Steam, Epic Games, Spotify, OBS, Adobe, and auto-discovered Electron/Chromium AppData cache folders via Add-AppCandidate.',
-            'Locked files in active use are skipped gracefully without interrupting the remaining cleanup queue.'
+            'NVIDIA and AMD DirectX / OpenGL shader caches.',
+            'Cache folders for Discord, Telegram, Steam, Epic Games, Spotify, OBS, Adobe, and other installed apps.',
+            'Files currently in use by open apps are skipped safely without errors.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Wildcard Target Path Resolver',
-          lang: 'powershell',
-          source: 'PSS.ps1:L7744-L7764 (Resolve-TargetPaths)',
-          code: 'function Resolve-TargetPaths([string[]]$Patterns) {\n    $resolved = [System.Collections.Generic.List[string]]::new()\n    foreach ($p in $Patterns) {\n        if ([string]::IsNullOrWhiteSpace($p)) { continue }\n        if ($p.Contains(\'*\') -or $p.Contains(\'?\')) {\n            $items = Get-Item -Path $p -Force -ErrorAction SilentlyContinue\n            foreach ($it in $items) { [void]$resolved.Add($it.FullName) }\n        } elseif (Test-Path -LiteralPath $p) {\n            [void]$resolved.Add($p)\n        }\n    }\n    return $resolved\n}'
         }
       ]
     },
@@ -599,49 +533,41 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'WinTool',
       title: 'Perdanga WinTool',
-      lead: 'Download official Windows 10 and Windows 11 ISO images and create bootable USB flash drives with a compiled C# high-speed file copier.',
+      lead: 'Download genuine Windows 11/10 ISO images and create a bootable Windows installation USB drive in a few clicks.',
       intro: [
-        'Press M in the main menu to open Invoke-PerdangaWinTool. WinTool provides two integrated workflows inside a clean dark WPF window: direct Windows ISO downloading with live progress/cancellation, and automated USB drive formatting + ISO extraction.',
-        'It also includes quick launch buttons to open the Unattend.xml Generator directly so you can drop your autounattend.xml onto the root of your freshly flashed USB drive.'
+        'Press M in the main menu to open WinTool. The Download tab is split into two clear sections: Direct Download (downloads directly inside WinTool from Microsoft servers) and Massgrave Mirrors (opens the newest ISO download page in your browser). The USB tab formats your flash drive and copies the ISO onto it.'
       ],
       screenshot: {
         src: '../assets/WinTool.png',
         width: 798,
         height: 532,
         alt: 'Perdanga WinTool window',
-        caption: 'WinTool interface for downloading Windows 10/11 ISOs (EN / RU) and flashing removable USB media.'
+        caption: 'WinTool window for downloading Windows ISO images and writing them to a bootable USB drive.'
       },
       tabs: [
         {
           id: 'wt-download',
-          label: 'ISO Download',
+          label: 'Download Windows ISO',
           bullets: [
-            'Supports Windows 11 (26H2 / 26H1 / 25H2) and Windows 10 (22H2) in both English (en-us) and Russian (ru-ru).',
-            'Uses asynchronous WebClient.DownloadFileAsync with live byte/percentage progress reporting and instant Stop cancellation.',
-            'Automatically removes incomplete partial .iso files if a download is cancelled.'
+            'DIRECT DOWNLOAD (inside WinTool): downloads genuine Windows 11 (25H2) Consumer (Russian or English) directly from Microsoft CDN with a live progress bar and Stop button. Partial files are deleted automatically if you cancel.',
+            'MASSGRAVE MIRRORS (browser): choose Windows 11 (26H2), Windows 11 (26H1), or Windows 10 (22H2) Consumer (Russian or English) and click Open Link — PSS fetches the latest link directly from Massgrave and opens it in your browser (or downloads directly if the mirror supports direct streams).',
+            'Quick buttons at the bottom open the Unattend Generator and Massgrave Links pages.'
           ]
         },
         {
           id: 'wt-usb',
-          label: 'Bootable USB Creation',
+          label: 'Create Bootable USB',
           bullets: [
-            'Auto-detects removable USB disks via Get-Disk (BusType -match USB or IsRemovable) with one-click Refresh.',
-            'Mounts the chosen .iso via Mount-DiskImage, partitions and formats the selected USB disk, and copies installation files using an inline C# [FastCopier] engine with progress callbacks.',
-            'Cleanly dismounts the ISO via Dismount-DiskImage when finished or stopped.'
+            '1. Plug in a USB flash drive (8 GB or larger) and open the USB tab.',
+            '2. Click Refresh if your USB drive does not appear right away.',
+            '3. Click Browse and select your downloaded Windows .iso file.',
+            '4. Click Write to USB and confirm — WinTool formats the drive, mounts the ISO, copies all setup files at high speed, and ejects the ISO when done.'
           ],
           callout: {
             type: 'warning',
-            title: 'Data Erasure Warning',
-            text: 'Creating a bootable USB wipes all existing partitions and data on the selected removable disk. Double-check the disk number and size before clicking Burn.'
+            title: 'Backup your USB first',
+            text: 'Writing a Windows installer erases all existing files on the selected USB flash drive. Double-check the drive name and size before clicking Write to USB.'
           }
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'USB Detection & ISO Mounting Flow',
-          lang: 'powershell',
-          source: 'PSS.ps1:L7242-L7360 (Invoke-PerdangaWinTool)',
-          code: '$drives = Get-Disk | Where-Object { $_.BusType -match \'USB\' -or $_.IsRemovable -eq $true }\n$isoImg = Get-DiskImage -ImagePath $txtIsoBurn.Text -ErrorAction SilentlyContinue\nif (-not $isoImg.Attached) {\n    $isoImg = Mount-DiskImage -ImagePath $txtIsoBurn.Text -PassThru\n}\n$isoDriveLetter = ($isoImg | Get-Volume).DriveLetter\n[FastCopier]::StartCopy("$($isoDriveLetter):", $driveLetter)\nDismount-DiskImage -ImagePath $txtIsoBurn.Text -ErrorAction SilentlyContinue | Out-Null'
         }
       ]
     },
@@ -651,70 +577,69 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'Unattend.xml',
       title: 'Unattend.xml Generator',
-      lead: 'Visual 5-tab configurator that generates ready-to-use autounattend.xml files for unattended Windows 10/11 installations.',
+      lead: 'Build an autounattend.xml answer file so Windows installs automatically — skipping Microsoft account prompts, hardware checks, and pre-installed bloatware.',
       intro: [
-        'Press F in the main menu to launch Create-UnattendXml. Drop the exported autounattend.xml file into the root folder of your Windows installation USB to automate region setup, hardware requirement bypasses, offline local user accounts, system tweaks, and pre-installed bloatware removal during Windows Setup.',
-        'Every section supports instant EN / RU language switching and generates standards-compliant XML with embedded Specialize and FirstLogonCommands scripts.'
+        'Press F in the main menu to open the Unattend.xml Generator. Pick your preferences across the 5 tabs, click Export XML, and copy the saved autounattend.xml file into the root folder of your Windows installation USB drive. Next time you boot from that USB, Windows Setup applies your choices automatically.'
       ],
       screenshot: {
         src: '../assets/UnattendGenerator.png',
         width: 1115,
         height: 845,
         alt: 'Perdanga Unattend.xml Generator window',
-        caption: '5-tab Unattend.xml Generator with Region, WinPE, Accounts, Tweaks, and Remove Bloatware controls.'
+        caption: '5-tab Unattend.xml Generator for Region, WinPE/Bypass, User Accounts, Tweaks, and Bloatware Removal.'
       },
       tabs: [
         {
           id: 'un-region',
           label: '1. Region & Language',
           bullets: [
-            'Configure Display Language, Input Locale / Keyboard Layouts, System Locale, User Locale, and Time Zone.',
-            'Eliminates all initial Windows Setup regional screens automatically.'
+            'Pick your Windows display language, keyboard layouts, region, and time zone.',
+            'Skips all initial language and keyboard setup screens during installation.'
           ]
         },
         {
           id: 'un-winpe',
           label: '2. Setup & WinPE',
           bullets: [
-            'Bypass Windows 11 hardware checks (TPM 2.0, Secure Boot, RAM, CPU) during Windows PE.',
-            'BypassNRO — Allows Windows 11 OOBE installation completely offline without a Microsoft account.',
-            'Skip Wi-Fi Setup in OOBE and optionally hide customization PowerShell windows (-WindowStyle Hidden).',
-            'Optional automated Windows PE disk partitioning .cmd script for zero-touch VM or clean-disk installs.'
+            'Bypass Windows 11 hardware checks (TPM 2.0, Secure Boot, RAM, CPU) on older PCs.',
+            'BypassNRO — lets you install Windows 11 completely offline without signing into a Microsoft account.',
+            'Skip the Wi-Fi setup screen during first-boot setup (OOBE).',
+            'Optional automatic disk partitioning script for fully unattended clean installs or virtual machines.'
           ]
         },
         {
           id: 'un-accounts',
           label: '3. User Accounts',
           bullets: [
-            'Create an offline Primary Administrator local account with optional password and auto-logon.',
-            'Optionally create a Secondary standard user account automatically during OOBE.'
+            'Create an offline local Administrator account automatically (with optional password and auto-login).',
+            'Optionally create a second standard user account during setup.'
           ]
         },
         {
           id: 'un-tweaks',
           label: '4. System Tweaks',
           bullets: [
-            'Configure PowerShell ExecutionPolicy (RemoteSigned) out of the box.',
-            'Optional settings for User Account Control (UAC), System Restore, Explorer defaults, telemetry, and desktop ergonomics applied at first logon.'
+            'Allow running PowerShell scripts right after installation (RemoteSigned policy).',
+            'Optional settings for UAC, System Restore, Explorer, and privacy applied on first logon.'
           ]
         },
         {
           id: 'un-bloat',
           label: '5. Remove Bloatware',
           bullets: [
-            'Interactive checklist of built-in UWP / Appx packages (Clipchamp, Cortana, Bing News/Weather, Solitaire, Xbox, Feedback Hub, Teams, etc.).',
-            'One-click Apply Recommended Bloat preset (Apply-RecommendedBloat) selects safe defaults while preserving Microsoft Store and core utilities.',
-            'Click Export XML to save autounattend.xml directly to your USB drive or desktop.'
+            'Choose which built-in Windows apps (Clipchamp, Cortana, News, Weather, Solitaire, Teams, etc.) should be removed automatically.',
+            'Click Apply Recommended to select safe defaults while keeping Microsoft Store and essential apps.',
+            'Click Export XML to save autounattend.xml.'
           ]
         }
       ],
-      codeHeading: 'USB Deployment Layout',
+      codeHeading: 'Where to Put autounattend.xml',
       codeBlocks: [
         {
-          title: 'How Windows Setup Uses autounattend.xml',
+          title: 'Place autounattend.xml in the root folder of your Windows USB',
           lang: 'powershell',
-          source: 'Deployment Layout',
-          code: 'E:\\                       # Bootable Windows 10/11 USB root\n├── boot\\\n├── efi\\\n├── sources\\\n├── setup.exe\n└── autounattend.xml      # Exported from PSS Unattend Generator'
+          source: 'USB Folder Layout',
+          code: 'E:\\                       # Root folder of your bootable Windows USB drive\n├── boot\\\n├── efi\\\n├── sources\\\n├── setup.exe\n└── autounattend.xml      # Save your exported file right here'
         }
       ]
     },
@@ -724,47 +649,37 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'Zapret Manager',
       title: 'Perdanga Zapret Manager',
-      lead: 'Graphical and console manager for zapret-discord-youtube DPI bypass services, strategy benchmarking, IPSet traffic filtering, and conflict diagnostics.',
+      lead: 'Easy visual manager for Zapret DPI bypass (Discord / YouTube): install as a background service, benchmark strategies to find the fastest one, and fix network conflicts.',
       intro: [
-        'Press Z in the main menu to launch Invoke-PerdangaZapretManager (or pass -Console for terminal mode). It follows the unified Perdanga 3-tab dark WPF design (Control, Benchmark, Settings & Fixes) with live Windows service status and bilingual EN / RU labels.',
-        'Zapret Manager handles downloading/reinstalling the Zapret package, parsing strategy arguments from .bat files via Parse-StrategyArgs, installing or removing the WinDivert Windows service, running parallel endpoint benchmarks to find the winning strategy, and fixing driver/TCP conflicts.'
+        'Press Z in the main menu to open Zapret Manager. Instead of editing batch files by hand, you can pick a strategy from a dropdown, run an automatic benchmark to see which one works best on your ISP, and install it as a Windows service in one click.'
       ],
       tabs: [
         {
           id: 'zap-control',
           label: '1. Control',
           bullets: [
-            'Live status cards for the Zapret Windows Service, winws.exe process, active strategy, and WinDivert driver.',
-            'Strategy selector dropdown populated from installed strategy files (Get-ZapretStrategiesList) with instant Refresh.',
-            'Service Actions: Install Service (Install-ZapretServiceAction), Remove Service, Restart Service, Start/Stop Standalone, and Reset All.'
+            'Shows live status of the Zapret Windows Service, winws.exe process, active strategy, and WinDivert driver.',
+            'Pick any strategy from the dropdown list and click Install Service (runs automatically in the background after reboot) or Start Standalone (runs only until you stop it).',
+            'Use Restart Service, Remove Service, or Reset All whenever you want to switch or clean up.'
           ]
         },
         {
           id: 'zap-bench',
           label: '2. Benchmark',
           bullets: [
-            'Tests candidate strategies in parallel against target endpoints via Invoke-ZapretParallelCheck and Test-PingEndpoint.',
-            'Streams live latency/reachability results to the output pane with Stop, Clear, and Save Report buttons.',
-            'One-click Install as Service button applies the highest-scoring winning strategy immediately.'
+            'Click Start Benchmark to test all available strategies automatically against target endpoints.',
+            'Watch live results and save a report if needed.',
+            'Once finished, click Install as Service next to the winning strategy to activate it immediately.'
           ]
         },
         {
           id: 'zap-settings',
           label: '3. Settings & Fixes',
           bullets: [
-            'IPSet Traffic Filtering: Switch between Loaded (List Only), Any (All Destinations), and None (Disable IPSet) via Set-ZapretIpsetModeInfo.',
-            'Game Filter Port Management: Configure custom TCP/UDP game port ranges (Get-ZapretGameFilterInfo / Set-ZapretGameFilterInfo).',
-            'Diagnostics & System Repair: Run Diagnostics (Invoke-ZapretDiagnosticsAndFix), Clean Drivers & Conflicts (Fix-ZapretConflictsAction), Enable TCP Timestamps, and Clear Discord Cache.',
-            'Updates: One-click Update IPSet List, Update Discord Hosts, and Reinstall Zapret Package.'
+            'IPSet Mode: switch between Loaded (lists only), Any (all traffic), or None (disabled).',
+            'Game Filter: add custom TCP/UDP port ranges if online games need filtering.',
+            'One-click fixes: Run Diagnostics, Clean Drivers & Conflicts, Enable TCP Timestamps, Clear Discord Cache, Update IPSet List, Update Discord Hosts, and Reinstall Zapret Package.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Service Installation & Strategy Parsing',
-          lang: 'powershell',
-          source: 'PSS.ps1:L15158-L15184 (Install-ZapretServiceAction)',
-          code: '$argsStr = Parse-StrategyArgs -StrategyName $StrategyName\n$binPath = "`"$winwsExe`" $argsStr"\nsc.exe create zapret binPath= $binPath DisplayName= "zapret" start= auto | Out-Null\nsc.exe description zapret "zapret DPI bypass software" | Out-Null\nsc.exe start zapret | Out-Null'
         }
       ]
     },
@@ -774,39 +689,35 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'System Information',
       title: 'System Information',
-      lead: 'Clean hardware and OS diagnostic inspector with one-click clipboard copy and TXT, JSON, or CSV report export.',
+      lead: 'View your full PC hardware and Windows specs in one clean window and copy or save them to a file.',
       intro: [
-        'Press I in the main menu to launch Show-SystemInfo. It queries CIM/WMI hardware classes asynchronously via Update-SystemInfo, organizes results into six dark-themed cards, and displays your computer name and user badge in the header.',
-        'Use Export to File (Format-SystemInfoReport) to save structured diagnostics in .txt, .json, or .csv format for troubleshooting or hardware documentation.'
+        'Press I in the main menu to open System Information. It collects your OS, CPU, motherboard, BIOS, RAM sticks, graphics card, disks, and network adapters in six neat cards.'
       ],
       screenshot: {
         src: '../assets/SystemInformation.png',
         width: 1098,
         height: 858,
         alt: 'Perdanga System Information window',
-        caption: 'System Information displaying OS, CPU, Motherboard/BIOS, RAM modules, GPU VRAM, Disks, and Network Adapters.'
+        caption: 'System Information showing OS, CPU, Motherboard/BIOS, RAM modules, GPU VRAM, Disks, and Network Adapters.'
       },
       tabs: [
         {
           id: 'si-cards',
-          label: 'Collected Hardware Data',
+          label: 'What It Shows',
           bullets: [
-            'Operating System: Edition, Version, Build Number, Architecture, Uptime, Install Date.',
-            'Processor & Motherboard: CPU model, cores/threads, clock speed, motherboard vendor/model, BIOS version and release date.',
-            'Memory (RAM): Total installed, available RAM, and per-DIMM capacity, speed (MHz), and manufacturer.',
-            'Video Card(s): GPU model(s), dedicated VRAM, and current installed driver version.',
-            'Disk Drives: Physical drives, interface type, model, capacity, and partition health.',
-            'Network Adapters: Active NIC names, MAC addresses, IPv4/IPv6 addresses, and link speeds.'
+            'Operating System: Windows edition, version, build number, architecture, uptime, and install date.',
+            'Processor & Motherboard: CPU model, cores/threads, clock speed, motherboard model, BIOS version and release date.',
+            'Memory (RAM): total and free RAM plus every individual stick (size, MHz speed, manufacturer).',
+            'Video Card(s): GPU model, VRAM amount, and installed driver version.',
+            'Disk Drives & Network: storage models/capacities and active network adapters with IP/MAC addresses.'
           ]
         },
         {
           id: 'si-export',
-          label: 'Export Formats',
+          label: 'Copy & Save Reports',
           bullets: [
-            'Copy to Clipboard — Copies a clean plain-text summary ready to paste into support chats or bug reports.',
-            'Text (.txt) — Human-readable sectioned report generated by Format-SystemInfoReport.',
-            'JSON (.json) — Machine-readable hardware snapshot for scripting or inventory tracking.',
-            'CSV (.csv) — Flat key-value spreadsheet format for Excel or inventory imports.'
+            'Copy to Clipboard — copies a clean text summary you can paste into Discord or support chats.',
+            'Export to File — save your PC specs as Plain Text (.txt), JSON (.json), or Spreadsheet (.csv).'
           ]
         }
       ]
@@ -817,62 +728,53 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'Activations & Repair',
       title: 'Activations, Updates & System Repair',
-      lead: 'Built-in maintenance workflows for Windows & Spotify activation, PSWindowsUpdate automation, and DISM + SFC integrity repair.',
+      lead: 'Built-in one-key tools for activating Windows/Office, patching Spotify, installing Windows Updates, and repairing corrupted Windows system files.',
       intro: [
-        'Four dedicated shortcuts in the main menu handle common post-install maintenance without leaving the PSS console, with full session logging and confirmation prompts.'
+        'Four shortcut letters in the main PSS menu handle common post-install tasks with step-by-step confirmation prompts.'
       ],
       screenshot: {
         src: '../assets/WindowsActivation.png',
         width: 602,
         height: 539,
         alt: 'Windows Activation menu (HWID, Ohook, TSforge, Online KMS)',
-        caption: 'Microsoft Activation Scripts interactive console menu launched via option [W].'
+        caption: 'Microsoft Activation Scripts interactive menu opened when pressing [W].'
       },
       tabs: [
         {
           id: 'act-windows',
           label: 'Activate Windows [W]',
           paragraphs: [
-            'Invoke-WindowsActivation downloads and executes Microsoft Activation Scripts (MAS) over TLS 1.2 while teeing output to the session log.'
-          ],
-          codeBlocks: [
-            {
-              title: 'Windows Activation Routine',
-              lang: 'powershell',
-              source: 'PSS.ps1:L147-L165 (Invoke-WindowsActivation)',
-              code: '[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n$activationScriptContent = Invoke-RestMethod -Uri $actTarget -UseBasicParsing\n$sb = [ScriptBlock]::Create($activationScriptContent)\n& $sb 2>&1 | Tee-Object -FilePath $script:logFile -Append'
-            }
+            'Press W in the main menu to launch Microsoft Activation Scripts (MAS). Choose [1] HWID for permanent Windows activation, [2] Ohook for Office, or [5] to check your current activation status.'
           ]
         },
         {
           id: 'act-spotify',
           label: 'Activate Spotify [X]',
           paragraphs: [
-            'Invoke-SpotXActivation prompts for explicit confirmation, fetches the official SpotX run.ps1 (with GitHub Pages fallback), executes it with -new_theme, and detects antivirus blocks with clear guidance.'
+            'Press X in the main menu to run the official SpotX patcher for desktop Spotify (with the modern theme enabled).'
           ],
           bullets: [
             'Primary URL: [raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1](https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1)',
             'Fallback URL: [spotx-official.github.io/SpotX/run.ps1](https://spotx-official.github.io/SpotX/run.ps1)',
-            'Automatically catches Windows Defender PUA/HackTool script blocks and explains how to resolve them.'
+            'If Windows Defender flags SpotX as PUA/HackTool, PSS detects the block and explains how to temporarily pause Real-time Protection.'
           ]
         },
         {
           id: 'act-update',
           label: 'Update Windows [N]',
           paragraphs: [
-            'Invoke-WindowsUpdate installs or imports the PSWindowsUpdate module for the current user to scan and install pending Windows Updates. If module installation is unavailable, it automatically falls back to the native COM Microsoft.Update.Session API.'
+            'Press N to scan for and install pending Windows Updates right from the console (uses PSWindowsUpdate with an automatic fallback to native Windows Update if needed).'
           ]
         },
         {
           id: 'act-repair',
           label: 'System Repair [R / sfc]',
           paragraphs: [
-            'Invoke-SystemRepair runs a guided 2-step Windows image and system file integrity repair:'
+            'Press R (or type sfc / repair) if Windows has glitches, crashes, or missing system files. PSS runs a full 2-step repair automatically:'
           ],
           bullets: [
-            'Step 1/2 — DISM /Online /Cleanup-Image /RestoreHealth to repair the Windows Component Store.',
-            'Step 2/2 — sfc /scannow to verify and restore protected Windows system files.',
-            'Also reachable directly by typing r, sfc, or repair at the PSS prompt.'
+            'Step 1 — Repairs the Windows system image using DISM /Online /Cleanup-Image /RestoreHealth.',
+            'Step 2 — Checks and restores damaged Windows system files using sfc /scannow.'
           ]
         }
       ]
@@ -883,32 +785,32 @@ window.PSS_DOCS = {
       group: 'USER GUIDE',
       navLabel: 'CLI Commands',
       title: 'Console Commands & Shortcuts',
-      lead: 'Complete reference of every command, key binding, and menu mode accepted at the [PSS]: and [PSS/Tweaks]: prompts.',
+      lead: 'Quick cheat sheet of every key and command you can type in the main PSS console window.',
       intro: [
-        'PSS uses a custom character-by-character input reader (Read-MenuInput) that renders real-time matched items below the prompt via Get-MenuInputPreview and switches between Programs mode and Essential Tweaks mode using Left/Right Arrow keys.'
+        'As you type at the [PSS]: prompt, a live hint appears underneath showing exactly what your input matches. Press Left or Right Arrow on an empty prompt to switch between the Apps list and Essential Tweaks.'
       ],
       tabs: [
         {
           id: 'cli-letters',
-          label: 'Menu Option Letters',
+          label: 'Single-Letter Shortcuts',
           table: {
-            caption: 'Single-letter main menu shortcuts ($script:mainMenuLetters)',
-            headers: ['Key', 'Action', 'Target Function'],
+            caption: 'Single-letter main menu shortcuts',
+            headers: ['Key', 'Opens / Runs'],
             rows: [
-              ['P', 'Perdanga System Manager', 'Invoke-PerdangaSystemManager'],
-              ['Z', 'Zapret Manager', 'Invoke-PerdangaZapretManager'],
-              ['D', 'Perdanga DriverTool', 'Invoke-PerdangaDriverTool'],
-              ['M', 'Perdanga WinTool', 'Invoke-PerdangaWinTool'],
-              ['F', 'Create Unattend.xml File', 'Create-UnattendXml'],
-              ['V', 'Switch Package Manager (winget / choco)', 'Inline toggle + Install-Chocolatey'],
-              ['W', 'Activate Windows (MAS)', 'Invoke-WindowsActivation'],
-              ['X', 'Activate Spotify (SpotX)', 'Invoke-SpotXActivation'],
-              ['N', 'Update Windows', 'Invoke-WindowsUpdate'],
-              ['S', 'System Cleanup', 'Invoke-PerdangaSystemCleanup'],
-              ['I', 'Show System Information', 'Show-SystemInfo'],
-              ['G', 'Open GitLab Repository in Browser', 'Start-Process'],
-              ['R', 'System Repair (DISM + SFC)', 'Invoke-SystemRepair'],
-              ['E', 'Exit PSS', 'Clean exit']
+              ['P', 'Perdanga System Manager (236 apps, 69 tweaks, maintenance, power plans)'],
+              ['Z', 'Zapret Manager (DPI bypass service & benchmark)'],
+              ['D', 'DriverTool (official motherboard, BIOS & GPU drivers)'],
+              ['M', 'WinTool (Windows ISO download & bootable USB creator)'],
+              ['F', 'Unattend.xml Generator (automated Windows installer config)'],
+              ['S', 'System Cleanup (junk, browser & GPU shader cache cleaner)'],
+              ['I', 'System Information (PC hardware & OS specs)'],
+              ['W', 'Activate Windows & Office (MAS)'],
+              ['X', 'Patch Spotify (SpotX)'],
+              ['N', 'Install Windows Updates'],
+              ['R', 'System Repair (DISM + SFC)'],
+              ['V', 'Switch package manager between Winget and Chocolatey'],
+              ['G', 'Open PSS GitLab repository in your browser'],
+              ['E', 'Exit PSS']
             ]
           }
         },
@@ -916,21 +818,19 @@ window.PSS_DOCS = {
           id: 'cli-commands-list',
           label: 'Text Commands',
           table: {
-            caption: 'Interactive console commands parsed in the main loop',
-            headers: ['Command', 'Aliases', 'Description'],
+            caption: 'Commands you can type at the [PSS]: prompt',
+            headers: ['Command', 'Example', 'What it does'],
             rows: [
-              ['1 3 5 / 1-6 / all', 'Numbers & ranges', 'Select programs (Programs mode) or tweaks (Tweaks mode) to install or apply.'],
-              ['up [nums|all]', 'upgrade, update', 'Check versions and upgrade selected or all installed catalog applications.'],
-              ['del <nums|all>', 'rm, remove, uninstall', 'Uninstall selected catalog apps, or undo selected Essential Tweaks in Tweaks mode.'],
-              ['find <query>', '—', 'Search Winget or Chocolatey repositories and install any package by ID.'],
-              ['exp [nums]', 'export', 'Export installed or selected catalog applications to a portable JSON file.'],
-              ['imp [path|url]', 'import', 'Import and batch-install applications from a local or remote JSON file.'],
-              ['soft', '—', 'Open Perdanga Software menu (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
-              ['sfc / repair', 'r', 'Run 2-step DISM RestoreHealth + SFC /scannow integrity repair.'],
-              ['log', '—', 'Open the active session install_log_*.txt file in Notepad.'],
-              ['page <n>', 'Left / Right arrows', 'Navigate between menu pages and toggle between Programs and Essential Tweaks mode.'],
-              ['help', '?, man, -h, --help', 'Open the 2-page interactive PSS Command Guide.'],
-              ['art [args]', 'holyart', 'Launch the optional HolyPerdangaArt ASCII art module.']
+              ['Numbers / range / all', '1 3 5  or  1-6  or  all', 'Install chosen apps (or apply chosen tweaks in Tweaks mode).'],
+              ['up', 'up all  or  up 3 7', 'Check and update all or selected installed apps.'],
+              ['del', 'del 4 8  or  del 1-3', 'Uninstall chosen apps (or undo chosen tweaks in Tweaks mode).'],
+              ['find', 'find notepad++', 'Search Winget / Chocolatey and install any app not in the 24-app list.'],
+              ['exp', 'exp  or  exp 1 3 7', 'Save your installed or chosen apps into a JSON file.'],
+              ['imp', 'imp setup.json', 'Install all apps listed in a local JSON file or web URL.'],
+              ['soft', 'soft  or  soft 1', 'Open the Perdanga Software menu (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
+              ['sfc / repair', 'sfc', 'Run 2-step Windows repair (DISM + SFC).'],
+              ['log', 'log', 'Open the current session log file in Notepad.'],
+              ['help / ?', 'help', 'Open the 2-page built-in command guide.']
             ]
           }
         },
@@ -938,32 +838,32 @@ window.PSS_DOCS = {
           id: 'cli-tweaks-mode',
           label: 'Essential Tweaks Mode',
           paragraphs: [
-            'Press Right Arrow from the Programs menu to switch to Essential Tweaks mode ([PSS/Tweaks]:). Applied tweaks are automatically highlighted in green via Update-AppliedTweakMap.'
+            'Press Right Arrow from the main menu to switch to Essential Tweaks ([PSS/Tweaks]:). Green dots show tweaks already active on your PC. Type numbers (for example 1 2 9) to apply tweaks, or del 2 to undo them.'
           ],
           screenshot: {
             src: '../assets/EssentialTweaks.png',
             width: 991,
             height: 178,
             alt: 'PSS Essential Tweaks console panel with active green indicators and Actions row',
-            caption: 'Console Essential Tweaks mode showing live green active indicators [1-10] and built-in Actions [11-13].'
+            caption: 'Essential Tweaks mode: green dots mark active tweaks [1-10], plus quick actions [11-13] at the bottom.'
           },
           table: {
-            caption: 'Console Essential Tweaks & Quick Actions (Get-PssTweaksCatalog)',
-            headers: ['#', 'Tweak / Action', 'ID', 'Undoable'],
+            caption: 'Console Essential Tweaks & Quick Actions',
+            headers: ['#', 'Tweak / Action', 'Undoable'],
             rows: [
-              ['1', 'Activity History - Disable', 'WPFTweaksActivity', 'Yes'],
-              ['2', 'Brave Browser - Debloat', 'WPFTweaksBraveDebloat', 'Yes'],
-              ['3', 'ConsumerFeatures - Disable', 'WPFTweaksConsumerFeatures', 'Yes'],
-              ['4', 'Delivery Optimization - Disable', 'WPFTweaksDeliveryOptimization', 'Yes'],
-              ['5', 'End Task With Right Click - Enable', 'WPFTweaksEndTaskOnTaskbar', 'Yes'],
-              ['6', 'File Explorer Auto Folder Discovery - Disable', 'WPFTweaksDisableExplorerAutoDiscovery', 'Yes'],
-              ['7', 'Location Tracking - Disable', 'WPFTweaksLocation', 'Yes'],
-              ['8', 'Services - Set to Manual', 'WPFTweaksServices', 'Yes'],
-              ['9', 'Telemetry - Disable', 'WPFTweaksTelemetry', 'Yes'],
-              ['10', 'Windows Platform Binary Table (WPBT) - Disable', 'WPFTweaksWPBT', 'Yes'],
-              ['11', 'Disk Cleanup - Run', 'WPFTweaksDiskCleanup', 'Action'],
-              ['12', 'Restore Point - Create', 'WPFTweaksRestorePoint', 'Action'],
-              ['13', 'Temporary Files - Remove', 'WPFTweaksDeleteTempFiles', 'Action']
+              ['1', 'Disable Activity History', 'Yes'],
+              ['2', 'Debloat Brave Browser (disables Rewards, Leo AI, Wallet, VPN, telemetry)', 'Yes'],
+              ['3', 'Disable Consumer Features (stops promoted Store app installs)', 'Yes'],
+              ['4', 'Disable Delivery Optimization (stops P2P Windows Update uploads)', 'Yes'],
+              ['5', 'Enable End Task with Right Click on Taskbar', 'Yes'],
+              ['6', 'Disable File Explorer Auto Folder Discovery', 'Yes'],
+              ['7', 'Disable Location Tracking', 'Yes'],
+              ['8', 'Set Selected Background Services to Manual', 'Yes'],
+              ['9', 'Disable Microsoft Telemetry', 'Yes'],
+              ['10', 'Disable Windows Platform Binary Table (WPBT)', 'Yes'],
+              ['11', 'Run Disk Cleanup (Drive C:)', 'One-time action'],
+              ['12', 'Create System Restore Point', 'One-time action'],
+              ['13', 'Remove Temporary Files', 'One-time action']
             ]
           }
         }
@@ -1140,13 +1040,13 @@ window.PSS_DOCS = {
       group: 'CODE REFERENCE',
       navLabel: 'Functions Reference',
       title: 'PowerShell Functions Reference',
-      lead: 'Indexed map of the primary functions inside PSS.ps1 with line numbers, parameters, and responsibilities.',
+      lead: 'Indexed map of the primary functions inside PSS.ps1 with parameters and responsibilities.',
       intro: [
-        'PSS.ps1 contains 128 functions (including nested GUI helpers). The table below indexes all primary top-level and module-level functions with their exact line ranges in PSS.ps1 v2.1.'
+        'The table below indexes the main top-level and module functions inside PSS.ps1 v2.1 for developers auditing or extending the script.'
       ],
       filterableTable: {
         id: 'functions-table',
-        placeholder: 'Filter functions by name, module, or line range (e.g. Driver, Zapret, Tweak, Install)...',
+        placeholder: 'Filter functions by name or module (e.g. Driver, Zapret, WinTool, Tweak, Install)...',
         caption: 'Primary PowerShell functions in PSS.ps1',
         headers: ['Function', 'Lines', 'Parameters', 'Responsibility'],
         rows: [
@@ -1168,23 +1068,24 @@ window.PSS_DOCS = {
           ['Get-ProgramVersionDetails', 'L6212-L6351', 'ProgramName, PackageId, PackageManager', 'Resolves installed vs latest repository versions before upgrading.'],
           ['Update-Programs', 'L6353-L6537', 'ProgramsToUpdate', 'Upgrades selected or all installed catalog programs.'],
           ['Uninstall-Programs', 'L6539-L6666', 'ProgramsToUninstall', 'Removes selected programs and invokes post-uninstall cleanup hooks.'],
-          ['Invoke-PerdangaWinTool', 'L6668-L7384', '—', 'WPF Windows 10/11 ISO downloader and bootable USB flasher ([FastCopier]).'],
-          ['Invoke-PerdangaSystemCleanup', 'L7386-L8888', '—', 'Async multi-category system, browser, dev, and application cache cleaner.'],
-          ['Compare-PssVersions', 'L8890-L8961', 'Installed, Web', 'Vendor-aware version comparator (MSI alphanumeric, Gigabyte Fxx, Realtek LAN, semver).'],
-          ['Get-PssMotherboardDrivers', 'L8963-L9796', 'Vendor, Model, Platform, Socket, CurrentBiosVersion, ...', 'Resolves official vendor CDN URLs and latest versions for 6 motherboard brands.'],
-          ['Get-PssGpuDriver', 'L9798-L9904', 'GpuVendor, GpuName, PnpDeviceId, IsLaptop', 'Resolves official NVIDIA, AMD Adrenalin, and Intel Arc driver downloads.'],
-          ['Invoke-PerdangaDriverTool', 'L9906-L11741', '—', 'WPF DriverTool with hardware scan, version diff, auto-extract, and Find-PackageInstaller.'],
-          ['Create-UnattendXml', 'L11743-L14942', '—', '5-tab WPF autounattend.xml generator with WinPE, BypassNRO, and bloatware removal.'],
-          ['Invoke-PerdangaZapretManager', 'L14944-L16651', 'Console', '3-tab WPF + Console DPI bypass service manager, benchmark engine, and IPSet configurator.'],
-          ['Update-InstalledProgramMap', 'L16868-L16913', '—', 'Scans Uninstall registry hives and binary paths for live green status indicators.'],
-          ['Get-PssTweaksCatalog', 'L16964-L17363', '—', 'Returns the 13 console Essential Tweaks & Quick Actions definitions.'],
-          ['Update-AppliedTweakMap', 'L17365-L17377', '—', 'Checks live registry/service state to highlight active tweaks in console mode.'],
-          ['Invoke-PssTweaks', 'L17379-L17442', 'TweaksToRun, Undo', 'Applies or reverts console Essential Tweaks and updates live status map.'],
-          ['Show-Menu', 'L17444-L18232', '—', 'Renders the animated ASCII console UI for Programs and Essential Tweaks modes.'],
-          ['Get-MenuInputPreview', 'L18234-L18437', 'rawInput', 'Computes live command/program match previews as the user types.'],
-          ['Read-MenuInput', 'L18523-L18656', '—', 'Non-blocking console key loop handling arrows, backspace, and live preview updates.'],
-          ['Invoke-PerdangaSoftMenu', 'L18658-L18921', 'Argument', 'Interactive sub-menu for Perdanga VSP, Perdanga11, and Nova-Perdanga.'],
-          ['Show-Help', 'L18923-L19178', '—', '2-page interactive command and tweak reference inside the console.']
+          ['Resolve-PssWindowsIsoLink', 'L6668-L6745', 'VersionKey, LangCode', 'Resolves direct Microsoft CDN ISO streams and live Massgrave mirror links.'],
+          ['Invoke-PerdangaWinTool', 'L6747-L7560', '—', 'WPF Windows 10/11 ISO downloader (Direct + Massgrave) and bootable USB flasher.'],
+          ['Invoke-PerdangaSystemCleanup', 'L7562-L9060', '—', 'Async multi-category system, browser, dev, and application cache cleaner.'],
+          ['Compare-PssVersions', 'L9062-L9133', 'Installed, Web', 'Vendor-aware version comparator (MSI alphanumeric, Gigabyte Fxx, Realtek LAN, semver).'],
+          ['Get-PssMotherboardDrivers', 'L9135-L9968', 'Vendor, Model, Platform, Socket, CurrentBiosVersion, ...', 'Resolves official vendor CDN URLs and latest versions for 6 motherboard brands.'],
+          ['Get-PssGpuDriver', 'L9970-L10076', 'GpuVendor, GpuName, PnpDeviceId, IsLaptop', 'Resolves official NVIDIA, AMD Adrenalin, and Intel Arc driver downloads.'],
+          ['Invoke-PerdangaDriverTool', 'L10078-L11910', '—', 'WPF DriverTool with hardware scan, version diff, auto-extract, and Find-PackageInstaller.'],
+          ['Create-UnattendXml', 'L11912-L15110', '—', '5-tab WPF autounattend.xml generator with WinPE, BypassNRO, and bloatware removal.'],
+          ['Invoke-PerdangaZapretManager', 'L15112-L16820', 'Console', '3-tab WPF + Console DPI bypass service manager, benchmark engine, and IPSet configurator.'],
+          ['Update-InstalledProgramMap', 'L17035-L17080', '—', 'Scans Uninstall registry hives and binary paths for live green status indicators.'],
+          ['Get-PssTweaksCatalog', 'L17130-L17530', '—', 'Returns the 13 console Essential Tweaks & Quick Actions definitions.'],
+          ['Update-AppliedTweakMap', 'L17532-L17545', '—', 'Checks live registry/service state to highlight active tweaks in console mode.'],
+          ['Invoke-PssTweaks', 'L17547-L17610', 'TweaksToRun, Undo', 'Applies or reverts console Essential Tweaks and updates live status map.'],
+          ['Show-Menu', 'L17612-L18400', '—', 'Renders the animated ASCII console UI for Programs and Essential Tweaks modes.'],
+          ['Get-MenuInputPreview', 'L18402-L18605', 'rawInput', 'Computes live command/program match previews as the user types.'],
+          ['Read-MenuInput', 'L18690-L18825', '—', 'Non-blocking console key loop handling arrows, backspace, and live preview updates.'],
+          ['Invoke-PerdangaSoftMenu', 'L18827-L19090', 'Argument', 'Interactive sub-menu for Perdanga VSP, Perdanga11, and Nova-Perdanga.'],
+          ['Show-Help', 'L19092-L19345', '—', '2-page interactive command and tweak reference inside the console.']
         ]
       }
     },

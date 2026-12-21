@@ -70,39 +70,39 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Обзор',
       title: 'Perdanga Software Solutions',
-      lead: 'Универсальный PowerShell-инструментарий для развертывания софта, настройки Windows, загрузки драйверов, очистки системы, создания ISO и диагностики.',
+      lead: 'Всё для быстрой настройки Windows в одном месте: установка программ, твики, официальные драйверы, очистка мусора, запись флешки с Windows и проверка железа.',
       intro: [
-        'Perdanga Software Solutions (PSS v2.1) объединяет быстрое консольное меню и семь нативных WPF-утилит в одном PowerShell-скрипте.',
-        'PSS запускается одной командой irm | iex из PowerShell или локально через RunPSS.bat. Все действия записываются в журнал install_log_*.txt с отметкой времени и запрашивают подтверждение перед изменением системы.'
+        'Perdanga Software Solutions (PSS v2.1) объединяет всё, что обычно приходится искать по разным сайтам после установки Windows: удобное консольное меню и семь графических окон.',
+        'Ничего не нужно заранее устанавливать — достаточно вставить одну команду в PowerShell. Перед любым изменением PSS спрашивает подтверждение и ведёт журнал всех действий.'
       ],
       screenshot: {
         src: '../assets/PSS.png',
         width: 1493,
         height: 797,
         alt: 'Главное консольное меню Perdanga Software Solutions v2.1',
-        caption: 'Главное консольное меню: 24 отобранные программы, индикаторы установленных приложений и быстрые клавиши модулей.'
+        caption: 'Главное меню PSS: 24 популярные программы с зелёными точками у уже установленных и быстрые клавиши ко всем инструментам.'
       },
       tabs: [
         {
           id: 'overview-modules',
-          label: 'Основные модули',
+          label: 'Встроенные инструменты',
           paragraphs: [
-            'PSS сочетает терминальный лаунчер с управлением с клавиатуры и нативные тёмные WPF-окна в едином стиле с переключением языка EN / RU.'
+            'В главном меню вводите номера для установки программ или одну букву для запуска нужного графического окна. Во всех окнах есть переключение языка RU / ENG.'
           ],
           table: {
-            caption: 'Встроенные модули PSS v2.1 и горячие клавиши',
-            headers: ['Клавиша', 'Модуль', 'Функция входа', 'Назначение'],
+            caption: 'Встроенные инструменты PSS v2.1 и горячие клавиши',
+            headers: ['Клавиша', 'Инструмент', 'Зачем нужен'],
             rows: [
-              ['1-24', 'Установщик программ', 'Install-Programs', 'Пакетная установка, обновление, удаление и JSON-экспорт/импорт через Winget или Chocolatey.'],
-              ['Влево/Вправо', 'Режим Essential Tweaks', 'Invoke-PssTweaks', 'Переключает главное меню на 10 обратимых твиков (включая Brave Debloat) и 3 быстрых действия.'],
-              ['P', 'System Manager', 'Invoke-PerdangaSystemManager', 'WPF-центр: 236 программ, 69 твиков WinUtil, Windows Update, схемы питания, обслуживание и утилиты.'],
-              ['D', 'DriverTool', 'Invoke-PerdangaDriverTool', 'Загрузка официальных драйверов мат. плат (ASUS, MSI, ASRock, Gigabyte, Colorful, Biostar) и видеокарт.'],
-              ['S', 'System Cleanup', 'Invoke-PerdangaSystemCleanup', 'Многопоточная очистка кэшей Windows, 7 браузеров, инструментов разработки и приложений.'],
-              ['M', 'WinTool', 'Invoke-PerdangaWinTool', 'Загрузка образов Windows 10/11 ISO и запись загрузочной USB-флешки с ускоренным копированием.'],
-              ['F', 'Unattend.xml Generator', 'Create-UnattendXml', '5-вкладочный конструктор файлов autounattend.xml для автоматической установки Windows.'],
-              ['Z', 'Zapret Manager', 'Invoke-PerdangaZapretManager', 'Управление службой обхода DPI, бенчмарк стратегий, режимы IPSet и диагностика конфликтов.'],
-              ['I', 'System Information', 'Show-SystemInfo', 'Инспектор железа и ОС с экспортом отчётов в TXT, JSON и CSV.'],
-              ['W / X / N / R', 'Активации и восстановление', 'Invoke-WindowsActivation / Invoke-SystemRepair', 'Активация Windows (MAS), патчер Spotify (SpotX), Windows Update и восстановление DISM + SFC.']
+              ['1-24', 'Установщик программ', 'Устанавливает, обновляет, удаляет и сохраняет в файл список ваших любимых программ.'],
+              ['Влево / Вправо', 'Essential Tweaks', 'Переключает меню на 10 безопасных твиков Windows (включая деблоат Brave) и 3 быстрые очистки.'],
+              ['P', 'System Manager', 'Большое окно управления: 236 программ, 69 твиков Windows, профили обновлений, обслуживание и схемы питания.'],
+              ['D', 'DriverTool', 'Сам определяет материнскую плату, BIOS и видеокарту, проверяет обновления и качает драйверы с официальных сайтов.'],
+              ['S', 'System Cleanup', 'Безопасно очищает временные файлы Windows, кэш 7 браузеров и кэш шейдеров видеокарты.'],
+              ['M', 'WinTool', 'Скачивает образы Windows 11/10 и записывает загрузочную установочную USB-флешку.'],
+              ['F', 'Генератор Unattend.xml', 'Создаёт файл autounattend.xml для автоматической установки Windows без учётной записи Microsoft и лишнего софта.'],
+              ['Z', 'Zapret Manager', 'Удобное окно для настройки обхода DPI (Discord / YouTube) с автоматическим подбором лучшей стратегии.'],
+              ['I', 'Сведения о системе', 'Показывает характеристики ПК (процессор, видеокарта, ОЗУ, плата, BIOS, диски) и сохраняет отчёт в файл.'],
+              ['W / X / N / R', 'Активации и ремонт', 'Активация Windows/Office (MAS), патч Spotify (SpotX), обновления Windows и восстановление файлов (DISM + SFC).']
             ]
           }
         },
@@ -110,25 +110,24 @@ window.PSS_DOCS_RU = {
           id: 'overview-integrations',
           label: 'Интеграции и экосистема',
           paragraphs: [
-            'PSS интегрирует проверенные open-source проекты и фирменные утилиты Perdanga, доступные по команде soft.'
+            'PSS объединяет проверенные open-source проекты и фирменные утилиты Perdanga, доступные по команде soft.'
           ],
           bullets: [
-            'Microsoft Activation Scripts ([massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)) — вызывается клавишей [W].',
-            'SpotX ([SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX)) — автоматический патчер клиента Spotify с флагом -new_theme по клавише [X].',
-            'Каталог твиков и программ WinUtil ([christitustech/winutil](https://github.com/christitustech/winutil)) — встроенный GZip-сжатый JSON внутри System Manager.',
-            'Zapret DPI Bypass ([flowseal/zapret-discord-youtube](https://github.com/flowseal/zapret-discord-youtube)) — управляется через Zapret Manager [Z].',
-            'Perdanga Software Suite (команда soft) — прямые установщики релизов GitHub для [Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP), [Perdanga11](https://github.com/PerdangaSoftware/Perdanga11) и [Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).'
+            'Microsoft Activation Scripts ([massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)) — клавиша [W] для активации Windows и Office.',
+            'SpotX ([SpotX-Official/SpotX](https://github.com/SpotX-Official/SpotX)) — клавиша [X] для патча десктопного Spotify.',
+            'Каталог твиков и программ WinUtil ([christitustech/winutil](https://github.com/christitustech/winutil)) — основа каталога из 236 программ и 69 твиков в System Manager.',
+            'Zapret DPI Bypass ([flowseal/zapret-discord-youtube](https://github.com/flowseal/zapret-discord-youtube)) — управление обходом DPI в Zapret Manager [Z].',
+            'Фирменный софт Perdanga (команда soft) — быстрая установка [Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP), [Perdanga11](https://github.com/PerdangaSoftware/Perdanga11) и [Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).'
           ]
         },
         {
           id: 'overview-requirements',
-          label: 'Системные требования',
+          label: 'Что нужно для запуска',
           bullets: [
-            'ОС: Windows 10 (1903+) или Windows 11 (x64).',
-            'PowerShell: встроенный Windows PowerShell 5.1 или PowerShell 7+.',
-            'Права: права администратора (автоматический запрос UAC при запуске).',
-            'Сеть: поддержка TLS 1.2 для удалённого запуска, пакетных менеджеров и проверки драйверов.',
-            'Графическая сессия: .NET PresentationFramework (WPF) для GUI-модулей; на headless-системах автоматически используется консольный режим.'
+            'Windows 10 (1903 и новее) или Windows 11 (64-bit).',
+            'Встроенный Windows PowerShell 5.1 или PowerShell 7+.',
+            'Права администратора (PSS сам запросит их при запуске).',
+            'Интернет для загрузки программ, драйверов и образов Windows.'
           ]
         }
       ],
@@ -148,65 +147,58 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Начало работы',
       title: 'Начало работы',
-      lead: 'Запустите PSS удалённо одной командой или локально из клонированного репозитория через RunPSS.bat.',
+      lead: 'Как запустить PSS за 10 секунд — напрямую через интернет или из скачанной папки на ПК.',
       intro: [
-        'PSS автоматически определяет способ запуска. При выполнении через irm | iex загрузчик скачивает байты скрипта в %TEMP%\\PSS.ps1, добавляет UTF-8 BOM для корректного отображения рамок и кириллицы в Windows PowerShell 5.1 и открывает новое окно от имени администратора.',
-        'При локальном запуске с диска скрипт проверяет права администратора и при необходимости перезапускает себя с -Verb RunAs.'
+        'Предварительная установка не требуется. Откройте PowerShell, вставьте одну строку, нажмите Enter и подтвердите права администратора — откроется готовое меню PSS.'
       ],
       tabs: [
         {
           id: 'gs-remote',
-          label: 'Удалённый запуск (irm | iex)',
+          label: 'Запуск через интернет (рекомендуется)',
           bullets: [
-            'Нажмите Win + X и откройте Терминал или Windows PowerShell.',
-            'Вставьте команду запуска ниже и нажмите Enter.',
-            'Подтвердите запрос UAC при повышении прав до администратора.',
-            'Дождитесь инициализации меню, проверки Winget / Chocolatey и сканирования установленных программ.'
+            '1. Нажмите на клавиатуре Win + X и выберите «Терминал» или «Windows PowerShell».',
+            '2. Скопируйте команду ниже, вставьте её в окно и нажмите Enter.',
+            '3. Нажмите «Да», когда Windows запросит права администратора.',
+            '4. Подождите пару секунд, пока PSS проверит, какие программы уже стоят на компьютере.'
           ],
           codeBlocks: [
             {
-              title: 'Прямой запуск PSS с GitLab',
+              title: 'Вставьте эту команду в PowerShell и нажмите Enter',
               lang: 'powershell',
-              source: 'PowerShell 5.1 / 7+',
+              source: 'PowerShell',
               code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
             }
           ],
           callout: {
             type: 'tip',
-            title: 'Почему PSS.ps1 хранится в Git без UTF-8 BOM',
-            text: 'В Windows PowerShell 5.1 командлет Invoke-Expression воспринимает ведущий UTF-8 BOM как часть первого токена, из-за чего ломается блок <# . Поэтому PSS.ps1 хранится в GitLab без BOM, а BOM добавляется только во временную копию %TEMP%\\PSS.ps1 перед запуском через -File.'
+            title: 'Зачем открывается второе окно',
+            text: 'PSS сам перезапускается в отдельном окне от имени администратора с правильной кодировкой UTF-8, чтобы все рамки меню и русский текст отображались без искажений.'
           }
         },
         {
           id: 'gs-local',
-          label: 'Локальный запуск (RunPSS.bat)',
+          label: 'Запуск из локальной папки',
           paragraphs: [
-            'При локальном клонировании репозитория запускайте RunPSS.bat от имени администратора. Файл проверяет права через net session, наличие PowerShell 5+ в PATH, добавляет UTF-8 BOM во временную копию %TEMP%\\PSS.ps1 и стартует скрипт с флагами -NoProfile -ExecutionPolicy Bypass.'
+            'Если вы скачали файлы на компьютер, положите PSS.ps1 и RunPSS.bat в одну папку, нажмите правой кнопкой по RunPSS.bat и выберите «Запуск от имени администратора».'
           ],
           codeBlocks: [
             {
-              title: 'Клонирование и локальный запуск',
+              title: 'Скачивание через Git и локальный запуск',
               lang: 'powershell',
-              source: 'Command Prompt / PowerShell',
-              code: 'git clone https://gitlab.com/perdanga/perdanga-software-solutions.git\ncd perdanga-software-solutions\n.\\RunPSS.bat'
-            },
-            {
-              title: 'Повышение прав и BOM в RunPSS.bat',
-              lang: 'powershell',
-              source: 'RunPSS.bat:L46',
-              code: 'powershell -NoProfile -ExecutionPolicy Bypass -Command "\n  $src = \'%~dp0PSS.ps1\'\n  $dst = Join-Path $env:TEMP \'PSS.ps1\'\n  $b = [IO.File]::ReadAllBytes($src)\n  if ($b.Length -ge 3 -and $b[0] -eq 0xEF -and $b[1] -eq 0xBB -and $b[2] -eq 0xBF) {\n    $target = $src\n  } else {\n    $bom = [byte[]]@(0xEF,0xBB,0xBF)\n    $all = New-Object byte[] ($b.Length + 3)\n    [Array]::Copy($bom,0,$all,0,3)\n    [Array]::Copy($b,0,$all,3,$b.Length)\n    [IO.File]::WriteAllBytes($dst,$all)\n    $target = $dst\n  }\n  Start-Process powershell -ArgumentList @(\'-NoProfile\',\'-ExecutionPolicy\',\'Bypass\',\'-File\',\"`\"$target`\"\") -Verb RunAs\n"'
+              source: 'Терминал / PowerShell',
+              code: 'git clone https://gitlab.com/perdanga/perdanga-software-solutions.git   # Скачать файлы проекта\ncd perdanga-software-solutions                                          # Перейти в папку\n.\\RunPSS.bat                                                            # Запустить PSS от администратора'
             }
           ]
         },
         {
           id: 'gs-navigation',
-          label: 'Навигация и режимы меню',
+          label: 'Как пользоваться меню',
           bullets: [
-            'Вводите номера через пробел или запятую (например, 1 3 5 или 1-4) для пакетной установки программ.',
-            'Нажимайте стрелки Влево / Вправо при пустой строке ввода для переключения между режимом программ ([PSS]:) и режимом Essential Tweaks ([PSS/Tweaks]:).',
-            'Введите букву опции (P, D, S, M, F, Z, I, W, X, N, R, V, G, E), чтобы открыть нужный модуль или действие.',
-            'Введите help или ? в любой момент для открытия двухстраничной справки по командам.',
-            'Введите log, чтобы открыть текущий файл журнала install_log_YYYYMMDD_HHMMSS.txt в Блокноте.'
+            'Установка программ: введите их номера через пробел (например, 1 3 5) и нажмите Enter.',
+            'Переключение между программами и твиками: при пустой строке ввода нажмите стрелку Влево или Вправо.',
+            'Запуск нужного инструмента: введите его букву (например, P — System Manager, D — DriverTool, S — Очистка) и нажмите Enter.',
+            'Встроенная подсказка: введите help или ? в любой момент.',
+            'Журнал действий: введите log, чтобы открыть лог текущей сессии в Блокноте.'
           ]
         }
       ]
@@ -217,35 +209,35 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Программы',
       title: 'Программы',
-      lead: 'Установка, обновление, удаление, поиск, экспорт и импорт приложений из единого консольного интерфейса на базе Winget и Chocolatey.',
+      lead: 'Устанавливайте, обновляйте, удаляйте и переносите нужные программы для Windows без ручного скачивания установщиков с сайтов.',
       intro: [
-        'Главное консольное меню содержит 24 популярные программы Windows в алфавитном порядке с автоматической проверкой установки через Update-InstalledProgramMap и живым предпросмотром выбранных пунктов при наборе.',
-        'Нажмите V для переключения пакетного менеджера между Winget (по умолчанию) и Chocolatey (устанавливается автоматически через Install-Chocolatey). Для расширенного каталога из 236 программ откройте Perdanga System Manager [P].'
+        'На главном экране PSS показаны 24 самые нужные программы. Зелёная точка рядом с названием означает, что программа уже установлена. Пока вы набираете команду, прямо под строкой появляется подсказка, чтобы вы заранее видели, что именно будет сделано.',
+        'По умолчанию программы ставятся через Winget. Нажмите V, если хотите переключиться на Chocolatey (если его нет, PSS предложит поставить его сам). Нужен больший выбор? Нажмите P, чтобы открыть System Manager с каталогом из 236 программ.'
       ],
       screenshot: {
         src: '../assets/PSS.png',
         width: 1493,
         height: 797,
         alt: 'Каталог приложений в консоли PSS',
-        caption: 'Встроенный каталог из 24 программ с зелёными индикаторами установленного софта, переключателем менеджера [V] и превью ввода.'
+        caption: 'Главное меню: зелёные точки отмечают установленные программы; команды вводятся внизу в строке [PSS]:.'
       },
       tabs: [
         {
           id: 'apps-install',
           label: 'Установка и обновление',
           bullets: [
-            'Вводите отдельные номера (1 5 12), диапазоны (1-6) или all для массовой установки.',
-            'Живое превью сразу под строкой ввода показывает названия совпавших программ ещё до нажатия Enter.',
-            'Команда up <номера> или up all сверяет установленные и актуальные версии через Get-ProgramVersionDetails и обновляет устаревшие пакеты.',
-            'Спецобработчики автоматически настраивают нестандартные пакеты: Install-NvidiaApp, Register-ImageGlassAssociations и Register-OCCTShortcut.',
-            'Команда find <запрос> ищет пакеты напрямую в Winget или Chocolatey и позволяет поставить любой ID вне базового списка.'
+            'Установка нескольких программ сразу: введите их номера через пробел (например, 1 3 5 12) или диапазоном (1-5), нажмите Enter и подтвердите клавишей Y.',
+            'Установка всех программ из списка: введите all и нажмите Enter.',
+            'Обновление программ: введите up all, чтобы обновить все установленные программы из списка, или up 3 7, чтобы обновить только конкретные.',
+            'Установка любой другой программы вне списка: введите find и название (например, find notepad++) — PSS найдёт её в базе Winget / Chocolatey и предложит поставить.',
+            'Для NVIDIA App, ImageGlass и OCCT автоматически настраиваются нужные ярлыки и ассоциации файлов.'
           ],
           codeBlocks: [
             {
-              title: 'Основные команды управления программами',
+              title: 'Примеры команд в строке [PSS]:',
               lang: 'powershell',
-              source: 'Строка PSS [PSS]:',
-              code: '1 3 5 12\n1-5 18\nup all\nup 3 7\nfind notepad++'
+              source: 'Что вводить',
+              code: '1 3 5 12         # Установить программы №1 (7-Zip), №3 (Brave), №5 (Discord) и №12 (Nvidia App)\n1-5 18           # Установить программы с №1 по №5 и ещё №18 (Steam)\nup all           # Проверить и обновить все установленные программы из списка\nup 3 7           # Обновить только программы №3 и №7\nfind notepad++   # Найти и установить любую программу, которой нет в базовом списке'
             }
           ]
         },
@@ -253,36 +245,36 @@ window.PSS_DOCS_RU = {
           id: 'apps-uninstall',
           label: 'Удаление',
           bullets: [
-            'Используйте del <номера>, rm <номера> или uninstall <номера> для удаления выбранных программ.',
-            'Поддерживаются отдельные номера (del 3), диапазоны (del 1-4) и массовое удаление (del all) с окном подтверждения.',
-            'Для спецприложений автоматически запускаются очищающие обработчики: Uninstall-NvidiaApp, Unregister-ImageGlassAssociations и Unregister-OCCTShortcut.'
+            'Введите del (или rm / uninstall) и через пробел номера программ, которые хотите удалить.',
+            'Перед удалением PSS покажет список выбранных программ и попросит подтверждение.',
+            'Лишние ярлыки и ассоциации, созданные скриптом, удаляются автоматически.'
           ],
           codeBlocks: [
             {
-              title: 'Команды удаления',
+              title: 'Примеры удаления в строке [PSS]:',
               lang: 'powershell',
-              source: 'Строка PSS [PSS]:',
-              code: 'del 4 8\nrm 1-3\nuninstall 12'
+              source: 'Что вводить',
+              code: 'del 4 8          # Удалить программы №4 и №8\ndel 1-3          # Удалить программы №1, №2 и №3\nuninstall 12     # Удалить программу №12 (Nvidia App)'
             }
           ]
         },
         {
           id: 'apps-export',
-          label: 'Экспорт и импорт JSON',
+          label: 'Сохранение и перенос списка (JSON)',
           paragraphs: [
-            'Сохраните переносимый JSON-профиль установленных или выбранных программ, чтобы быстро развернуть тот же набор на чистой Windows.'
+            'Переустанавливаете Windows или настраиваете новый ПК? Сохраните список своих программ в один JSON-файл, а потом установите всё заново одной командой.'
           ],
           bullets: [
-            'exp — находит установленные программы из каталога PSS и предлагает сохранить их в JSON (либо укажите номера вручную: exp 1 3 5).',
-            'imp <путь-или-url> — загружает локальный JSON или удалённую HTTPS-ссылку через Import-ProgramSelection, показывает совпадения и ставит всё одним пакетом.',
-            'Поддерживаются как нативный JSON-формат PSS, так и списки приложений WinUtil.'
+            'Введите exp — PSS сам найдёт установленные программы из списка и сохранит их в JSON-файл.',
+            'Введите exp 1 3 7 18 — чтобы сохранить в файл только выбранные номера.',
+            'Введите imp и путь к файлу (или ссылку из интернета) — PSS установит все программы из этого файла.'
           ],
           codeBlocks: [
             {
-              title: 'Экспорт и импорт профилей',
+              title: 'Примеры экспорта и импорта в строке [PSS]:',
               lang: 'powershell',
-              source: 'Строка PSS [PSS]:',
-              code: 'exp\nexp 1 3 7 18\nimp C:\\Users\\Admin\\Desktop\\pss_apps.json\nimp https://example.com/my-setup.json'
+              source: 'Что вводить',
+              code: 'exp                                         # Сохранить все установленные программы в JSON\nexp 1 3 7 18                                # Сохранить только программы №1, №3, №7 и №18\nimp C:\\Users\\Admin\\Desktop\\pss_apps.json    # Установить программы из сохранённого файла\nimp https://example.com/my-setup.json       # Установить программы по ссылке из интернета'
             }
           ]
         },
@@ -290,20 +282,27 @@ window.PSS_DOCS_RU = {
           id: 'apps-soft',
           label: 'Софт Perdanga (soft)',
           paragraphs: [
-            'Команда soft открывает Invoke-PerdangaSoftMenu — подменю с проверкой последних релизов GitHub для фирменных утилит PerdangaSoftware.'
+            'Введите soft в главном меню, чтобы открыть отдельный список фирменных утилит Perdanga. Скрипт сам проверяет последние версии на GitHub.'
           ],
           bullets: [
-            '[1] Perdanga VSP (Install-PerdangaVSP / Uninstall-PerdangaVSP) — [PerdangaSoftware/Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP).',
-            '[2] Perdanga11 (Install-Perdanga11 / Uninstall-Perdanga11) — [PerdangaSoftware/Perdanga11](https://github.com/PerdangaSoftware/Perdanga11).',
-            '[3] Nova-Perdanga (Install-NovaPerdanga / Uninstall-NovaPerdanga) — [PerdangaSoftware/Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).',
-            'Быстрые вызовы: soft 1, soft all или soft del 2.'
+            '[1] Perdanga VSP — [PerdangaSoftware/Perdanga-VSP](https://github.com/PerdangaSoftware/Perdanga-VSP).',
+            '[2] Perdanga11 — [PerdangaSoftware/Perdanga11](https://github.com/PerdangaSoftware/Perdanga11).',
+            '[3] Nova-Perdanga — [PerdangaSoftware/Nova-Perdanga](https://github.com/PerdangaSoftware/Nova-Perdanga).'
+          ],
+          codeBlocks: [
+            {
+              title: 'Команды для софта Perdanga',
+              lang: 'powershell',
+              source: 'Что вводить',
+              code: 'soft             # Открыть меню фирменного софта Perdanga\nsoft 1           # Сразу установить Perdanga VSP\nsoft all         # Установить все 3 утилиты Perdanga\nsoft del 2       # Удалить Perdanga11'
+            }
           ]
         },
         {
           id: 'apps-catalog',
           label: 'Встроенный каталог (24)',
           table: {
-            caption: '24 встроенные программы в PSS.ps1 ($programs)',
+            caption: '24 встроенные программы в PSS',
             headers: ['#', 'Программа', 'Winget ID', 'Chocolatey ID'],
             rows: [
               ['1', '7-Zip', '7zip.7zip', '7zip.install'],
@@ -333,14 +332,6 @@ window.PSS_DOCS_RU = {
             ]
           }
         }
-      ],
-      codeBlocks: [
-        {
-          title: 'Определение установленных программ',
-          lang: 'powershell',
-          source: 'PSS.ps1:L16868-L16913 (Update-InstalledProgramMap)',
-          code: 'function Update-InstalledProgramMap {\n    $script:installedProgramMap = @{}\n    $regPaths = @(\n        "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",\n        "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",\n        "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*"\n    )\n    $allNames = (Get-ItemProperty $regPaths -ErrorAction SilentlyContinue).DisplayName\n    foreach ($k in $rules.Keys) {\n        $script:installedProgramMap[$k] = [bool](& $rules[$k])\n    }\n}'
-        }
       ]
     },
 
@@ -349,24 +340,23 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'System Manager',
       title: 'Perdanga System Manager',
-      lead: 'Полноценный WPF-центр управления: 236 приложений, 69 твиков WinUtil с подсветкой активных параметров, политики Windows Update, обслуживание, быстрые утилиты, схемы питания и сведения о системе.',
+      lead: 'Удобное окно управления Windows: каталог из 236 программ, 69 системных твиков с откатом, настройка Windows Update, быстрые ремонты и схемы питания.',
       intro: [
-        'Запускается клавишей P из главного меню (Invoke-PerdangaSystemManager). Все тяжёлые операции выполняются асинхронно в фоновом runspace через Start-BackgroundTask, поэтому интерфейс не зависает и в реальном времени выводит лог в нижнюю панель.',
-        'Внутри System Manager вшиты сжатые GZip JSON-каталоги на 236 программ в 10 категориях и 69 твиков, синхронизированных с WinUtil, а также переключение языка интерфейса EN / RU.'
+        'Нажмите P в главном меню, чтобы открыть System Manager. Все задачи выполняются в фоне, поэтому окно не зависает, а внизу виден ход выполнения. Кнопка RU / ENG в правом верхнем углу переключает язык интерфейса.'
       ],
       screenshot: {
         src: '../assets/SystemManager.png',
         width: 1440,
         height: 868,
         alt: 'Окно Perdanga System Manager',
-        caption: 'Perdanga System Manager: 7 вкладок навигации, живой поиск, фоновые задачи и встроенный консольный лог.'
+        caption: 'Perdanga System Manager: 7 вкладок слева, быстрый поиск и строка лога внизу.'
       },
       tabs: [
         {
           id: 'sm-installs',
           label: 'Установка (236 программ)',
           paragraphs: [
-            'Каталог из 236 приложений в 10 категориях с индикаторами установленного софта, фильтрацией и установкой через Winget / Chocolatey.'
+            'Отметьте галочками нужные программы и нажмите Install Selected, Uninstall Selected или Upgrade All. Уже установленные программы подсвечиваются автоматически.'
           ],
           table: {
             caption: 'Категории приложений внутри System Manager (всего 236)',
@@ -389,50 +379,49 @@ window.PSS_DOCS_RU = {
           id: 'sm-tweaks',
           label: 'Твики системы (69)',
           bullets: [
-            'Разделены на Essential Tweaks, Advanced Tweaks - CAUTION и Customize Preferences.',
-            'Функция Scan-AppliedTweaks проверяет ключи реестра, службы, ACL и системные флаги при открытии, подсвечивая уже активные твики бейджем Active.',
-            'Отдельная кнопка Create Restore Point вынесена на панель инструментов, чтобы создание точки восстановления не смешивалось с очередью твиков.',
-            'Поддерживаются Apply Selected и Undo Selected с возвратом исходных значений реестра, типов запуска служб и ACL Microsoft Store.',
-            'Полная таблица всех 69 твиков находится в разделе Справочник кода → Справочник твиков.'
+            'Твики разбиты на 3 группы: Essential Tweaks (безопасные для большинства ПК), Advanced Tweaks - CAUTION (для опытных) и Customize Preferences (настройки внешнего вида и удобства).',
+            'Подсветка активных: System Manager сам проверяет систему и отмечает бейджем Active те твики, которые уже включены на вашем ПК.',
+            'Отдельная кнопка Create Restore Point позволяет заранее создать точку восстановления Windows перед настройкой.',
+            'Любой обратимый твик можно откатить обратно кнопкой Undo Selected.',
+            'Полный список всех 69 твиков с описанием есть в разделе Справочник кода → Справочник твиков.'
           ]
         },
         {
           id: 'sm-wu',
           label: 'Windows Update',
           bullets: [
-            'Recommended Security Profile — откладывает крупные обновления функций на 365 дней, сохраняя критические патчи безопасности и Defender (задержка 4 дня), блокирует перезапись драйверов, принудительные перезагрузки и P2P-раздачу.',
-            'Windows Default — возвращает заводские политики Windows Update, автоматический запуск служб и стандартные задания планировщика.',
-            'Pause / Disable Updates — включает политику NoAutoUpdate, останавливает службы обновлений и отключает фоновые триггеры для тестовых и оффлайн-систем.',
-            'При переходе на вкладку WU_CheckStatus автоматически считывает текущие политики обновлений.'
+            'Recommended Security Profile — откладывает крупные обновления функций на 365 дней для стабильности, оставляя важные патчи безопасности и Defender (с задержкой 4 дня), а также запрещает перезапись драйверов, внезапные перезагрузки и P2P-раздачу.',
+            'Windows Default — возвращает стандартные заводские настройки обновлений Windows.',
+            'Pause / Disable Updates — отключает автоматические обновления для тестовых или оффлайн-систем.'
           ],
           screenshot: {
             src: '../assets/SystemManagerWU.png',
             width: 1438,
             height: 687,
             alt: 'Вкладка Windows Update в Perdanga System Manager',
-            caption: 'Вкладка Windows Update с профилями Recommended Security Profile, Windows Default и Pause / Disable Updates.'
+            caption: 'Вкладка Windows Update: выбор рекомендуемого профиля безопасности, сброс по умолчанию или пауза обновлений.'
           }
         },
         {
           id: 'sm-maint',
           label: 'Обслуживание (16)',
           table: {
-            caption: 'Карточки обслуживания системы в один клик',
-            headers: ['Действие', 'Тег задачи', 'Что делает'],
+            caption: 'Инструменты обслуживания Windows в один клик',
+            headers: ['Действие', 'Что делает'],
             rows: [
-              ['Enable CompactOS', 'Maint_CompactOS', 'Сжимает системные бинарники через compact /CompactOS:always (экономия 2–4 ГБ).'],
-              ['Reset Windows Store', 'Maint_ResetStore', 'Запускает wsreset и сбрасывает повреждённый кэш Microsoft Store.'],
-              ['Force Time Sync', 'Maint_TimeSync', 'Принудительно синхронизирует системное время с NTP-сервером через w32tm /resync.'],
-              ['DNS: Google / Cloudflare / DHCP', 'SetDNS:*', 'Назначает IPv4 + IPv6 DNS-серверы (8.8.8.8, 1.1.1.1 или авто DHCP).'],
-              ['Update Repair', 'Maint_ResetUpdates', 'Останавливает службы обновлений, очищает SoftwareDistribution/catroot2 и перезапускает их.'],
-              ['Deep Cleanup', 'Maint_Cleanup', 'Запускает DISM StartComponentCleanup для очистки хранилища компонентов WinSxS.'],
-              ['Network Reset', 'Maint_Network', 'Очищает DNS-кэш, сбрасывает стек TCP/IP и каталог Winsock.'],
-              ['Rebuild Icon / Font Cache', 'Maint_IconCache / Maint_RebuildFontCache', 'Пересоздаёт повреждённый кэш иконок или шрифтов и перезапускает Проводник.'],
-              ['Reinstall Package Mgr', 'Maint_ReinstallPackageManager', 'Восстанавливает или переустанавливает Winget / Chocolatey.'],
-              ['Remove OneDrive', 'Maint_RemoveOneDrive', 'Безопасно удаляет OneDrive, защищая пользовательские файлы через ACL.'],
-              ['Export Drivers', 'Maint_ExportDrivers', 'Создаёт резервную копию сторонних драйверов в C:\\DriversBackup через Export-WindowsDriver.'],
-              ['Clear Event Logs', 'Maint_ClearEventLogs', 'Очищает все журналы событий Windows через wevtutil.'],
-              ['Enable SSH Server', 'Maint_EnableSSH', 'Устанавливает и запускает встроенный Windows OpenSSH Server.']
+              ['Enable CompactOS', 'Безопасно сжимает системные файлы Windows и освобождает 2–4 ГБ места.'],
+              ['Reset Windows Store', 'Сбрасывает кэш Microsoft Store, если приложения не качаются или зависают.'],
+              ['Force Time Sync', 'Сразу синхронизирует системное время с сервером точного времени.'],
+              ['DNS: Google / Cloudflare / DHCP', 'Переключает DNS сети на Google (8.8.8.8), Cloudflare (1.1.1.1) или обратно на авто.'],
+              ['Update Repair', 'Перезапускает и чинит застрявший Центр обновления Windows.'],
+              ['Deep Cleanup', 'Очищает устаревшие резервные копии обновлений в папке WinSxS.'],
+              ['Network Reset', 'Сбрасывает кэш DNS, TCP/IP и Winsock при проблемах с интернетом.'],
+              ['Rebuild Icon / Font Cache', 'Чинит сломанные иконки на рабочем столе или системные шрифты.'],
+              ['Reinstall Package Mgr', 'Чинит или переустанавливает Winget / Chocolatey при ошибках установки программ.'],
+              ['Remove OneDrive', 'Полностью удаляет OneDrive, не трогая ваши личные файлы.'],
+              ['Export Drivers', 'Сохраняет резервную копию всех установленных драйверов в C:\\DriversBackup.'],
+              ['Clear Event Logs', 'Очищает старые журналы событий Windows.'],
+              ['Enable SSH Server', 'Устанавливает и включает встроенный OpenSSH-сервер Windows.']
             ]
           }
         },
@@ -440,17 +429,9 @@ window.PSS_DOCS_RU = {
           id: 'sm-tools-power',
           label: 'Утилиты и схемы питания',
           bullets: [
-            'Быстрые утилиты (11 ярлыков): Панель управления, Сетевые подключения (ncpa.cpl), Электропитание (powercfg.cpl), Звук (mmsys.cpl), Свойства системы (sysdm.cpl), Учётные записи (netplwiz), Редактор реестра, Службы (services.msc), Режим Бога, Диспетчер задач и Перезапуск Проводника.',
-            'Схемы питания (Update-PowerCards): отображает все планы powercfg с отметкой активного, позволяет переключать их в один клик, добавить скрытую схему Ultimate Performance (e9a42b02-d5df-448d-aa00-03f14749eb61) или сбросить схемы по умолчанию.'
+            'Быстрые утилиты (11 кнопок): Панель управления, Сетевые подключения, Электропитание, Звук, Свойства системы, Учётные записи, Редактор реестра, Службы, Режим Бога, Диспетчер задач и Перезапуск Проводника.',
+            'Схемы питания: показывает все планы электропитания с отметкой текущего, позволяет переключаться в один клик, добавить скрытую схему Ultimate Performance (для настольных ПК) или вернуть заводские планы.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Определение активных твиков в системе',
-          lang: 'powershell',
-          source: 'PSS.ps1:L2359-L2405 (Scan-AppliedTweaks)',
-          code: 'function Scan-AppliedTweaks {\n    $applied = [System.Collections.Generic.HashSet[string]]::new()\n    foreach ($prop in $sync.TweaksConfig.PSObject.Properties) {\n        $tKey = $prop.Name\n        $entry = $prop.Value\n        if ($entry.Type -eq "Button" -or $entry.Type -eq "Combobox" -or $tKey -eq "WPFTweaksRestorePoint") { continue }\n        $allMatched = $true\n        if ($entry.registry) {\n            foreach ($r in $entry.registry) {\n                $val = (Get-ItemProperty -Path $r.Path -Name $r.Name -ErrorAction SilentlyContinue).($r.Name)\n                if ("$val" -ne "$($r.Value)") { $allMatched = $false; break }\n            }\n        }\n        if ($allMatched) { [void]$applied.Add($tKey) }\n    }\n    return $applied\n}'
         }
       ]
     },
@@ -460,82 +441,56 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'DriverTool',
       title: 'Perdanga DriverTool',
-      lead: 'Автоматическое определение материнской платы, CPU, BIOS и GPU, сравнение установленных и свежих версий, прямая загрузка с официальных CDN производителей и авто-распаковка по папкам.',
+      lead: 'Сам определяет материнскую плату, BIOS и видеокарту, проверяет наличие свежих версий, скачивает драйверы с официальных сайтов и раскладывает их по папкам.',
       intro: [
-        'Клавиша D в главном меню запускает Invoke-PerdangaDriverTool. Модуль сканирует WMI/CIM и PnP-устройства через Detect-Hardware и Scan-InstalledDrivers, получает официальные ссылки через Get-PssMotherboardDrivers и Get-PssGpuDriver и показывает рядом колонки INSTALLED и LATEST с цветовой подсветкой статусов (Latest) и (Update).',
-        'Файлы сохраняются в Desktop\\Drivers(<Модель>)\\<Компонент>\\ (Chipset, LAN, Audio, Wi-Fi, Bluetooth, GPU, BIOS), а ZIP-архивы автоматически распаковываются в подпапки своих компонентов для немедленного запуска Install Selected.'
+        'Нажмите D в главном меню, чтобы открыть DriverTool. Утилита проверяет установленное железо, сравнивает текущие версии с последними на сайте производителя и подсвечивает статус зелёным (Latest — свежая) или оранжевым (Update — есть обновление).',
+        'Отметьте нужные пункты и нажмите Download Selected — файлы сохранятся и сами распакуются в папки Desktop\\Drivers(<Модель платы>)\\Chipset\\, LAN\\, Audio\\, GPU\\ и BIOS\\. После этого нажмите Install Selected для установки.'
       ],
       screenshot: {
         src: '../assets/DriverTool.png',
         width: 956,
         height: 796,
         alt: 'Окно Perdanga DriverTool',
-        caption: 'DriverTool: определение платы, BIOS и видеокарты, сравнение версий и прямые ссылки с официальных CDN.'
+        caption: 'DriverTool: определение платы, BIOS и видеокарты, сравнение установленной и последней версий, официальные ссылки.'
       },
       tabs: [
         {
           id: 'dt-motherboards',
-          label: 'Производители плат',
+          label: 'Поддерживаемые платы',
           paragraphs: [
-            'DriverTool строго соблюдает официальные домены производителей — для каждой платы архивы скачиваются только с её родного CDN или портала поддержки.'
+            'Для каждой материнской платы драйверы берутся только с официального сайта её производителя — никаких сторонних сборок и драйверпаков.'
           ],
           table: {
-            caption: 'Поддерживаемые вендоры материнских плат и стратегия поиска',
-            headers: ['Вендор', 'Логика получения ссылок', 'Официальный домен'],
+            caption: 'Поддерживаемые производители материнских плат',
+            headers: ['Производитель', 'Как ищутся драйверы', 'Официальный источник'],
             rows: [
-              ['ASRock', 'Парсит официальную страницу index.asp#Download и BIOS; при WAF-защите HTML переходит на бережные пакетные HEAD-проверки официального CDN ASRock (Chipset, Realtek/Intel LAN, Audio, BIOS).', 'download.asrock.com'],
-              ['ASUS', 'Запрашивает официальный API поддержки ASUS (pdapi) и подбирает архивы Windows 11/10 для Chipset, LAN, Audio, Wi-Fi, Bluetooth и BIOS.', 'dlcdnets.asus.com'],
-              ['MSI', 'Использует официальный API MSI, XML-каталог Live Update (по коду MS-xxxx) и проверенные архивы CDN MSI.', 'download.msi.com'],
-              ['Gigabyte', 'Разбирает официальные страницы поддержки Gigabyte для BIOS (формат Fxx) и Windows-драйверов.', 'download.gigabyte.com'],
-              ['Colorful и Biostar', 'Нормализует название модели платы и формирует прямую ссылку на официальную страницу поддержки.', '[en.colorful.cn](https://en.colorful.cn) / [biostar.com.tw](https://www.biostar.com.tw)']
+              ['ASRock', 'Читает страницу поддержки ASRock и проверяет официальные архивы CDN ASRock (Chipset, LAN, Audio, BIOS).', 'download.asrock.com'],
+              ['ASUS', 'Запрашивает официальную базу поддержки ASUS для Windows 11/10 (Chipset, LAN, Audio, Wi-Fi, Bluetooth, BIOS).', 'dlcdnets.asus.com'],
+              ['MSI', 'Использует официальную базу MSI, каталог BIOS Live Update и проверенные архивы CDN MSI.', 'download.msi.com'],
+              ['Gigabyte', 'Читает официальную страницу поддержки Gigabyte для BIOS (серия F) и драйверов Windows.', 'download.gigabyte.com'],
+              ['Colorful и Biostar', 'Определяет точную модель платы и открывает её официальную страницу загрузки.', '[en.colorful.cn](https://en.colorful.cn) / [biostar.com.tw](https://www.biostar.com.tw)']
             ]
           }
         },
         {
           id: 'dt-gpu',
-          label: 'Драйверы видеокарт',
+          label: 'Видеокарты (GPU)',
           bullets: [
-            'NVIDIA (Get-PssGpuDriver): считывает PCI Device ID и тип системы (Desktop/Laptop через Win32_SystemEnclosure), находит официальный WHQL Game Ready драйвер на us.download.nvidia.com и конвертирует WDDM-строку Windows (например, 32.0.15.6147 → 561.47) через Convert-NvidiaWddmVersion.',
-            'AMD Radeon: получает свежий установщик Adrenalin Edition напрямую с drivers.amd.com.',
-            'Intel Arc / UHD: находит официальный установщик графики Windows на downloadmirror.intel.com.'
-          ]
-        },
-        {
-          id: 'dt-versions',
-          label: 'Сравнение версий',
-          paragraphs: [
-            'Функция Compare-PssVersions корректно сравнивает нестандартные форматы версий разных производителей:'
-          ],
-          bullets: [
-            'Буквенно-цифровой BIOS MSI: разбирает E7E51AMS.1A0 / v1.A2 в ветку и base-36 рейтинг через Convert-MsiBiosKey.',
-            'BIOS Gigabyte серии F: корректно сравнивает F10 и F10a — финальный релиз F10 всегда новее бета-версии F10a.',
-            'Нормализация Realtek LAN: сопоставляет INF-версию Windows (10.80.50.407) с архивной датой Realtek (10.080.0525.2026) по серии релиза (10.80 == 10.080).',
-            'Многосегментные версии: пошагово численно сравнивает Chipset (8.09.10.2141), GPU (621.47) и BIOS ASRock (4.43 vs 4.70).'
+            'NVIDIA GeForce: сам отличает десктопную карту от ноутбучной, показывает понятный номер версии (например, 621.47) и качает официальный WHQL-установщик NVIDIA.',
+            'AMD Radeon: скачивает актуальный установщик Adrenalin Edition напрямую с серверов AMD.',
+            'Intel Arc / UHD: скачивает официальный драйвер графики Intel.'
           ]
         },
         {
           id: 'dt-extract',
-          label: 'Загрузка, распаковка и установка',
+          label: 'Как скачать и установить',
           bullets: [
-            'Загрузки сохраняются по структуре Desktop\\Drivers(<Модель>)\\<Компонент>\\ (Chipset\\, LAN\\, Audio\\, Wi-Fi\\, Bluetooth\\, GPU\\, BIOS\\).',
-            'Каждый скачанный .zip автоматически распаковывается в папку своего компонента через .NET ZipFile (с резервным Expand-Archive).',
-            'Кнопка Install Selected ищет главный установщик через Find-PackageInstaller (приоритет: AsrSetup.exe, Setup.exe, установщики Chipset/Adrenalin/GeForce, либо .inf через pnputil /add-driver).',
-            'Прошивка BIOS скачивается и распаковывается без автозапуска — готовый файл можно сразу скопировать на FAT32-флешку для Instant Flash / BIOS Flashback.'
+            '1. Откройте DriverTool (или нажмите Scan System) и дождитесь проверки версий.',
+            '2. Оставьте галочки на нужных компонентах (зелёный — последняя версия, оранжевый — доступно обновление).',
+            '3. Нажмите Download Selected — архивы скачаются на рабочий стол в папку Drivers(<Модель>) и сами распакуются по подпапкам.',
+            '4. Нажмите Install Selected, чтобы запустить установщики выбранных драйверов.',
+            '5. Прошивка BIOS ради безопасности не запускается автоматически — скопируйте распакованный файл BIOS на FAT32-флешку и обновите через меню BIOS материнской платы.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Сравнение версий с учётом форматов вендоров',
-          lang: 'powershell',
-          source: 'PSS.ps1:L8890-L8961 (Compare-PssVersions)',
-          code: 'if ($s1 -match \'(?i)^F(\\d+)([a-z])?$\' -and $s2 -match \'(?i)^F(\\d+)([a-z])?$\') {\n    $g1 = [regex]::Match($s1, \'(?i)^F(\\d+)([a-z])?$\')\n    $g2 = [regex]::Match($s2, \'(?i)^F(\\d+)([a-z])?$\')\n    $n1 = [int]$g1.Groups[1].Value; $n2 = [int]$g2.Groups[1].Value\n    if ($n1 -ne $n2) { return [Math]::Sign($n1 - $n2) }\n    $b1 = if ($g1.Groups[2].Success) { [int][char]$g1.Groups[2].Value.ToLower() } else { 999 }\n    $b2 = if ($g2.Groups[2].Success) { [int][char]$g2.Groups[2].Value.ToLower() } else { 999 }\n    return [Math]::Sign($b1 - $b2)\n}\n\nif ($c1 -match \'^10\\.(\\d{1,3})\\.\\d+\\.\\d+$\' -and $c1 -notmatch \'\\.20\\d{2}$\' -and $c2 -match \'^10\\.0?(\\d{1,3})\\.\\d{4}\\.20\\d{2}$\') {\n    $rm1 = [int]([regex]::Match($c1, \'^10\\.(\\d{1,3})\\.\').Groups[1].Value)\n    $rm2 = [int]([regex]::Match($c2, \'^10\\.0?(\\d{1,3})\\.\').Groups[1].Value)\n    return [Math]::Sign($rm1 - $rm2)\n}'
-        },
-        {
-          title: 'Приоритетный поиск установщика в архиве',
-          lang: 'powershell',
-          source: 'PSS.ps1:L11290-L11311 (Find-PackageInstaller)',
-          code: 'function Find-PackageInstaller($extractPath) {\n    $files = Get-ChildItem -Path $extractPath -Recurse -File -ErrorAction SilentlyContinue\n    $executables = $files | Where-Object {\n        $_.Extension -match "\\.(exe|bat|cmd)$" -and $_.Name -notmatch "(unins|remove|uninstall)"\n    }\n    if ($executables.Count -eq 0) { return $null }\n    return $executables | Sort-Object {\n        if ($_.Name -match "^AsrSetup\\.exe$") { 0 }\n        elseif ($_.Name -match "^Setup\\.exe$") { 1 }\n        elseif ($_.Name -match ".*(Chipset|Adrenalin|GeForce).*Software.*\\.exe$|.*(desktop|notebook)-win.*\\.exe$") { 2 }\n        elseif ($_.Name -match "^Install.*\\.exe$") { 4 }\n        elseif ($_.Name -match ".*Setup.*\\.exe$") { 5 }\n        else { 10 }\n    } | Select-Object -First 1\n}'
         }
       ]
     },
@@ -545,76 +500,55 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'System Cleanup',
       title: 'Perdanga System Cleanup',
-      lead: 'Глубокий сканер мусорных файлов и кэшей с разбивкой по категориям, асинхронным подсчётом размеров и безопасным удалением.',
+      lead: 'Безопасно освобождает место на диске: удаляет временные файлы Windows, кэш браузеров, шейдеры видеокарты и кэш инструментов разработки — не трогая личные файлы и пароли.',
       intro: [
-        'Клавиша S открывает Invoke-PerdangaSystemCleanup. Утилита сканирует системные каталоги, 7 браузеров, кэши разработчика и кэши приложений (включая шейдеры GPU, LocalLow и ProgramData) в фоновом runspace без подвисаний интерфейса.',
-        'Вы можете отмечать как целые категории, так и отдельные пункты, видеть точный объём освобождаемого места до удаления и в любой момент остановить скан через Stop-CleanupRunspace.'
+        'Нажмите S в главном меню, чтобы открыть System Cleanup. Утилита просканирует систему в фоне, покажет точный размер каждого пункта и даст отметить только то, что вы хотите очистить.'
       ],
       screenshot: {
         src: '../assets/SystemCleanup.png',
         width: 819,
         height: 658,
         alt: 'Окно Perdanga System Cleanup',
-        caption: 'Дерево категорий с подсчётом объёма по каждому пункту и общим размером очищаемых файлов.'
+        caption: 'System Cleanup: список категорий с размером каждого пункта и галочками выбора.'
       },
       tabs: [
         {
           id: 'sc-system',
-          label: 'Системные файлы',
+          label: 'Система и Windows',
           bullets: [
-            'Временные файлы Windows (%TEMP%, Windows\\Temp, ProgramData\\Temp, LocalLow\\Temp, SquirrelTemp, ServiceProfiles Temp).',
-            'Кэш Windows Update (SoftwareDistribution\\Download, DataStore\\Logs, логи WindowsUpdate).',
-            'Кэш оптимизации доставки (P2P-кэш и журналы Delivery Optimization).',
-            'Логи Windows, диагностики и ETL-журналы (WDI, SleepStudy, USOShared, ElevatedDiagnostics).',
-            'Дампы памяти и сбоев (Minidump, CrashDumps, LiveKernelReports, MEMORY.DMP).',
-            'Prefetch, кэш эскизов (thumbcache_*.db), кэш иконок (iconcache_*.db), кэш шрифтов.',
-            'Кэш Microsoft Store и пакетных менеджеров (WinGet, Chocolatey, Scoop).',
-            'Отчёты об ошибках WER, временные файлы Windows Search, история Windows Defender, DNS-кэш и Корзина.'
+            'Временные файлы Windows (пользовательские и системные папки Temp).',
+            'Кэш Центра обновления Windows и оптимизации доставки.',
+            'Логи Windows, дампы сбоев (Minidump, MEMORY.DMP) и архивы отчётов об ошибках.',
+            'Prefetch, кэш эскизов, кэш иконок и шрифтов.',
+            'Кэш Microsoft Store, WinGet, Chocolatey и Scoop.',
+            'Кэш DNS и Корзина.'
           ]
         },
         {
           id: 'sc-browsers',
           label: 'Браузеры (7)',
           bullets: [
-            'Google Chrome (Cache, Code Cache, GPUCache, DawnCache, GrShaderCache по всем профилям).',
-            'Microsoft Edge.',
-            'Mozilla Firefox и форки (cache2, startupCache, shader-cache).',
-            'Brave Browser.',
-            'Opera и Opera GX.',
-            'Vivaldi.',
-            'Яндекс Браузер и Arc.'
+            'Очищается только временный кэш и шейдеры — пароли, куки, закладки, авторизации и история полностью сохраняются.',
+            'Поддерживаются Google Chrome, Microsoft Edge, Mozilla Firefox (и форки), Brave, Opera / Opera GX, Vivaldi, Яндекс Браузер и Arc.'
           ]
         },
         {
           id: 'sc-dev',
           label: 'Кэши разработчика',
           bullets: [
-            'npm (%APPDATA%\\npm-cache, .npm\\_cacache, _logs).',
-            'Pip, uv, Poetry, Ruff, Pre-commit и Python-кэши.',
-            'NuGet (v3-cache, http-cache, plugins-cache, NuGetScratch).',
-            'Yarn, pnpm и Bun.',
-            'Gradle, Cargo, Go build и Composer.',
-            'Electron, electron-builder, node-gyp и TypeScript.',
-            'Кэши JetBrains IDE, Visual Studio ComponentModel/Shadow и %USERPROFILE%\\.cache.'
+            'JavaScript и Node: npm, Yarn, pnpm, Bun, Electron, node-gyp, TypeScript.',
+            'Python и .NET: pip, uv, Poetry, Ruff, NuGet.',
+            'Прочие инструменты и IDE: Gradle, Cargo, Go, Composer, JetBrains IDE, кэш Visual Studio и пользовательский .cache.'
           ]
         },
         {
           id: 'sc-apps',
           label: 'Приложения и шейдеры GPU',
           bullets: [
-            'NVIDIA DXCache, GLCache, ComputeCache и кэш шейдеров DirectX.',
-            'AMD DxCache, GLcache и DxcCache.',
-            'Discord, Telegram, Steam, Epic Games, Spotify, OBS, Adobe и автоматически находимые Electron/Chromium-кэши в AppData через Add-AppCandidate.',
-            'Заблокированные активными процессами файлы аккуратно пропускаются, не прерывая очистку остальных.'
+            'Кэш шейдеров DirectX и OpenGL видеокарт NVIDIA и AMD.',
+            'Временный кэш Discord, Telegram, Steam, Epic Games, Spotify, OBS, Adobe и других программ.',
+            'Файлы, занятые открытыми программами, аккуратно пропускаются без ошибок.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Разрешение путей с масками',
-          lang: 'powershell',
-          source: 'PSS.ps1:L7744-L7764 (Resolve-TargetPaths)',
-          code: 'function Resolve-TargetPaths([string[]]$Patterns) {\n    $resolved = [System.Collections.Generic.List[string]]::new()\n    foreach ($p in $Patterns) {\n        if ([string]::IsNullOrWhiteSpace($p)) { continue }\n        if ($p.Contains(\'*\') -or $p.Contains(\'?\')) {\n            $items = Get-Item -Path $p -Force -ErrorAction SilentlyContinue\n            foreach ($it in $items) { [void]$resolved.Add($it.FullName) }\n        } elseif (Test-Path -LiteralPath $p) {\n            [void]$resolved.Add($p)\n        }\n    }\n    return $resolved\n}'
         }
       ]
     },
@@ -624,49 +558,41 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'WinTool',
       title: 'Perdanga WinTool',
-      lead: 'Загрузка официальных ISO-образов Windows 10 и Windows 11 и создание загрузочных USB-накопителей с быстрым C#-копировщиком.',
+      lead: 'Скачивайте оригинальные ISO-образы Windows 11/10 и записывайте загрузочную флешку для установки Windows в пару кликов.',
       intro: [
-        'Клавиша M в главном меню открывает Invoke-PerdangaWinTool. В одном окне объединены прямая загрузка ISO с отображением прогресса и отменой, а также разметка и запись загрузочной USB-флешки.',
-        'Прямо из WinTool можно открыть генератор Unattend.xml, чтобы положить готовый autounattend.xml в корень записанной флешки.'
+        'Нажмите M в главном меню, чтобы открыть WinTool. Вкладка «Скачать» разделена на два понятных блока: Прямая загрузка (качает прямо внутри окна с серверов Microsoft) и Зеркала Massgrave (открывает актуальную ссылку на скачивание в браузере). Вкладка USB форматирует флешку и записывает на неё выбранный ISO-образ.'
       ],
       screenshot: {
         src: '../assets/WinTool.png',
         width: 798,
         height: 532,
         alt: 'Окно Perdanga WinTool',
-        caption: 'Интерфейс WinTool для скачивания образов Windows 10/11 (EN / RU) и записи на съёмные USB-носители.'
+        caption: 'Окно WinTool для загрузки образов Windows и записи на USB-флешку.'
       },
       tabs: [
         {
           id: 'wt-download',
-          label: 'Загрузка ISO',
+          label: 'Скачивание ISO Windows',
           bullets: [
-            'Поддерживаются Windows 11 (26H2 / 26H1 / 25H2) и Windows 10 (22H2) на английском (en-us) и русском (ru-ru) языках.',
-            'Асинхронная загрузка через WebClient.DownloadFileAsync с прогресс-баром в реальном времени и мгновенной отменой кнопкой Stop.',
-            'При отмене загрузки недокачанный .iso файл автоматически удаляется.'
+            'ПРЯМАЯ ЗАГРУЗКА (внутри WinTool): скачивает официальный образ Windows 11 (25H2) Consumer (Русский или Английский) напрямую с CDN Microsoft с прогресс-баром и кнопкой «Стоп». При отмене недокачанный файл удаляется сам.',
+            'ЗЕРКАЛА MASSGRAVE (в браузере): выберите Windows 11 (26H2), Windows 11 (26H1) или Windows 10 (22H2) Consumer (Русский или Английский) и нажмите «Открыть ссылку» — PSS сам подтянет свежую ссылку с Massgrave и откроет её в браузере (а если зеркало отдаёт прямой поток, скачает сразу внутри окна).',
+            'Внизу также есть быстрые кнопки «Генератор Unattend» и «Ссылки Massgrave».'
           ]
         },
         {
           id: 'wt-usb',
-          label: 'Загрузочная USB-флешка',
+          label: 'Запись загрузочной флешки',
           bullets: [
-            'Автоматически определяет съёмные USB-диски через Get-Disk (BusType -match USB или IsRemovable) с кнопкой Refresh.',
-            'Монтирует выбранный .iso через Mount-DiskImage, размечает и форматирует флешку, затем копирует файлы встроенным C# классом [FastCopier].',
-            'После завершения или остановки корректно размонтирует образ через Dismount-DiskImage.'
+            '1. Подключите USB-флешку (от 8 ГБ и выше) и перейдите на вкладку USB.',
+            '2. Если флешка не появилась сразу, нажмите «Обновить».',
+            '3. Нажмите «Обзор» и выберите скачанный .iso файл Windows.',
+            '4. Нажмите «Записать на USB» и подтвердите — WinTool отформатирует флешку, подключит ISO, быстро скопирует файлы установки и отключит образ.'
           ],
           callout: {
             type: 'warning',
-            title: 'Предупреждение об удалении данных',
-            text: 'Создание загрузочной USB-флешки полностью очищает все разделы и файлы на выбранном накопителе. Перед нажатием Burn проверьте номер диска и его объём.'
+            title: 'Сохраните важные файлы с флешки заранее',
+            text: 'Запись установочной флешки полностью удаляет все файлы на выбранном USB-накопителе. Перед нажатием «Записать на USB» проверьте имя и объём диска.'
           }
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Определение USB и монтирование ISO',
-          lang: 'powershell',
-          source: 'PSS.ps1:L7242-L7360 (Invoke-PerdangaWinTool)',
-          code: '$drives = Get-Disk | Where-Object { $_.BusType -match \'USB\' -or $_.IsRemovable -eq $true }\n$isoImg = Get-DiskImage -ImagePath $txtIsoBurn.Text -ErrorAction SilentlyContinue\nif (-not $isoImg.Attached) {\n    $isoImg = Mount-DiskImage -ImagePath $txtIsoBurn.Text -PassThru\n}\n$isoDriveLetter = ($isoImg | Get-Volume).DriveLetter\n[FastCopier]::StartCopy("$($isoDriveLetter):", $driveLetter)\nDismount-DiskImage -ImagePath $txtIsoBurn.Text -ErrorAction SilentlyContinue | Out-Null'
         }
       ]
     },
@@ -676,70 +602,69 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Unattend.xml',
       title: 'Генератор Unattend.xml',
-      lead: 'Визуальный 5-вкладочный конструктор готовых файлов autounattend.xml для полностью автоматической установки Windows 10/11.',
+      lead: 'Создайте файл автоответов autounattend.xml, чтобы Windows ставилась сама — без обязательной учётной записи Microsoft, проверки TPM и лишних встроенных приложений.',
       intro: [
-        'Клавиша F в главном меню запускает Create-UnattendXml. Поместите экспортированный autounattend.xml в корень установочной флешки Windows — система автоматически применит региональные настройки, обход ограничений Windows 11, оффлайн-аккаунты, твики и удаление встроенного хлама ещё на этапе установки.',
-        'Все вкладки поддерживают переключение языка EN / RU и генерируют валидный XML со встроенными сценариями Specialize и FirstLogonCommands.'
+        'Нажмите F в главном меню, чтобы открыть генератор. Выберите нужные параметры на 5 вкладках, нажмите «Экспорт XML» и положите файл autounattend.xml в корень вашей загрузочной флешки Windows. При следующей установке Windows сама применит все настройки.'
       ],
       screenshot: {
         src: '../assets/UnattendGenerator.png',
         width: 1115,
         height: 845,
         alt: 'Окно генератора Unattend.xml',
-        caption: '5-вкладочный конструктор Unattend.xml: регион, WinPE, аккаунты, твики и удаление встроенных приложений.'
+        caption: '5 вкладок генератора Unattend.xml: регион, WinPE и обход ограничений, учётные записи, твики и удаление лишних приложений.'
       },
       tabs: [
         {
           id: 'un-region',
           label: '1. Регион и язык',
           bullets: [
-            'Настройка языка интерфейса, раскладок клавиатуры, системной и пользовательской локали, а также часового пояса.',
-            'Пропускает все начальные экраны выбора региона при установке Windows.'
+            'Задайте язык Windows, раскладки клавиатуры, регион и часовой пояс.',
+            'Убирает все начальные экраны выбора языка и клавиатуры при установке.'
           ]
         },
         {
           id: 'un-winpe',
           label: '2. Установка и WinPE',
           bullets: [
-            'Обход аппаратных требований Windows 11 (TPM 2.0, Secure Boot, RAM, CPU) на этапе Windows PE.',
-            'BypassNRO — позволяет пройти OOBE Windows 11 полностью без интернета и учётной записи Microsoft.',
-            'Пропуск экрана настройки Wi-Fi в OOBE и опциональное скрытие окон PowerShell (-WindowStyle Hidden).',
-            'Генерация .cmd сценария автоматической разметки диска в WinPE для виртуальных машин и чистых дисков.'
+            'Обход аппаратных ограничений Windows 11 (TPM 2.0, Secure Boot, ОЗУ, CPU) для старых ПК.',
+            'BypassNRO — позволяет установить Windows 11 полностью без интернета и учётной записи Microsoft.',
+            'Пропуск экрана настройки Wi-Fi при первом запуске.',
+            'Опциональный сценарий автоматической разметки диска для чистой установки или виртуальных машин.'
           ]
         },
         {
           id: 'un-accounts',
           label: '3. Учётные записи',
           bullets: [
-            'Создание оффлайн-аккаунта главного администратора с опциональным паролем и автовходом.',
-            'Опциональное создание второго стандартного пользователя на этапе OOBE.'
+            'Автоматическое создание локальной учётной записи администратора (с паролем или без и с автовходом).',
+            'При желании можно сразу создать второго обычного пользователя.'
           ]
         },
         {
           id: 'un-tweaks',
           label: '4. Системные твики',
           bullets: [
-            'Разрешение запуска скриптов PowerShell (Set-ExecutionPolicy RemoteSigned) сразу после установки.',
-            'Опциональные параметры UAC, восстановления системы, Проводника, телеметрии и удобства рабочего стола при первом входе.'
+            'Сразу разрешает запуск скриптов PowerShell (RemoteSigned) после установки.',
+            'Опциональные настройки UAC, восстановления системы, Проводника и приватности при первом входе.'
           ]
         },
         {
           id: 'un-bloat',
           label: '5. Удаление Bloatware',
           bullets: [
-            'Чеклист встроенных UWP / Appx-пакетов (Clipchamp, Cortana, Bing News/Weather, Solitaire, Xbox, Feedback Hub, Teams и др.).',
-            'Кнопка Apply Recommended Bloat (Apply-RecommendedBloat) отмечает безопасный набор, сохраняя Microsoft Store и системные утилиты.',
-            'Кнопка Export XML сохраняет готовый autounattend.xml на флешку или рабочий стол.'
+            'Выберите встроенные приложения Windows (Clipchamp, Cortana, Новости, Погода, Пасьянс, Teams и др.), которые нужно сразу удалить.',
+            'Кнопка рекомендованного пресета отмечает безопасный набор, сохраняя Microsoft Store и нужные утилиты.',
+            'Нажмите «Экспорт XML», чтобы сохранить autounattend.xml.'
           ]
         }
       ],
-      codeHeading: 'Расположение на USB-флешке',
+      codeHeading: 'Куда положить autounattend.xml',
       codeBlocks: [
         {
-          title: 'Как установщик Windows подхватывает autounattend.xml',
+          title: 'Скопируйте autounattend.xml в корень установочной флешки Windows',
           lang: 'powershell',
           source: 'Структура флешки',
-          code: 'E:\\                       # Корень загрузочной флешки Windows 10/11\n├── boot\\\n├── efi\\\n├── sources\\\n├── setup.exe\n└── autounattend.xml      # Файл из PSS Unattend Generator'
+          code: 'E:\\                       # Корневая папка загрузочной флешки Windows\n├── boot\\\n├── efi\\\n├── sources\\\n├── setup.exe\n└── autounattend.xml      # Сохраните файл прямо сюда'
         }
       ]
     },
@@ -749,47 +674,37 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Zapret Manager',
       title: 'Perdanga Zapret Manager',
-      lead: 'Графический и консольный менеджер службы обхода DPI zapret-discord-youtube с бенчмарком стратегий, режимами IPSet и диагностикой.',
+      lead: 'Удобное окно для управления обходом DPI (Discord / YouTube): установка службы, автоматический тест стратегий под вашего провайдера и быстрое исправление конфликтов.',
       intro: [
-        'Клавиша Z открывает Invoke-PerdangaZapretManager (или передайте флаг -Console для консольного режима). Интерфейс выполнен в едином 3-вкладочном стиле Perdanga (Control, Benchmark, Settings & Fixes) с живым статусом службы и переключением EN / RU.',
-        'Модуль умеет устанавливать и переустанавливать пакет Zapret, разбирать аргументы стратегий из .bat через Parse-StrategyArgs, управлять Windows-службой WinDivert, параллельно тестировать стратегии и исправлять конфликты драйверов и TCP.'
+        'Нажмите Z в главном меню, чтобы открыть Zapret Manager. Вам не придётся вручную править .bat-файлы: выберите стратегию из списка, запустите автотест (Бенчмарк), чтобы найти самую стабильную для вашего провайдера, и установите её службой в один клик.'
       ],
       tabs: [
         {
           id: 'zap-control',
           label: '1. Управление',
           bullets: [
-            'Живые индикаторы состояния службы Windows zapret, процесса winws.exe, активной стратегии и драйвера WinDivert.',
-            'Выпадающий список стратегий из каталога (Get-ZapretStrategiesList) с кнопкой обновления Refresh.',
-            'Действия: Install Service (Install-ZapretServiceAction), Remove Service, Restart Service, Start/Stop Standalone и Reset All.'
+            'Показывает статус службы Windows zapret, процесса winws.exe, активной стратегии и драйвера WinDivert.',
+            'Выберите стратегию из списка и нажмите Install Service (будет работать автоматически в фоне после перезагрузки) или Start Standalone (временный запуск до остановки).',
+            'Кнопки Restart Service, Remove Service и Reset All позволяют быстро перезапустить или полностью очистить службу.'
           ]
         },
         {
           id: 'zap-bench',
           label: '2. Бенчмарк',
           bullets: [
-            'Параллельно тестирует доступность целевых узлов для стратегий через Invoke-ZapretParallelCheck и Test-PingEndpoint.',
-            'Выводит ход проверки в реальном времени с кнопками Stop, Clear и Save Report.',
-            'Кнопка Install as Service позволяет в один клик установить лучшую стратегию как службу.'
+            'Нажмите Start Benchmark, чтобы автоматически проверить доступные стратегии и найти рабочую для вашей сети.',
+            'Результаты выводятся в реальном времени, при желании отчёт можно сохранить.',
+            'После теста нажмите Install as Service рядом с победившей стратегией, чтобы сразу включить её.'
           ]
         },
         {
           id: 'zap-settings',
           label: '3. Настройки и фиксы',
           bullets: [
-            'Фильтрация IPSet: переключение между Loaded (только списки), Any (все адреса) и None (отключить IPSet) через Set-ZapretIpsetModeInfo.',
-            'Game Filter: настройка пользовательских диапазонов TCP/UDP портов игр (Get-ZapretGameFilterInfo / Set-ZapretGameFilterInfo).',
-            'Диагностика и ремонт: Run Diagnostics (Invoke-ZapretDiagnosticsAndFix), Clean Drivers & Conflicts (Fix-ZapretConflictsAction), Enable TCP Timestamps и Clear Discord Cache.',
-            'Обновления в один клик: Update IPSet List, Update Discord Hosts и Reinstall Zapret Package.'
+            'Режим IPSet: переключение между Loaded (только списки), Any (весь трафик) и None (выключено).',
+            'Game Filter: добавление пользовательских TCP/UDP портов для онлайн-игр.',
+            'Фиксы в один клик: диагностика, очистка конфликтов драйверов, включение TCP Timestamps, очистка кэша Discord, обновление списков IPSet/Hosts и переустановка пакета Zapret.'
           ]
-        }
-      ],
-      codeBlocks: [
-        {
-          title: 'Установка службы и разбор стратегии',
-          lang: 'powershell',
-          source: 'PSS.ps1:L15158-L15184 (Install-ZapretServiceAction)',
-          code: '$argsStr = Parse-StrategyArgs -StrategyName $StrategyName\n$binPath = "`"$winwsExe`" $argsStr"\nsc.exe create zapret binPath= $binPath DisplayName= "zapret" start= auto | Out-Null\nsc.exe description zapret "zapret DPI bypass software" | Out-Null\nsc.exe start zapret | Out-Null'
         }
       ]
     },
@@ -799,10 +714,9 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Сведения о системе',
       title: 'Сведения о системе',
-      lead: 'Диагностический инспектор железа и ОС с копированием в буфер обмена и экспортом отчётов в TXT, JSON и CSV.',
+      lead: 'Все характеристики вашего ПК и Windows в одном окне с копированием в буфер и сохранением отчёта.',
       intro: [
-        'Клавиша I в главном меню открывает Show-SystemInfo. Модуль асинхронно опрашивает CIM/WMI через Update-SystemInfo, раскладывает характеристики по шести карточкам и выводит имя ПК и пользователя в шапке.',
-        'Кнопка Export to File (Format-SystemInfoReport) сохраняет структурированный отчёт в .txt, .json или .csv для диагностики или баг-репортов.'
+        'Нажмите I в главном меню, чтобы открыть окно «Сведения о системе». Информация об ОС, процессоре, материнской плате, BIOS, каждой планке ОЗУ, видеокарте, дисках и сети разложена по шести карточкам.'
       ],
       screenshot: {
         src: '../assets/SystemInformation.png',
@@ -814,24 +728,21 @@ window.PSS_DOCS_RU = {
       tabs: [
         {
           id: 'si-cards',
-          label: 'Собираемые данные',
+          label: 'Что показывает',
           bullets: [
-            'Операционная система: редакция, версия, номер сборки, архитектура, время работы, дата установки.',
-            'Процессор и мат. плата: модель CPU, ядра/потоки, частота, производитель/модель платы, версия и дата BIOS.',
-            'Память (ОЗУ): общий и доступный объём, характеристики каждого модуля DIMM (объём, МГц, производитель).',
-            'Видеокарты: модель GPU, объём видеопамяти (VRAM) и текущая версия драйвера.',
-            'Диски: физические накопители, интерфейс, модель, объём и состояние.',
-            'Сетевые адаптеры: имена NIC, MAC-адреса, IPv4/IPv6 и скорость линка.'
+            'Операционная система: редакция Windows, версия, сборка, разрядность, аптайм и дата установки.',
+            'Процессор и мат. плата: модель CPU, ядра/потоки, частота, модель платы, версия и дата BIOS.',
+            'Память (ОЗУ): общий и свободный объём, плюс характеристики каждой планки (объём, частота МГц, производитель).',
+            'Видеокарты: модель GPU, объём видеопамяти и версия установленного драйвера.',
+            'Диски и сеть: модели и объёмы накопителей, активные сетевые адаптеры, IP и MAC-адреса.'
           ]
         },
         {
           id: 'si-export',
-          label: 'Форматы экспорта',
+          label: 'Копирование и сохранение',
           bullets: [
-            'Copy to Clipboard — копирует аккуратную текстовую сводку в буфер обмена.',
-            'Text (.txt) — структурированный отчёт по секциям из Format-SystemInfoReport.',
-            'JSON (.json) — машиночитаемый снимок железа для скриптов и инвентаризации.',
-            'CSV (.csv) — табличный формат ключ-значение для Excel.'
+            'Скопировать в буфер — копирует аккуратную текстовую сводку, удобную для отправки в чат или поддержку.',
+            'Экспорт в файл — сохраняет характеристики ПК в обычный текст (.txt), JSON (.json) или таблицу (.csv).'
           ]
         }
       ]
@@ -842,62 +753,53 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Активации и ремонт',
       title: 'Активации, обновления и ремонт ОС',
-      lead: 'Встроенные сценарии активации Windows и Spotify, автоматического обновления через PSWindowsUpdate и восстановления системных файлов DISM + SFC.',
+      lead: 'Быстрые встроенные инструменты для активации Windows/Office, патча Spotify, установки обновлений Windows и восстановления системных файлов.',
       intro: [
-        'Четыре быстрые клавиши в главном меню выполняют базовое обслуживание Windows после установки, сохраняя вывод в журнал сессии и запрашивая подтверждение.'
+        'Четыре быстрые клавиши в главном меню PSS закрывают основные задачи обслуживания системы после установки.'
       ],
       screenshot: {
         src: '../assets/WindowsActivation.png',
         width: 602,
         height: 539,
         alt: 'Меню активации Windows (HWID, Ohook, TSforge, Online KMS)',
-        caption: 'Интерактивное консольное меню Microsoft Activation Scripts, вызываемое клавишей [W].'
+        caption: 'Интерактивное меню Microsoft Activation Scripts, открываемое клавишей [W].'
       },
       tabs: [
         {
           id: 'act-windows',
           label: 'Активация Windows [W]',
           paragraphs: [
-            'Invoke-WindowsActivation загружает и запускает Microsoft Activation Scripts (MAS) по TLS 1.2 с одновременным логированием вывода.'
-          ],
-          codeBlocks: [
-            {
-              title: 'Сценарий активации Windows',
-              lang: 'powershell',
-              source: 'PSS.ps1:L147-L165 (Invoke-WindowsActivation)',
-              code: '[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n$activationScriptContent = Invoke-RestMethod -Uri $actTarget -UseBasicParsing\n$sb = [ScriptBlock]::Create($activationScriptContent)\n& $sb 2>&1 | Tee-Object -FilePath $script:logFile -Append'
-            }
+            'Нажмите W в главном меню, чтобы запустить Microsoft Activation Scripts (MAS). Выберите [1] HWID для постоянной активации Windows, [2] Ohook для Office или [5] для проверки текущего статуса активации.'
           ]
         },
         {
           id: 'act-spotify',
           label: 'Активация Spotify [X]',
           paragraphs: [
-            'Invoke-SpotXActivation запрашивает подтверждение, скачивает официальный run.ps1 проекта SpotX (с резервным зеркалом GitHub Pages), запускает его с параметром -new_theme и перехватывает блокировку антивирусом с пояснением.'
+            'Нажмите X в главном меню, чтобы запустить официальный патчер SpotX для десктопного клиента Spotify (с включённой новой темой).'
           ],
           bullets: [
             'Основной URL: [raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1](https://raw.githubusercontent.com/SpotX-Official/SpotX/refs/heads/main/run.ps1)',
             'Резервный URL: [spotx-official.github.io/SpotX/run.ps1](https://spotx-official.github.io/SpotX/run.ps1)',
-            'При блокировке Защитником Windows (PUA/HackTool) выводит понятную инструкцию по временному отключению защиты.'
+            'Если Защитник Windows блокирует SpotX как PUA/HackTool, PSS предупредит об этом и подскажет, как временно отключить защиту в реальном времени.'
           ]
         },
         {
           id: 'act-update',
           label: 'Обновление Windows [N]',
           paragraphs: [
-            'Invoke-WindowsUpdate устанавливает или импортирует модуль PSWindowsUpdate для текущего пользователя и устанавливает доступные обновления Windows. При недоступности модуля автоматически переключается на встроенный COM-интерфейс Microsoft.Update.Session.'
+            'Нажмите N, чтобы проверить и установить доступные обновления Windows прямо из консоли (через PSWindowsUpdate с автоматическим резервным переключением на штатный Центр обновления).'
           ]
         },
         {
           id: 'act-repair',
           label: 'Ремонт системы [R / sfc]',
           paragraphs: [
-            'Invoke-SystemRepair запускает пошаговую проверку и восстановление образа Windows и системных файлов:'
+            'Нажмите R (или введите sfc / repair), если Windows работает с ошибками или повредились системные файлы. PSS автоматически выполнит полную двухшаговую проверку:'
           ],
           bullets: [
-            'Шаг 1/2 — DISM /Online /Cleanup-Image /RestoreHealth для восстановления хранилища компонентов.',
-            'Шаг 2/2 — sfc /scannow для проверки и замены повреждённых защищённых файлов Windows.',
-            'Доступен также по командам r, sfc или repair в строке ввода PSS.'
+            'Шаг 1 — восстанавливает системный образ командой DISM /Online /Cleanup-Image /RestoreHealth.',
+            'Шаг 2 — проверяет и заменяет повреждённые файлы Windows командой sfc /scannow.'
           ]
         }
       ]
@@ -908,32 +810,32 @@ window.PSS_DOCS_RU = {
       group: 'РУКОВОДСТВО',
       navLabel: 'Команды консоли',
       title: 'Команды и горячие клавиши',
-      lead: 'Полный справочник всех клавиш, текстовых команд и режимов меню в строках [PSS]: и [PSS/Tweaks]:.',
+      lead: 'Простая шпаргалка по всем клавишам и командам, которые можно вводить в главном окне PSS.',
       intro: [
-        'PSS использует посимвольный ввод Read-MenuInput, который в реальном времени отображает превью выбранных программ через Get-MenuInputPreview и переключает режим программ / Essential Tweaks стрелками Влево и Вправо.'
+        'Во время набора команды в строке [PSS]: внизу сразу появляется живая подсказка с расшифровкой. Чтобы переключиться между списком программ и базовыми твиками, нажмите стрелку Влево или Вправо при пустой строке ввода.'
       ],
       tabs: [
         {
           id: 'cli-letters',
           label: 'Клавиши главного меню',
           table: {
-            caption: 'Однобуквенные горячие клавиши ($script:mainMenuLetters)',
-            headers: ['Клавиша', 'Действие', 'Целевая функция'],
+            caption: 'Однобуквенные горячие клавиши',
+            headers: ['Клавиша', 'Что открывает / запускает'],
             rows: [
-              ['P', 'Perdanga System Manager', 'Invoke-PerdangaSystemManager'],
-              ['Z', 'Zapret Manager', 'Invoke-PerdangaZapretManager'],
-              ['D', 'Perdanga DriverTool', 'Invoke-PerdangaDriverTool'],
-              ['M', 'Perdanga WinTool', 'Invoke-PerdangaWinTool'],
-              ['F', 'Создать Unattend.xml', 'Create-UnattendXml'],
-              ['V', 'Переключить менеджер пакетов (winget / choco)', 'Переключатель + Install-Chocolatey'],
-              ['W', 'Активировать Windows (MAS)', 'Invoke-WindowsActivation'],
-              ['X', 'Активировать Spotify (SpotX)', 'Invoke-SpotXActivation'],
-              ['N', 'Обновить Windows', 'Invoke-WindowsUpdate'],
-              ['S', 'Очистка системы (System Cleanup)', 'Invoke-PerdangaSystemCleanup'],
-              ['I', 'Сведения о системе (System Info)', 'Show-SystemInfo'],
-              ['G', 'Открыть репозиторий GitLab в браузере', 'Start-Process'],
-              ['R', 'Ремонт системы (DISM + SFC)', 'Invoke-SystemRepair'],
-              ['E', 'Выход из PSS', 'Завершение работы']
+              ['P', 'Perdanga System Manager (236 программ, 69 твиков, обслуживание, питание)'],
+              ['Z', 'Zapret Manager (служба обхода DPI и бенчмарк стратегий)'],
+              ['D', 'DriverTool (официальные драйверы материнской платы, BIOS и видеокарты)'],
+              ['M', 'WinTool (загрузка ISO Windows и создание загрузочной флешки)'],
+              ['F', 'Генератор Unattend.xml (автоматическая установка Windows)'],
+              ['S', 'System Cleanup (очистка мусора, браузеров и шейдеров GPU)'],
+              ['I', 'Сведения о системе (характеристики ПК и экспорт отчёта)'],
+              ['W', 'Активация Windows и Office (MAS)'],
+              ['X', 'Патч Spotify (SpotX)'],
+              ['N', 'Установка обновлений Windows'],
+              ['R', 'Ремонт системы (DISM + SFC)'],
+              ['V', 'Переключить установщик между Winget и Chocolatey'],
+              ['G', 'Открыть репозиторий PSS на GitLab в браузере'],
+              ['E', 'Выход из PSS']
             ]
           }
         },
@@ -941,21 +843,19 @@ window.PSS_DOCS_RU = {
           id: 'cli-commands-list',
           label: 'Текстовые команды',
           table: {
-            caption: 'Интерактивные команды главного цикла консоли',
-            headers: ['Команда', 'Алиасы', 'Описание'],
+            caption: 'Команды, которые можно вводить в строке [PSS]:',
+            headers: ['Команда', 'Пример ввода', 'Что делает'],
             rows: [
-              ['1 3 5 / 1-6 / all', 'Номера и диапазоны', 'Выбор программ (режим Programs) или твиков (режим Tweaks) для установки/применения.'],
-              ['up [nums|all]', 'upgrade, update', 'Проверка версий и обновление выбранных или всех установленных программ каталога.'],
-              ['del <nums|all>', 'rm, remove, uninstall', 'Удаление программ каталога либо откат выбранных твиков в режиме Tweaks.'],
-              ['find <query>', '—', 'Поиск в Winget или Chocolatey и установка любого пакета по ID.'],
-              ['exp [nums]', 'export', 'Экспорт установленных или выбранных программ в переносимый JSON-файл.'],
-              ['imp [path|url]', 'import', 'Импорт и пакетная установка программ из локального JSON или по URL.'],
-              ['soft', '—', 'Меню фирменного софта Perdanga (Perdanga VSP, Perdanga11, Nova-Perdanga).'],
-              ['sfc / repair', 'r', 'Двухэтапное восстановление DISM RestoreHealth + SFC /scannow.'],
-              ['log', '—', 'Открытие активного журнала install_log_*.txt в Блокноте.'],
-              ['page <n>', 'Стрелки Влево / Вправо', 'Перелистывание страниц и переключение между Programs и Essential Tweaks.'],
-              ['help', '?, man, -h, --help', 'Двухстраничная встроенная справка по командам и твикам.'],
-              ['art [args]', 'holyart', 'Запуск опционального ASCII-модуля HolyPerdangaArt.']
+              ['Номера / диапазон / all', '1 3 5  или  1-6  или  all', 'Установить выбранные программы (или применить твики в режиме Tweaks).'],
+              ['up', 'up all  или  up 3 7', 'Проверить и обновить все или выбранные установленные программы.'],
+              ['del', 'del 4 8  или  del 1-3', 'Удалить выбранные программы (или откатить твики в режиме Tweaks).'],
+              ['find', 'find notepad++', 'Найти в Winget / Chocolatey и установить программу вне базового списка.'],
+              ['exp', 'exp  или  exp 1 3 7', 'Сохранить список установленных или выбранных программ в JSON-файл.'],
+              ['imp', 'imp setup.json', 'Установить все программы из сохранённого JSON-файла или по ссылке.'],
+              ['soft', 'soft  или  soft 1', 'Открыть меню фирменного софта Perdanga (VSP, Perdanga11, Nova-Perdanga).'],
+              ['sfc / repair', 'sfc', 'Запустить двухэтапное восстановление Windows (DISM + SFC).'],
+              ['log', 'log', 'Открыть журнал текущей сессии в Блокноте.'],
+              ['help / ?', 'help', 'Открыть встроенную двухстраничную справку по командам.']
             ]
           }
         },
@@ -963,32 +863,32 @@ window.PSS_DOCS_RU = {
           id: 'cli-tweaks-mode',
           label: 'Режим Essential Tweaks',
           paragraphs: [
-            'Нажмите стрелку Вправо в меню программ, чтобы переключиться в режим Essential Tweaks ([PSS/Tweaks]:). Уже применённые в системе твики подсвечиваются зелёным через Update-AppliedTweakMap.'
+            'Нажмите стрелку Вправо в главном меню, чтобы перейти к базовым твикам ([PSS/Tweaks]:). Зелёные точки показывают уже включённые на ПК параметры. Введите номера (например, 1 2 9), чтобы применить твики, или del 2, чтобы откатить их.'
           ],
           screenshot: {
             src: '../assets/EssentialTweaks.png',
             width: 991,
             height: 178,
             alt: 'Консольная панель Essential Tweaks с зелёными индикаторами и блоком Actions',
-            caption: 'Режим Essential Tweaks в консоли: зелёные индикаторы активных твиков [1–10] и встроенные действия [11–13].'
+            caption: 'Режим Essential Tweaks: зелёные точки отмечают активные твики [1–10], внизу — быстрые действия [11–13].'
           },
           table: {
-            caption: 'Консольные Essential Tweaks и быстрые действия (Get-PssTweaksCatalog)',
-            headers: ['#', 'Твик / Действие', 'ID', 'Откат'],
+            caption: 'Консольные Essential Tweaks и быстрые действия',
+            headers: ['#', 'Твик / Действие', 'Можно откатить'],
             rows: [
-              ['1', 'Activity History - Disable', 'WPFTweaksActivity', 'Да'],
-              ['2', 'Brave Browser - Debloat', 'WPFTweaksBraveDebloat', 'Да'],
-              ['3', 'ConsumerFeatures - Disable', 'WPFTweaksConsumerFeatures', 'Да'],
-              ['4', 'Delivery Optimization - Disable', 'WPFTweaksDeliveryOptimization', 'Да'],
-              ['5', 'End Task With Right Click - Enable', 'WPFTweaksEndTaskOnTaskbar', 'Да'],
-              ['6', 'File Explorer Auto Folder Discovery - Disable', 'WPFTweaksDisableExplorerAutoDiscovery', 'Да'],
-              ['7', 'Location Tracking - Disable', 'WPFTweaksLocation', 'Да'],
-              ['8', 'Services - Set to Manual', 'WPFTweaksServices', 'Да'],
-              ['9', 'Telemetry - Disable', 'WPFTweaksTelemetry', 'Да'],
-              ['10', 'Windows Platform Binary Table (WPBT) - Disable', 'WPFTweaksWPBT', 'Да'],
-              ['11', 'Disk Cleanup - Run', 'WPFTweaksDiskCleanup', 'Действие'],
-              ['12', 'Restore Point - Create', 'WPFTweaksRestorePoint', 'Действие'],
-              ['13', 'Temporary Files - Remove', 'WPFTweaksDeleteTempFiles', 'Действие']
+              ['1', 'Отключить журнал действий (Activity History)', 'Да'],
+              ['2', 'Деблоат браузера Brave (убирает Rewards, Leo AI, Wallet, VPN, телеметрию)', 'Да'],
+              ['3', 'Отключить рекламу и автоустановку приложений Store (Consumer Features)', 'Да'],
+              ['4', 'Отключить P2P-раздачу обновлений Windows (Delivery Optimization)', 'Да'],
+              ['5', 'Добавить «Завершить задачу» в правый клик на панели задач', 'Да'],
+              ['6', 'Отключить автоопределение типа папок в Проводнике', 'Да'],
+              ['7', 'Отключить отслеживание геолокации', 'Да'],
+              ['8', 'Перевести выбранные фоновые службы в ручной режим', 'Да'],
+              ['9', 'Отключить телеметрию Microsoft', 'Да'],
+              ['10', 'Отключить WPBT (запуск скрытых программ от производителя при старте)', 'Да'],
+              ['11', 'Запустить очистку диска (диск C:)', 'Разовое действие'],
+              ['12', 'Создать точку восстановления системы', 'Разовое действие'],
+              ['13', 'Удалить временные файлы', 'Разовое действие']
             ]
           }
         }
@@ -1165,13 +1065,13 @@ window.PSS_DOCS_RU = {
       group: 'СПРАВОЧНИК КОДА',
       navLabel: 'Справочник функций',
       title: 'Справочник функций PowerShell',
-      lead: 'Индекс основных функций внутри PSS.ps1 с точными строками, параметрами и описанием ответственности.',
+      lead: 'Индекс основных функций внутри PSS.ps1 с параметрами и описанием ответственности.',
       intro: [
-        'Всего в PSS.ps1 содержится 128 функций (включая вложенные GUI-хелперы). В таблице ниже собраны основные функции с их диапазонами строк в PSS.ps1 v2.1.'
+        'В таблице ниже собраны основные функции PSS.ps1 v2.1 для разработчиков, которые хотят изучить или доработать скрипт.'
       ],
       filterableTable: {
         id: 'functions-table',
-        placeholder: 'Фильтр функций по имени, модулю или строкам (например: Driver, Zapret, Tweak, Install)...',
+        placeholder: 'Фильтр функций по имени или модулю (например: Driver, Zapret, WinTool, Tweak, Install)...',
         caption: 'Основные функции PowerShell в PSS.ps1',
         headers: ['Функция', 'Строки', 'Параметры', 'Назначение'],
         rows: [
@@ -1193,23 +1093,24 @@ window.PSS_DOCS_RU = {
           ['Get-ProgramVersionDetails', 'L6212-L6351', 'ProgramName, PackageId, PackageManager', 'Сверяет установленную и доступную в репозитории версии перед обновлением.'],
           ['Update-Programs', 'L6353-L6537', 'ProgramsToUpdate', 'Обновляет выбранные или все установленные программы каталога.'],
           ['Uninstall-Programs', 'L6539-L6666', 'ProgramsToUninstall', 'Удаляет выбранные программы и запускает очистку ярлыков/ассоциаций.'],
-          ['Invoke-PerdangaWinTool', 'L6668-L7384', '—', 'WPF-загрузчик образов Windows 10/11 ISO и запись загрузочных флешек ([FastCopier]).'],
-          ['Invoke-PerdangaSystemCleanup', 'L7386-L8888', '—', 'Асинхронная очистка кэшей системы, 7 браузеров, инструментов разработки и приложений.'],
-          ['Compare-PssVersions', 'L8890-L8961', 'Installed, Web', 'Вендоро-зависимое сравнение версий (MSI alphanumeric, Gigabyte Fxx, Realtek LAN, semver).'],
-          ['Get-PssMotherboardDrivers', 'L8963-L9796', 'Vendor, Model, Platform, Socket, CurrentBiosVersion, ...', 'Получает официальные CDN-ссылки и последние версии для 6 вендоров мат. плат.'],
-          ['Get-PssGpuDriver', 'L9798-L9904', 'GpuVendor, GpuName, PnpDeviceId, IsLaptop', 'Находит официальные установщики NVIDIA, AMD Adrenalin и Intel Arc.'],
-          ['Invoke-PerdangaDriverTool', 'L9906-L11741', '—', 'WPF DriverTool: скан железа, сравнение версий, авто-распаковка и Find-PackageInstaller.'],
-          ['Create-UnattendXml', 'L11743-L14942', '—', '5-вкладочный WPF-конструктор autounattend.xml с WinPE, BypassNRO и деблоатом.'],
-          ['Invoke-PerdangaZapretManager', 'L14944-L16651', 'Console', '3-вкладочный WPF + Console менеджер Zapret: служба, бенчмарк, IPSet и диагностика.'],
-          ['Update-InstalledProgramMap', 'L16868-L16913', '—', 'Сканирует ветки Uninstall реестра и бинарники для зелёных индикаторов в меню.'],
-          ['Get-PssTweaksCatalog', 'L16964-L17363', '—', 'Возвращает определения 13 консольных Essential Tweaks и быстрых действий.'],
-          ['Update-AppliedTweakMap', 'L17365-L17377', '—', 'Проверяет текущее состояние реестра/служб для подсветки активных твиков в консоли.'],
-          ['Invoke-PssTweaks', 'L17379-L17442', 'TweaksToRun, Undo', 'Применяет или откатывает консольные Essential Tweaks и обновляет статусы.'],
-          ['Show-Menu', 'L17444-L18232', '—', 'Отрисовывает анимированное ASCII-меню для режимов Programs и Essential Tweaks.'],
-          ['Get-MenuInputPreview', 'L18234-L18437', 'rawInput', 'Формирует живое превью совпавших программ/команд по мере ввода.'],
-          ['Read-MenuInput', 'L18523-L18656', '—', 'Неблокирующий посимвольный ввод с обработкой стрелок, Backspace и превью.'],
-          ['Invoke-PerdangaSoftMenu', 'L18658-L18921', 'Argument', 'Интерактивное подменю для Perdanga VSP, Perdanga11 и Nova-Perdanga.'],
-          ['Show-Help', 'L18923-L19178', '—', 'Двухстраничная интерактивная справка по командам и твикам внутри консоли.']
+          ['Resolve-PssWindowsIsoLink', 'L6668-L6745', 'VersionKey, LangCode', 'Получает прямые ссылки Microsoft CDN и актуальные зеркала Massgrave.'],
+          ['Invoke-PerdangaWinTool', 'L6747-L7560', '—', 'WPF-загрузчик образов Windows 10/11 (Direct + Massgrave) и запись загрузочных флешек.'],
+          ['Invoke-PerdangaSystemCleanup', 'L7562-L9060', '—', 'Асинхронная очистка кэшей системы, 7 браузеров, инструментов разработки и приложений.'],
+          ['Compare-PssVersions', 'L9062-L9133', 'Installed, Web', 'Вендоро-зависимое сравнение версий (MSI alphanumeric, Gigabyte Fxx, Realtek LAN, semver).'],
+          ['Get-PssMotherboardDrivers', 'L9135-L9968', 'Vendor, Model, Platform, Socket, CurrentBiosVersion, ...', 'Получает официальные CDN-ссылки и последние версии для 6 вендоров мат. плат.'],
+          ['Get-PssGpuDriver', 'L9970-L10076', 'GpuVendor, GpuName, PnpDeviceId, IsLaptop', 'Находит официальные установщики NVIDIA, AMD Adrenalin и Intel Arc.'],
+          ['Invoke-PerdangaDriverTool', 'L10078-L11910', '—', 'WPF DriverTool: скан железа, сравнение версий, авто-распаковка и Find-PackageInstaller.'],
+          ['Create-UnattendXml', 'L11912-L15110', '—', '5-вкладочный WPF-конструктор autounattend.xml с WinPE, BypassNRO и деблоатом.'],
+          ['Invoke-PerdangaZapretManager', 'L15112-L16820', 'Console', '3-вкладочный WPF + Console менеджер Zapret: служба, бенчмарк, IPSet и диагностика.'],
+          ['Update-InstalledProgramMap', 'L17035-L17080', '—', 'Сканирует ветки Uninstall реестра и бинарники для зелёных индикаторов в меню.'],
+          ['Get-PssTweaksCatalog', 'L17130-L17530', '—', 'Возвращает определения 13 консольных Essential Tweaks и быстрых действий.'],
+          ['Update-AppliedTweakMap', 'L17532-L17545', '—', 'Проверяет текущее состояние реестра/служб для подсветки активных твиков в консоли.'],
+          ['Invoke-PssTweaks', 'L17547-L17610', 'TweaksToRun, Undo', 'Применяет или откатывает консольные Essential Tweaks и обновляет статусы.'],
+          ['Show-Menu', 'L17612-L18400', '—', 'Отрисовывает анимированное ASCII-меню для режимов Programs и Essential Tweaks.'],
+          ['Get-MenuInputPreview', 'L18402-L18605', 'rawInput', 'Формирует живое превью совпавших программ/команд по мере ввода.'],
+          ['Read-MenuInput', 'L18690-L18825', '—', 'Неблокирующий посимвольный ввод с обработкой стрелок, Backspace и превью.'],
+          ['Invoke-PerdangaSoftMenu', 'L18827-L19090', 'Argument', 'Интерактивное подменю для Perdanga VSP, Perdanga11 и Nova-Perdanga.'],
+          ['Show-Help', 'L19092-L19345', '—', 'Двухстраничная интерактивная справка по командам и твикам внутри консоли.']
         ]
       }
     },
