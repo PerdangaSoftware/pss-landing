@@ -137,7 +137,7 @@ window.PSS_DOCS_RU = {
           title: 'Запуск одной строкой',
           lang: 'powershell',
           source: 'PowerShell',
-          code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
+          code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1 | iex'
         }
       ]
     },
@@ -166,7 +166,7 @@ window.PSS_DOCS_RU = {
               title: 'Вставьте эту команду в PowerShell и нажмите Enter',
               lang: 'powershell',
               source: 'PowerShell',
-              code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
+              code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1 | iex'
             }
           ],
           callout: {
@@ -560,23 +560,27 @@ window.PSS_DOCS_RU = {
       title: 'Perdanga WinTool',
       lead: 'Скачивайте оригинальные ISO-образы Windows 11/10 и записывайте загрузочную флешку для установки Windows в пару кликов.',
       intro: [
-        'Нажмите M в главном меню, чтобы открыть WinTool. Вкладка «Скачать» разделена на два понятных блока: Прямая загрузка (качает прямо внутри окна с серверов Microsoft) и Зеркала Massgrave (открывает актуальную ссылку на скачивание в браузере). Вкладка USB форматирует флешку и записывает на неё выбранный ISO-образ.'
+        'Нажмите M в главном меню, чтобы открыть WinTool. Здесь можно скачать оригинальный образ Windows 11 или Windows 10 и сразу записать его на USB-флешку для установки системы.'
       ],
       screenshot: {
         src: '../assets/WinTool.png',
-        width: 798,
-        height: 532,
+        width: 797,
+        height: 609,
         alt: 'Окно Perdanga WinTool',
-        caption: 'Окно WinTool для загрузки образов Windows и записи на USB-флешку.'
+        caption: 'Окно WinTool: прямая загрузка Windows 11, зеркала Massgrave и быстрые кнопки генератора Unattend и сайта Massgrave.'
       },
       tabs: [
         {
           id: 'wt-download',
           label: 'Скачивание ISO Windows',
+          paragraphs: [
+            'Вкладка «Download» разделена на два блока — выберите тот, в котором есть нужная версия Windows:'
+          ],
           bullets: [
-            'ПРЯМАЯ ЗАГРУЗКА (внутри WinTool): скачивает официальный образ Windows 11 (25H2) Consumer (Русский или Английский) напрямую с CDN Microsoft с прогресс-баром и кнопкой «Стоп». При отмене недокачанный файл удаляется сам.',
-            'ЗЕРКАЛА MASSGRAVE (в браузере): выберите Windows 11 (26H2), Windows 11 (26H1) или Windows 10 (22H2) Consumer (Русский или Английский) и нажмите «Открыть ссылку» — PSS сам подтянет свежую ссылку с Massgrave и откроет её в браузере (а если зеркало отдаёт прямой поток, скачает сразу внутри окна).',
-            'Внизу также есть быстрые кнопки «Генератор Unattend» и «Ссылки Massgrave».'
+            'Прямая загрузка (DIRECT DOWNLOAD) — скачивает оригинальный образ Windows 11 (25H2) на русском или английском прямо внутри окна WinTool с официальных серверов Microsoft. Кнопка «Stop» в любой момент остановит загрузку и сама удалит недокачанный файл.',
+            'Зеркала Massgrave (MASSGRAVE MIRRORS) — для Windows 11 (26H2), Windows 11 (26H1) и Windows 10 (22H2). Выберите версию и язык, затем нажмите «Open Link» — в браузере откроется готовая страница скачивания выбранного образа.',
+            'Кнопка «Unattend Generator» — открывает встроенный в PSS генератор файла autounattend.xml. Положите этот файл на флешку, чтобы Windows установилась автоматически: без входа в аккаунт Microsoft, проверки TPM и лишних встроенных программ.',
+            'Кнопка «Massgrave Links» — открывает в браузере сайт [massgrave.dev](https://massgrave.dev/genuine-installation-media) — популярный открытый каталог ссылок на оригинальные нетронутые образы Windows и Office. Пригодится, если нужна редакция LTSC, более старая сборка или другой язык.'
           ]
         },
         {
@@ -921,8 +925,8 @@ window.PSS_DOCS_RU = {
             {
               title: 'Удалённый загрузчик и добавление BOM',
               lang: 'powershell',
-              source: 'PSS.ps1:L28-L54',
-              code: 'if (-not $PSCommandPath -and -not $global:PSS_NEW_WINDOW_LAUNCHED) {\n    $targetScript = Join-Path $env:TEMP "PSS.ps1"\n    $scriptUrl = "https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1"\n    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n    $webClient = New-Object System.Net.WebClient\n    $rawBytes = $webClient.DownloadData($scriptUrl)\n    $bom = [byte[]]@(0xEF, 0xBB, 0xBF)\n    if ($rawBytes.Length -ge 3 -and $rawBytes[0] -eq 0xEF -and $rawBytes[1] -eq 0xBB -and $rawBytes[2] -eq 0xBF) {\n        [System.IO.File]::WriteAllBytes($targetScript, $rawBytes)\n    } else {\n        $allBytes = New-Object byte[] ($rawBytes.Length + 3)\n        [Array]::Copy($bom, 0, $allBytes, 0, 3)\n        [Array]::Copy($rawBytes, 0, $allBytes, 3, $rawBytes.Length)\n        [System.IO.File]::WriteAllBytes($targetScript, $allBytes)\n    }\n    Start-Process powershell.exe -ArgumentList @("-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$targetScript`"") -Verb RunAs\n    [Environment]::Exit(0)\n}'
+              source: 'PSS.ps1:L29-L55',
+              code: 'if (-not $PSCommandPath -and -not $global:PSS_NEW_WINDOW_LAUNCHED) {\n    $targetScript = Join-Path $env:TEMP "PSS.ps1"\n    $scriptUrl = "https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1"\n    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n    $webClient = New-Object System.Net.WebClient\n    $rawBytes = $webClient.DownloadData($scriptUrl)\n    $bom = [byte[]]@(0xEF, 0xBB, 0xBF)\n    if ($rawBytes.Length -ge 3 -and $rawBytes[0] -eq 0xEF -and $rawBytes[1] -eq 0xBB -and $rawBytes[2] -eq 0xBF) {\n        [System.IO.File]::WriteAllBytes($targetScript, $rawBytes)\n    } else {\n        $allBytes = New-Object byte[] ($rawBytes.Length + 3)\n        [Array]::Copy($bom, 0, $allBytes, 0, 3)\n        [Array]::Copy($rawBytes, 0, $allBytes, 3, $rawBytes.Length)\n        [System.IO.File]::WriteAllBytes($targetScript, $allBytes)\n    }\n    Start-Process powershell.exe -ArgumentList @("-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$targetScript`"") -Verb RunAs\n    [Environment]::Exit(0)\n}'
             }
           ]
         },

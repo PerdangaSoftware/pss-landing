@@ -2,7 +2,7 @@ window.PSS_DOCS = {
   version: '2.1',
   repoUrl: 'https://gitlab.com/perdanga/perdanga-software-solutions',
   githubUrl: 'https://github.com/PerdangaSoftware',
-  launchCmd: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex',
+  launchCmd: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1 | iex',
   sections: [
     {
       id: 'user-guide',
@@ -112,7 +112,7 @@ window.PSS_DOCS = {
           title: 'Run PSS in One Line',
           lang: 'powershell',
           source: 'PowerShell',
-          code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
+          code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1 | iex'
         }
       ]
     },
@@ -141,7 +141,7 @@ window.PSS_DOCS = {
               title: 'Paste this into PowerShell and press Enter',
               lang: 'powershell',
               source: 'PowerShell',
-              code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1 | iex'
+              code: 'irm https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1 | iex'
             }
           ],
           callout: {
@@ -535,23 +535,27 @@ window.PSS_DOCS = {
       title: 'Perdanga WinTool',
       lead: 'Download genuine Windows 11/10 ISO images and create a bootable Windows installation USB drive in a few clicks.',
       intro: [
-        'Press M in the main menu to open WinTool. The Download tab is split into two clear sections: Direct Download (downloads directly inside WinTool from Microsoft servers) and Massgrave Mirrors (opens the newest ISO download page in your browser). The USB tab formats your flash drive and copies the ISO onto it.'
+        'Press M in the main menu to open WinTool. Here you can download an original Windows 11 or Windows 10 image and write it straight to a USB flash drive to install Windows.'
       ],
       screenshot: {
         src: '../assets/WinTool.png',
-        width: 798,
-        height: 532,
+        width: 797,
+        height: 609,
         alt: 'Perdanga WinTool window',
-        caption: 'WinTool window for downloading Windows ISO images and writing them to a bootable USB drive.'
+        caption: 'WinTool window: direct Windows 11 download, Massgrave mirrors, and quick links to Unattend Generator and Massgrave.'
       },
       tabs: [
         {
           id: 'wt-download',
           label: 'Download Windows ISO',
+          paragraphs: [
+            'The Download tab is split into two sections — pick the one that has the Windows version you need:'
+          ],
           bullets: [
-            'DIRECT DOWNLOAD (inside WinTool): downloads genuine Windows 11 (25H2) Consumer (Russian or English) directly from Microsoft CDN with a live progress bar and Stop button. Partial files are deleted automatically if you cancel.',
-            'MASSGRAVE MIRRORS (browser): choose Windows 11 (26H2), Windows 11 (26H1), or Windows 10 (22H2) Consumer (Russian or English) and click Open Link — PSS fetches the latest link directly from Massgrave and opens it in your browser (or downloads directly if the mirror supports direct streams).',
-            'Quick buttons at the bottom open the Unattend Generator and Massgrave Links pages.'
+            'DIRECT DOWNLOAD — downloads the official Windows 11 (25H2) image (Russian or English) directly inside WinTool from Microsoft servers. Click Stop at any time to cancel and automatically remove the incomplete file.',
+            'MASSGRAVE MIRRORS — use this for Windows 11 (26H2), Windows 11 (26H1), and Windows 10 (22H2). Pick a version and language, then click Open Link to open a ready-to-download page for that image in your browser.',
+            'Unattend Generator button — opens the built-in PSS Unattend.xml Generator. Copy the saved autounattend.xml file onto your USB drive so Windows installs automatically without a Microsoft account, TPM checks, or pre-installed bloatware.',
+            'Massgrave Links button — opens [massgrave.dev](https://massgrave.dev/genuine-installation-media) in your browser — a trusted open-source catalog of original, untouched Windows and Office images. Handy if you need LTSC, older releases, or other languages.'
           ]
         },
         {
@@ -896,8 +900,8 @@ window.PSS_DOCS = {
             {
               title: 'Remote Bootstrap Cradle & BOM Injection',
               lang: 'powershell',
-              source: 'PSS.ps1:L28-L54',
-              code: 'if (-not $PSCommandPath -and -not $global:PSS_NEW_WINDOW_LAUNCHED) {\n    $targetScript = Join-Path $env:TEMP "PSS.ps1"\n    $scriptUrl = "https://gitlab.com/perdanga/perdanga-software-solutions/raw/main/PSS.ps1"\n    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n    $webClient = New-Object System.Net.WebClient\n    $rawBytes = $webClient.DownloadData($scriptUrl)\n    $bom = [byte[]]@(0xEF, 0xBB, 0xBF)\n    if ($rawBytes.Length -ge 3 -and $rawBytes[0] -eq 0xEF -and $rawBytes[1] -eq 0xBB -and $rawBytes[2] -eq 0xBF) {\n        [System.IO.File]::WriteAllBytes($targetScript, $rawBytes)\n    } else {\n        $allBytes = New-Object byte[] ($rawBytes.Length + 3)\n        [Array]::Copy($bom, 0, $allBytes, 0, 3)\n        [Array]::Copy($rawBytes, 0, $allBytes, 3, $rawBytes.Length)\n        [System.IO.File]::WriteAllBytes($targetScript, $allBytes)\n    }\n    Start-Process powershell.exe -ArgumentList @("-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$targetScript`"") -Verb RunAs\n    [Environment]::Exit(0)\n}'
+              source: 'PSS.ps1:L29-L55',
+              code: 'if (-not $PSCommandPath -and -not $global:PSS_NEW_WINDOW_LAUNCHED) {\n    $targetScript = Join-Path $env:TEMP "PSS.ps1"\n    $scriptUrl = "https://gitlab.com/perdanga/perdanga-software-solutions/-/raw/main/PSS.ps1"\n    [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12\n    $webClient = New-Object System.Net.WebClient\n    $rawBytes = $webClient.DownloadData($scriptUrl)\n    $bom = [byte[]]@(0xEF, 0xBB, 0xBF)\n    if ($rawBytes.Length -ge 3 -and $rawBytes[0] -eq 0xEF -and $rawBytes[1] -eq 0xBB -and $rawBytes[2] -eq 0xBF) {\n        [System.IO.File]::WriteAllBytes($targetScript, $rawBytes)\n    } else {\n        $allBytes = New-Object byte[] ($rawBytes.Length + 3)\n        [Array]::Copy($bom, 0, $allBytes, 0, 3)\n        [Array]::Copy($rawBytes, 0, $allBytes, 3, $rawBytes.Length)\n        [System.IO.File]::WriteAllBytes($targetScript, $allBytes)\n    }\n    Start-Process powershell.exe -ArgumentList @("-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$targetScript`"") -Verb RunAs\n    [Environment]::Exit(0)\n}'
             }
           ]
         },
