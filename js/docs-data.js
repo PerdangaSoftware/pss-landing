@@ -554,8 +554,8 @@ window.PSS_DOCS = {
           bullets: [
             'DIRECT DOWNLOAD — downloads the official Windows 11 (25H2) image (Russian or English) directly inside WinTool from Microsoft servers. Click Stop at any time to cancel and automatically remove the incomplete file.',
             'MASSGRAVE MIRRORS — use this for Windows 11 (26H2), Windows 11 (26H1), and Windows 10 (22H2). Pick a version and language, then click Open Link to open a ready-to-download page for that image in your browser.',
-            'Unattend Generator button — opens the built-in PSS Unattend.xml Generator. Copy the saved autounattend.xml file onto your USB drive so Windows installs automatically without a Microsoft account, TPM checks, or pre-installed bloatware.',
-            'Massgrave Links button — opens [massgrave.dev](https://massgrave.dev/genuine-installation-media) in your browser — a trusted open-source catalog of original, untouched Windows and Office images. Handy if you need LTSC, older releases, or other languages.'
+            'Unattend Generator button — opens the online generator [schneegans.de/windows/unattend-generator](https://schneegans.de/windows/unattend-generator/) in your browser. It lets you create an autounattend.xml file to put on your USB drive so Windows installs automatically without a Microsoft account, TPM checks, or pre-installed bloatware (PSS also has a built-in offline generator via key F in the main menu).',
+            'Massgrave Links button — opens [massgrave.dev/windows_11_links](https://massgrave.dev/windows_11_links) (or [windows_10_links](https://massgrave.dev/windows_10_links) when Windows 10 is selected) in your browser — a trusted open-source catalog of original, untouched Windows images. Handy if you need LTSC, older releases, or other languages.'
           ]
         },
         {

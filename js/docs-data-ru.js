@@ -579,8 +579,8 @@ window.PSS_DOCS_RU = {
           bullets: [
             'Прямая загрузка (DIRECT DOWNLOAD) — скачивает оригинальный образ Windows 11 (25H2) на русском или английском прямо внутри окна WinTool с официальных серверов Microsoft. Кнопка «Stop» в любой момент остановит загрузку и сама удалит недокачанный файл.',
             'Зеркала Massgrave (MASSGRAVE MIRRORS) — для Windows 11 (26H2), Windows 11 (26H1) и Windows 10 (22H2). Выберите версию и язык, затем нажмите «Open Link» — в браузере откроется готовая страница скачивания выбранного образа.',
-            'Кнопка «Unattend Generator» — открывает встроенный в PSS генератор файла autounattend.xml. Положите этот файл на флешку, чтобы Windows установилась автоматически: без входа в аккаунт Microsoft, проверки TPM и лишних встроенных программ.',
-            'Кнопка «Massgrave Links» — открывает в браузере сайт [massgrave.dev](https://massgrave.dev/genuine-installation-media) — популярный открытый каталог ссылок на оригинальные нетронутые образы Windows и Office. Пригодится, если нужна редакция LTSC, более старая сборка или другой язык.'
+            'Кнопка «Unattend Generator» — открывает в браузере онлайн-генератор [schneegans.de/windows/unattend-generator](https://schneegans.de/windows/unattend-generator/). На нём можно собрать файл autounattend.xml для флешки, чтобы Windows установилась автоматически: без входа в аккаунт Microsoft, проверки TPM и лишних встроенных программ (в самом PSS также есть встроенный офлайн-генератор по клавише F в главном меню).',
+            'Кнопка «Massgrave Links» — открывает в браузере страницу [massgrave.dev/windows_11_links](https://massgrave.dev/windows_11_links) (или [windows_10_links](https://massgrave.dev/windows_10_links), если выбрана Windows 10) — популярный открытый каталог ссылок на оригинальные нетронутые образы Windows. Пригодится, если нужна редакция LTSC, более старая сборка или другой язык.'
           ]
         },
         {
